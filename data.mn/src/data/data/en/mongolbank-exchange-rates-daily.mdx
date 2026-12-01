@@ -6,16 +6,16 @@ category: "Finance"
 tags: ["exchange rates", "currency", "MNT", "finance", "Bank of Mongolia", "USD", "EUR", "CNY"]
 keywords: ["mongolia exchange rates", "mongolian tugrik usd", "mongolbank currency rates daily", "MNT per dollar", "mongolia forex history"]
 author: "Data.mn"
-dataVersion: 3
-dataDate: 2026-10-28
+dataVersion: 4
+dataDate: 2026-11-30
 dataFiles:
   - path: "/datasets/mongolbank-exchange-rates-daily-en.csv"
     format: "csv"
-    size: "308 KB"
+    size: "319 KB"
     description: "Download as CSV"
   - path: "/datasets/mongolbank-exchange-rates-daily.xlsx"
     format: "xlsx"
-    size: "194 KB"
+    size: "201 KB"
     description: "Open in Excel"
 source:
   name: "Bank of Mongolia"
@@ -25,7 +25,7 @@ source:
 
 import VegaChart from '~/components/ui/VegaChart.astro';
 
-As of 2026-10-28, 1 USD = 3,599 MNT; 1 EUR = 4,003 MNT; 1 CNY = 540 MNT. Official daily closing exchange rates from the Bank of Mongolia. The chart shows each currency's rate indexed to 100 at the start of the series to enable comparison across currencies with very different absolute values.
+As of 2026-11-30, 1 USD = 3,611 MNT; 1 EUR = 3,941 MNT; 1 CNY = 543 MNT. Official daily closing exchange rates from the Bank of Mongolia. The chart shows each currency's rate indexed to 100 at the start of the series to enable comparison across currencies with very different absolute values.
 
 <VegaChart
   spec="/charts/mongolbank-exchange-rates-daily-en.json"

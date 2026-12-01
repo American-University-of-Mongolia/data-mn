@@ -6,16 +6,16 @@ category: "Санхүү"
 tags: ["валютын ханш", "валют", "төгрөг", "санхүү", "Монголбанк", "доллар"]
 keywords: ["монгол валютын ханш", "монголбанк ханш", "төгрөгийн ханш", "доллар төгрөг", "валютын түүхэн мэдээлэл"]
 author: "Data.mn"
-dataVersion: 3
-dataDate: 2026-10-28
+dataVersion: 4
+dataDate: 2026-11-30
 dataFiles:
   - path: "/datasets/mongolbank-exchange-rates-daily-mn.csv"
     format: "csv"
-    size: "308 KB"
+    size: "319 KB"
     description: "CSV татах"
   - path: "/datasets/mongolbank-exchange-rates-daily.xlsx"
     format: "xlsx"
-    size: "194 KB"
+    size: "201 KB"
     description: "Excel татах"
 source:
   name: "Монголбанк"
@@ -25,7 +25,7 @@ source:
 
 import VegaChart from '~/components/ui/VegaChart.astro';
 
-2026-10-28-ны байдлаар 1 ам.доллар = 3,599 төгрөг, 1 евро = 4,003 төгрөг, 1 юань = 540 төгрөг. Монголбанкаас нийтэлдэг өдрийн хаалтын ханш. Харьцуулалтыг хялбар болгох зорилгоор графикт эхний өдрийн утгыг 100 болгон индексжүүлсэн.
+2026-11-30-ны байдлаар 1 ам.доллар = 3,611 төгрөг, 1 евро = 3,941 төгрөг, 1 юань = 543 төгрөг. Монголбанкаас нийтэлдэг өдрийн хаалтын ханш. Харьцуулалтыг хялбар болгох зорилгоор графикт эхний өдрийн утгыг 100 болгон индексжүүлсэн.
 
 <VegaChart
   spec="/charts/mongolbank-exchange-rates-daily-mn.json"

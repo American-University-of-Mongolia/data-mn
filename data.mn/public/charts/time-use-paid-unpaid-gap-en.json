@@ -1,0 +1,164 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "url": "/datasets/time-use-paid-unpaid-en.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "year": "date:'%Y'",
+        "minutes_per_day": "number"
+      }
+    }
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 16,
+      "titlePadding": 10,
+      "labelColor": "#64748b",
+      "titleColor": "#334155"
+    },
+    "legend": {
+      "labelFontSize": 13,
+      "symbolType": "square"
+    }
+  },
+  "transform": [
+    {
+      "filter": {
+        "field": "series",
+        "oneOf": [
+          "Female / Unpaid work",
+          "Male / Unpaid work"
+        ]
+      }
+    },
+    {
+      "pivot": "series",
+      "value": "minutes_per_day",
+      "groupby": [
+        "year"
+      ]
+    },
+    {
+      "calculate": "datum['Female / Unpaid work'] - datum['Male / Unpaid work']",
+      "as": "difference"
+    },
+    {
+      "calculate": "datum.difference / 60",
+      "as": "hours"
+    },
+    {
+      "calculate": "floor(datum.difference/60) + ':' + format(datum.difference%60, '02d')",
+      "as": "clock"
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "temporal",
+      "timeUnit": "year",
+      "bandPosition": 0.5,
+      "title": null,
+      "scale": {
+        "domain": [
+          {
+            "year": 2009
+          },
+          {
+            "year": 2025
+          }
+        ],
+        "nice": false
+      },
+      "axis": {
+        "grid": false,
+        "values": [
+          {
+            "year": 2011,
+            "month": 7,
+            "date": 2
+          },
+          {
+            "year": 2015,
+            "month": 7,
+            "date": 2
+          },
+          {
+            "year": 2019,
+            "month": 7,
+            "date": 2
+          },
+          {
+            "year": 2023,
+            "month": 7,
+            "date": 2
+          }
+        ],
+        "format": "%Y",
+        "labelExpr": "timeFormat(datum.value, '%Y') + (year(datum.value) < 2019 ? '*' : '')"
+      }
+    },
+    "y": {
+      "field": "hours",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          3
+        ]
+      },
+      "axis": {
+        "title": "Additional unpaid work, hours per day",
+        "values": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "tooltip": [
+      {
+        "field": "year",
+        "type": "temporal",
+        "format": "%Y",
+        "title": "Survey year"
+      },
+      {
+        "field": "clock",
+        "type": "nominal",
+        "title": "Hours and minutes"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "width": 40,
+        "color": "#a64a27",
+        "cornerRadiusTopLeft": 3,
+        "cornerRadiusTopRight": 3
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": 15,
+        "color": "white",
+        "fontWeight": "bold",
+        "fontSize": 13
+      },
+      "encoding": {
+        "text": {
+          "field": "clock",
+          "type": "nominal"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+---
+title: "Who does the unpaid work in Mongolia?"
+publishDate: 2026-12-01
+excerpt: "In 2023, girls and women averaged 4 hours 33 minutes of unpaid work a day, and boys and men averaged 2 hours 16 minutes. Explore four time-use surveys from 2011 to 2023."
+category: "Labor Market"
+tags: ["mongolia", "time use", "unpaid work", "gender"]
+keywords: ["paid and unpaid work", "time use survey", "gender gap", "housework", "Mongolia"]
+author: "Data.mn"
+dataVersion: 1
+dataDate: 2023-12-31
+excelLanguage: "page"
+dataFiles:
+  - {path: "/datasets/time-use-paid-unpaid-en.csv", format: "csv", size: "0.8 KB", description: "All four survey years, minutes per day"}
+  - {path: "/datasets/time-use-paid-unpaid-en.xlsx", format: "xlsx", size: "6.8 KB", description: "Survey years by group and activity"}
+source:
+  name: "National Statistics Office of Mongolia"
+  url: "https://downloads.1212.mn/nO9W38--j_K-jicxWjlK-H4CDIKTVDIonQ4NVqWn.pdf#page=8"
+  tableId: "Time use trends, p. 6"
+methodology: |
+  The “Time use trends” figure on printed page 6 of the NSO’s 2023 Time Use Survey report gives average minutes per day among people aged 12 and older. Each average includes everyone in the group, including people who spent no time on the activity. The report gives its own national average.
+
+  The gap equals average female unpaid-work minutes minus average male unpaid-work minutes in the same round. The surveys measure four separate years. NSO calculated the 2011 and 2015 results without sample weights, so comparisons with later rounds can also reflect differences in who was surveyed.
+---
+
+import VegaChart from '~/components/ui/VegaChart.astro';
+
+<h2>Paid and unpaid hours in a day</h2>
+
+<div className="mb-3">In 2023, total work time averaged <strong>8 hours 13 minutes</strong> per day for girls and women and <strong>7 hours 59 minutes</strong> for boys and men.</div>
+
+<VegaChart spec="/charts/time-use-paid-unpaid-en.json" caption="Daily averages for ages 12 and older. Bar labels show hours and minutes. An asterisk marks the unweighted 2011 and 2015 surveys." aspectRatio={0.43} prominentControls />
+
+<h2>The unpaid-work gap by survey year</h2>
+
+<div className="mb-3">From 2019 to 2023, girls and women averaged 8 fewer minutes of unpaid work per day. Boys and men averaged 19 more. That narrowed the daily gap by <strong>27 minutes</strong>, from <strong>2 hours 44 minutes</strong> to <strong>2 hours 17 minutes</strong>.</div>
+
+<VegaChart spec="/charts/time-use-paid-unpaid-gap-en.json" caption="Each bar shows the difference between the two groups in a survey year, in hours and minutes. The first two surveys used unweighted responses." aspectRatio={0.44} />

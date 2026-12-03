@@ -1,0 +1,164 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "url": "/datasets/time-use-paid-unpaid-mn.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "он": "date:'%Y'",
+        "өдөрт_зарцуулсан_минут": "number"
+      }
+    }
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 16,
+      "titlePadding": 10,
+      "labelColor": "#64748b",
+      "titleColor": "#334155"
+    },
+    "legend": {
+      "labelFontSize": 13,
+      "symbolType": "square"
+    }
+  },
+  "transform": [
+    {
+      "filter": {
+        "field": "үзүүлэлт",
+        "oneOf": [
+          "Эмэгтэй / Цалин хөлсгүй ажил",
+          "Эрэгтэй / Цалин хөлсгүй ажил"
+        ]
+      }
+    },
+    {
+      "pivot": "үзүүлэлт",
+      "value": "өдөрт_зарцуулсан_минут",
+      "groupby": [
+        "он"
+      ]
+    },
+    {
+      "calculate": "datum['Эмэгтэй / Цалин хөлсгүй ажил'] - datum['Эрэгтэй / Цалин хөлсгүй ажил']",
+      "as": "difference"
+    },
+    {
+      "calculate": "datum.difference / 60",
+      "as": "hours"
+    },
+    {
+      "calculate": "floor(datum.difference/60) + ':' + format(datum.difference%60, '02d')",
+      "as": "clock"
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "он",
+      "type": "temporal",
+      "timeUnit": "year",
+      "bandPosition": 0.5,
+      "title": null,
+      "scale": {
+        "domain": [
+          {
+            "year": 2009
+          },
+          {
+            "year": 2025
+          }
+        ],
+        "nice": false
+      },
+      "axis": {
+        "grid": false,
+        "values": [
+          {
+            "year": 2011,
+            "month": 7,
+            "date": 2
+          },
+          {
+            "year": 2015,
+            "month": 7,
+            "date": 2
+          },
+          {
+            "year": 2019,
+            "month": 7,
+            "date": 2
+          },
+          {
+            "year": 2023,
+            "month": 7,
+            "date": 2
+          }
+        ],
+        "format": "%Y",
+        "labelExpr": "timeFormat(datum.value, '%Y') + (year(datum.value) < 2019 ? '*' : '')"
+      }
+    },
+    "y": {
+      "field": "hours",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          3
+        ]
+      },
+      "axis": {
+        "title": "Илүү зарцуулсан цаг, өдөрт",
+        "values": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "tooltip": [
+      {
+        "field": "он",
+        "type": "temporal",
+        "format": "%Y",
+        "title": "Судалгааны он"
+      },
+      {
+        "field": "clock",
+        "type": "nominal",
+        "title": "Цаг, минут"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "width": 40,
+        "color": "#a64a27",
+        "cornerRadiusTopLeft": 3,
+        "cornerRadiusTopRight": 3
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": 15,
+        "color": "white",
+        "fontWeight": "bold",
+        "fontSize": 13
+      },
+      "encoding": {
+        "text": {
+          "field": "clock",
+          "type": "nominal"
+        }
+      }
+    }
+  ]
+}

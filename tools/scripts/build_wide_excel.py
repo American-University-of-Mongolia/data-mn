@@ -46,7 +46,8 @@ def export(payload, dataset, output_dir):
                 if header or cell.row % 2 == 0:
                     cell.fill = PatternFill('solid', fgColor='1E3A5F' if header else 'F1F5F9')
                 if not header:
-                    cell.number_format = '0' if cell.column == 1 else '0.0'
+                    cell.number_format = (data.get('year_format', '0') if cell.column == 1
+                                          else data.get('value_format', '0.0'))
         # Excel stores legacy cell notes as comments; this does not create a thread.
         sheet['B2'].comment = Comment(data.get('note', data['source']), 'Data.mn')
         target = output_dir / f'{dataset}-{lang}.xlsx'

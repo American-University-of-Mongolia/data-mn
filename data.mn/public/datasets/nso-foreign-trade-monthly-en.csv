@@ -1,13 +1,14 @@
 indicator,month,value_usd_mn
-Total turnover,2026-09,3163.39
-Total turnover,2026-08,3398.2
-Total turnover,2026-07,2855.81
-Total turnover,2026-06,3158.86
-Total turnover,2026-05,2867.14
-Total turnover,2026-04,3112.21
-Total turnover,2026-03,2745.77
+Total turnover,2026-10,2926.24
+Total turnover,2026-09,3148.7
+Total turnover,2026-08,3393.84
+Total turnover,2026-07,2854.65
+Total turnover,2026-06,3156.59
+Total turnover,2026-05,2866.78
+Total turnover,2026-04,3112.18
+Total turnover,2026-03,2745.59
 Total turnover,2026-02,2018.68
-Total turnover,2026-01,2603.5
+Total turnover,2026-01,2603.47
 Total turnover,2025-12,3071.5
 Total turnover,2025-11,2367.53
 Total turnover,2025-10,2459.05
@@ -356,7 +357,8 @@ Total turnover,1997-04,69.27
 Total turnover,1997-03,90.12
 Total turnover,1997-02,43.28
 Total turnover,1997-01,39.29
-Exports,2026-09,1804.07
+Exports,2026-10,1666.6
+Exports,2026-09,1795.66
 Exports,2026-08,2188.7
 Exports,2026-07,1812.0
 Exports,2026-06,1923.38
@@ -713,15 +715,16 @@ Exports,1997-04,36.28
 Exports,1997-03,55.18
 Exports,1997-02,23.42
 Exports,1997-01,23.38
-Imports,2026-09,1359.31
-Imports,2026-08,1209.5
-Imports,2026-07,1043.8
-Imports,2026-06,1235.49
-Imports,2026-05,1209.68
-Imports,2026-04,1188.4
-Imports,2026-03,903.0
+Imports,2026-10,1259.64
+Imports,2026-09,1353.04
+Imports,2026-08,1205.14
+Imports,2026-07,1042.65
+Imports,2026-06,1233.21
+Imports,2026-05,1209.32
+Imports,2026-04,1188.36
+Imports,2026-03,902.83
 Imports,2026-02,732.81
-Imports,2026-01,842.98
+Imports,2026-01,842.95
 Imports,2025-12,1106.93
 Imports,2025-11,856.39
 Imports,2025-10,884.85
@@ -1070,15 +1073,16 @@ Imports,1997-04,32.99
 Imports,1997-03,34.94
 Imports,1997-02,19.86
 Imports,1997-01,15.92
-Balance,2026-09,444.76
-Balance,2026-08,979.2
-Balance,2026-07,768.2
-Balance,2026-06,687.89
-Balance,2026-05,447.78
-Balance,2026-04,735.41
-Balance,2026-03,939.76
-Balance,2026-02,553.07
-Balance,2026-01,917.54
+Balance,2026-10,406.96
+Balance,2026-09,442.62
+Balance,2026-08,983.57
+Balance,2026-07,769.36
+Balance,2026-06,690.16
+Balance,2026-05,448.14
+Balance,2026-04,735.45
+Balance,2026-03,939.94
+Balance,2026-02,553.06
+Balance,2026-01,917.58
 Balance,2025-12,857.63
 Balance,2025-11,654.75
 Balance,2025-10,689.35

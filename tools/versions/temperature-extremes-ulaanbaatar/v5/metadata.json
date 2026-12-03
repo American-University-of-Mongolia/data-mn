@@ -1,0 +1,11 @@
+{
+  "dataset_id": "temperature-extremes-ulaanbaatar",
+  "version": 5,
+  "fetched_at": "2026-12-03T03:51:21.348802+00:00",
+  "source_updated_at": "2026-11-06T15:08:21",
+  "files": [
+    "temperature-extremes-ulaanbaatar-en.csv",
+    "temperature-extremes-ulaanbaatar-mn.csv",
+    "temperature-extremes-ulaanbaatar.xlsx"
+  ]
+}

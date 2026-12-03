@@ -6,14 +6,14 @@ category: "Prices & Inflation"
 tags: ["mongolia", "prices", "groceries", "food", "ulaanbaatar", "weekly"]
 keywords: ["ulaanbaatar grocery prices", "mongolia food prices", "egg price mongolia"]
 dataFiles:
-  - path: "/datasets/weekly-grocery-prices-ulaanbaatar-en.csv"
-    format: "csv"
-    size: "51 KB"
-    description: "Download as CSV"
-  - path: "/datasets/weekly-grocery-prices-ulaanbaatar.xlsx"
-    format: "xlsx"
-    size: "20 KB"
-    description: "Open in Excel"
+- path: /datasets/weekly-grocery-prices-ulaanbaatar-en.csv
+  format: csv
+  size: 55 KB
+  description: Download as CSV
+- path: /datasets/weekly-grocery-prices-ulaanbaatar.xlsx
+  format: xlsx
+  size: 20 KB
+  description: Open in Excel
 source:
   name: "National Statistics Office of Mongolia"
   url: "https://data.1212.mn"
@@ -22,7 +22,7 @@ source:
 
 import VegaChart from '~/components/ui/VegaChart.astro';
 
-Weekly price tracking for common grocery items in Ulaanbaatar, including vegetable oil, sugar, green tea, and eggs. Egg prices have ranged from 329 to 653 MNT/piece since 2021 and stood at 621 MNT/piece in the week of 26 October 2026.
+Weekly price tracking for common grocery items in Ulaanbaatar, including vegetable oil, sugar, green tea, and eggs. Egg prices have ranged from 329 to 653 MNT/piece since 2021 and stood at 628 MNT/piece in the week of 30 November 2026.
 
 <VegaChart
   spec="/charts/weekly-grocery-prices-ulaanbaatar-en.json"

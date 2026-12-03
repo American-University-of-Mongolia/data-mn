@@ -1,0 +1,10 @@
+{
+  "dataset_id": "nso-temperature-by-station",
+  "version": 5,
+  "fetched_at": "2026-12-03T03:51:21.348802+00:00",
+  "source_updated_at": "2026-11-06T15:08:21",
+  "source_files": [
+    "nso-temperature-by-station-en.csv",
+    "nso-temperature-by-station-mn.csv"
+  ]
+}

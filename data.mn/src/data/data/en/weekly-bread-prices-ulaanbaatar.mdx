@@ -6,14 +6,14 @@ category: "Prices & Inflation"
 tags: ["mongolia", "prices", "bread", "flour", "grain", "ulaanbaatar", "weekly"]
 keywords: ["ulaanbaatar bread prices", "mongolia flour prices", "rice price mongolia"]
 dataFiles:
-  - path: "/datasets/weekly-bread-prices-ulaanbaatar-en.csv"
-    format: "csv"
-    size: "58 KB"
-    description: "Download as CSV"
-  - path: "/datasets/weekly-bread-prices-ulaanbaatar.xlsx"
-    format: "xlsx"
-    size: "21 KB"
-    description: "Open in Excel"
+- path: /datasets/weekly-bread-prices-ulaanbaatar-en.csv
+  format: csv
+  size: 62 KB
+  description: Download as CSV
+- path: /datasets/weekly-bread-prices-ulaanbaatar.xlsx
+  format: xlsx
+  size: 22 KB
+  description: Open in Excel
 source:
   name: "National Statistics Office of Mongolia"
   url: "https://data.1212.mn"
@@ -22,7 +22,7 @@ source:
 
 import VegaChart from '~/components/ui/VegaChart.astro';
 
-Weekly price tracking for bread, flour, and rice in Ulaanbaatar. Grade 1 flour prices have increased from around 1,300 MNT/kg in 2021 to 2,541 MNT/kg in October 2026.
+Weekly price tracking for bread, flour, and rice in Ulaanbaatar. Grade 1 flour prices have increased from around 1,300 MNT/kg in 2021 to 2,551 MNT/kg in November 2026.
 
 <VegaChart
   spec="/charts/weekly-bread-prices-ulaanbaatar-en.json"

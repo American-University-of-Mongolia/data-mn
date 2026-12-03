@@ -6,14 +6,14 @@ category: "Үнэ & Инфляци"
 tags: ["монгол", "үнэ", "хүнсний бүтээгдэхүүн", "улаанбаатар", "долоо хоног"]
 keywords: ["улаанбаатар хүнсний үнэ", "монгол хоолны үнэ", "өндөгний үнэ"]
 dataFiles:
-  - path: "/datasets/weekly-grocery-prices-ulaanbaatar-mn.csv"
-    format: "csv"
-    size: "54 KB"
-    description: "CSV татах"
-  - path: "/datasets/weekly-grocery-prices-ulaanbaatar.xlsx"
-    format: "xlsx"
-    size: "20 KB"
-    description: "Excel татах"
+- path: /datasets/weekly-grocery-prices-ulaanbaatar-mn.csv
+  format: csv
+  size: 58 KB
+  description: CSV татах
+- path: /datasets/weekly-grocery-prices-ulaanbaatar.xlsx
+  format: xlsx
+  size: 20 KB
+  description: Excel татах
 source:
   name: "Үндэсний Статистикийн Хороо"
   url: "https://data.1212.mn"
@@ -22,7 +22,7 @@ source:
 
 import VegaChart from '~/components/ui/VegaChart.astro';
 
-Улаанбаатар хотын ургамлын тос, элсэн чихэр, ногоон цай, өндөгний долоо хоног тутмын үнийн мэдээ. Өндөгний үнэ 2021 оноос хойш 329-653 төг/ширхэг хооронд хэлбэлзэж, 2026 оны 10 дугаар сарын 26-ны долоо хоногт 621 төг/ширхэг байв.
+Улаанбаатар хотын ургамлын тос, элсэн чихэр, ногоон цай, өндөгний долоо хоног тутмын үнийн мэдээ. Өндөгний үнэ 2021 оноос хойш 329-653 төг/ширхэг хооронд хэлбэлзэж, 2026 оны 11 дүгээр сарын 30-ны долоо хоногт 628 төг/ширхэг байв.
 
 <VegaChart
   spec="/charts/weekly-grocery-prices-ulaanbaatar-mn.json"

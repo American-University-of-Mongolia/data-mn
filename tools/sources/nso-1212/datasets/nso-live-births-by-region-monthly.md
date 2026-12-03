@@ -8,7 +8,7 @@
 
 ## Description
 
-Monthly live births by aimag, Ulaanbaatar and the four economic regions, January 2016 to September 2026.
+Monthly live births by aimag, Ulaanbaatar and the four economic regions, January 2016 to October 2026.
 
 ## Output
 

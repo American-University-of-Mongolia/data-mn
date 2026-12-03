@@ -3,7 +3,7 @@
 Rebuild the Ulaanbaatar month-over-month CPI splits from the parent snapshot.
 
 Parent: nso-cpi-ulaanbaatar-mom (NSO DT_NSO_0600_003V4.px), snapshot in
-tools/versions/nso-cpi-ulaanbaatar-mom/v2. NSO publishes the same MoM
+tools/versions/nso-cpi-ulaanbaatar-mom/v3. NSO publishes the same MoM
 change on two reference bases whose baskets differ, so the series are
 joined with a marked break instead of being silently spliced:
 
@@ -45,7 +45,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 ROOT = Path(__file__).resolve().parents[2]
-SNAPSHOT = ROOT / "tools/versions/nso-cpi-ulaanbaatar-mom/v2"
+SNAPSHOT = ROOT / "tools/versions/nso-cpi-ulaanbaatar-mom/v3"
 PUBLIC = ROOT / "data.mn/public"
 BREAK_LAST_2020 = "2025-01"
 DATASETS = ["cpi-monthly-ulaanbaatar", "cpi-food-ulaanbaatar", "cpi-by-category-ulaanbaatar"]

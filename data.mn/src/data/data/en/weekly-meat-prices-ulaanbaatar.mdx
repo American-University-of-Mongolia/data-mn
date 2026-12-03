@@ -6,14 +6,14 @@ category: "Prices & Inflation"
 tags: ["mongolia", "prices", "meat", "ulaanbaatar", "weekly"]
 keywords: ["ulaanbaatar meat prices", "mongolia meat prices", "mutton price mongolia", "beef price mongolia"]
 dataFiles:
-  - path: "/datasets/weekly-meat-prices-ulaanbaatar-en.csv"
-    format: "csv"
-    size: "49 KB"
-    description: "Download as CSV"
-  - path: "/datasets/weekly-meat-prices-ulaanbaatar.xlsx"
-    format: "xlsx"
-    size: "26 KB"
-    description: "Open in Excel"
+- path: /datasets/weekly-meat-prices-ulaanbaatar-en.csv
+  format: csv
+  size: 53 KB
+  description: Download as CSV
+- path: /datasets/weekly-meat-prices-ulaanbaatar.xlsx
+  format: xlsx
+  size: 27 KB
+  description: Open in Excel
 source:
   name: "National Statistics Office of Mongolia"
   url: "https://data.1212.mn"
@@ -22,7 +22,7 @@ source:
 
 import VegaChart from '~/components/ui/VegaChart.astro';
 
-Weekly price tracking for mutton, beef, horse meat, and goat meat in Ulaanbaatar, Mongolia's capital. In the week of 26 October 2026, mutton cost 25,434 MNT/kg and beef 29,709 MNT/kg.
+Weekly price tracking for mutton, beef, horse meat, and goat meat in Ulaanbaatar, Mongolia's capital. In the week of 30 November 2026, mutton cost 24,957 MNT/kg and beef 30,563 MNT/kg.
 
 <VegaChart
   spec="/charts/weekly-meat-prices-ulaanbaatar-en.json"

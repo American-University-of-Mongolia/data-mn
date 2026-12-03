@@ -79,6 +79,7 @@ month,category,value
 2026-07,Food & Dining,0.6
 2026-08,Food & Dining,0.067
 2026-09,Food & Dining,1.0
+2026-10,Food & Dining,1.233
 2020-02,Housing & Utilities,0.267
 2020-03,Housing & Utilities,0.033
 2020-04,Housing & Utilities,-0.133
@@ -159,6 +160,7 @@ month,category,value
 2026-07,Housing & Utilities,0.567
 2026-08,Housing & Utilities,0.467
 2026-09,Housing & Utilities,0.133
+2026-10,Housing & Utilities,0.4
 2020-02,Other Goods,0.0
 2020-03,Other Goods,0.1
 2020-04,Other Goods,-0.55
@@ -239,6 +241,7 @@ month,category,value
 2026-07,Other Goods,0.2
 2026-08,Other Goods,0.45
 2026-09,Other Goods,0.75
+2026-10,Other Goods,1.3
 2020-02,Services,0.125
 2020-03,Services,0.075
 2020-04,Services,0.0
@@ -319,6 +322,7 @@ month,category,value
 2026-07,Services,0.45
 2026-08,Services,5.45
 2026-09,Services,0.175
+2026-10,Services,0.275
 2020-02,Transport,1.4
 2020-03,Transport,1.7
 2020-04,Transport,-2.5
@@ -399,3 +403,4 @@ month,category,value
 2026-07,Transport,1.7
 2026-08,Transport,-0.5
 2026-09,Transport,3.2
+2026-10,Transport,3.1

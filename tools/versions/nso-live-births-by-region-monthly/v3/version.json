@@ -1,0 +1,11 @@
+{
+  "dataset_id": "nso-live-births-by-region-monthly",
+  "version": 3,
+  "fetched_at": "2026-12-03T12:00:00+00:00",
+  "source_updated_at": "2026-11-12T14:19:34",
+  "source_table": "DT_NSO_2100_018V5.px",
+  "source_files": [
+    "nso-live-births-by-region-monthly-en.csv",
+    "nso-live-births-by-region-monthly-mn.csv"
+  ]
+}

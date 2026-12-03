@@ -48,8 +48,16 @@ UB_STATIONS = [
 ]
 
 
+# NSO reverted/renamed stations again in Nov 2026; map new spellings to the same stations.
+ALIASES = {"1stmicrodistrict": "takhilt1stmicrodistrict", "100ndail32ndtoirog": "100ail32toirog",
+           "officerspalace": "ofitseruudiinordon",
+           "tsakhilgaanstantskharkhorinmarket": "tsakhilgaanstantskharkhorinzakh",
+           "bayakhoshuu": "bayankhoshuu", "248thkindergarten": "248ndtsetserleg"}
+
+
 def key(name):
-    return re.sub(r"[^a-z0-9]", "", name.lower())
+    k = re.sub(r"[^a-z0-9]", "", name.lower())
+    return ALIASES.get(k, k)
 
 
 def fetch(v, lang, out):

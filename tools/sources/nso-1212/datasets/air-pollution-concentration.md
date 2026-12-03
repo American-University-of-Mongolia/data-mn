@@ -3,7 +3,7 @@
 **Dataset ID**: `air-pollution-concentration`
 **Source**: National Statistics Office of Mongolia (1212.mn)
 **Path**: Economy, environment → Environment → CONCENTRATION OF AIR POLLUTION, by location, by month
-**Tables** (TABLE SWITCH 2026-10-12, source updated 2026-10-08):
+**Tables** (TABLE SWITCH 2026-10-12, source updated 2026-11-06):
 - `DT_NSO_2400_015V1.px` — SULPHUR DIOXIDE, by location, by month (ХҮХЭРЛЭГ ХИЙ, станцын байршил, сараар)
 - `DT_NSO_2400_015V4.px` — PARTICULATE MATTER PM10, by location, by month
 - `DT_NSO_2400_015V5.px` — PARTICULATE MATTER PM2.5, by location, by month
@@ -50,9 +50,9 @@ note saying this. Update its numbers on every refresh.
 - **Geography**: Ulaanbaatar only
 - **Columns EN**: `month`, `pollutant`, `value_mg_m3` (pollutant: PM2.5, PM10, SO2)
 - **Columns MN**: `сар`, `бохирдуулагч`, `утга_мг_м3` (Тоосонцор PM2.5, Тоосонцор PM10, Хүхэрлэг хий SO₂)
-- **Format**: Long form, 704 rows (v3)
+- **Format**: Long form, 707 rows (v4)
 - **Unit**: mg/m³
-- **Date range**: 2002-02 to 2026-09
+- **Date range**: 2002-02 to 2026-10
 
 ## Data quality checks
 

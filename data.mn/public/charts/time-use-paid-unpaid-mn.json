@@ -1,0 +1,227 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "url": "/datasets/time-use-paid-unpaid-mn.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "он": "number",
+        "өдөрт_зарцуулсан_минут": "number"
+      }
+    }
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 16,
+      "titlePadding": 10,
+      "labelColor": "#64748b",
+      "titleColor": "#334155"
+    },
+    "legend": {
+      "labelFontSize": 13,
+      "symbolType": "square"
+    }
+  },
+  "params": [
+    {
+      "name": "surveyYear",
+      "value": 2023,
+      "bind": {
+        "input": "select",
+        "name": "Судалгааны он",
+        "options": [
+          2011,
+          2015,
+          2019,
+          2023
+        ],
+        "labels": [
+          "2011*",
+          "2015*",
+          "2019",
+          "2023"
+        ]
+      }
+    }
+  ],
+  "transform": [
+    {
+      "calculate": "split(datum['үзүүлэлт'], ' / ')[0]",
+      "as": "group"
+    },
+    {
+      "calculate": "split(datum['үзүүлэлт'], ' / ')[1]",
+      "as": "activity"
+    },
+    {
+      "filter": {
+        "field": "group",
+        "oneOf": [
+          "Эмэгтэй",
+          "Эрэгтэй"
+        ]
+      }
+    },
+    {
+      "filter": "datum['он'] == surveyYear"
+    },
+    {
+      "calculate": "datum.activity == 'Цалин хөлстэй ажил' ? 0 : 1",
+      "as": "order"
+    },
+    {
+      "calculate": "datum['өдөрт_зарцуулсан_минут'] / 60",
+      "as": "hours"
+    },
+    {
+      "stack": "hours",
+      "groupby": [
+        "group"
+      ],
+      "sort": [
+        {
+          "field": "order"
+        }
+      ],
+      "as": [
+        "begin",
+        "end"
+      ]
+    },
+    {
+      "calculate": "(datum.begin + datum.end) / 2",
+      "as": "midpoint"
+    },
+    {
+      "calculate": "floor(datum['өдөрт_зарцуулсан_минут']/60) + ':' + format(datum['өдөрт_зарцуулсан_минут']%60, '02d')",
+      "as": "clock"
+    }
+  ],
+  "encoding": {
+    "y": {
+      "field": "group",
+      "type": "nominal",
+      "sort": [
+        "Эмэгтэй",
+        "Эрэгтэй"
+      ],
+      "axis": {
+        "title": null,
+        "ticks": false,
+        "domain": false,
+        "labelPadding": 8
+      }
+    },
+    "tooltip": [
+      {
+        "field": "group",
+        "type": "nominal",
+        "title": "Бүлэг"
+      },
+      {
+        "field": "activity",
+        "type": "nominal",
+        "title": "Ажлын төрөл"
+      },
+      {
+        "field": "clock",
+        "type": "nominal",
+        "title": "Цаг, минут"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "height": {
+          "band": 0.82
+        }
+      },
+      "encoding": {
+        "x": {
+          "field": "begin",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              10
+            ]
+          },
+          "axis": {
+            "title": "Өдөрт зарцуулсан цаг",
+            "values": [
+              0,
+              2,
+              4,
+              6,
+              8,
+              10
+            ]
+          }
+        },
+        "x2": {
+          "field": "end"
+        },
+        "color": {
+          "field": "activity",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Цалин хөлстэй ажил",
+              "Цалин хөлсгүй ажил"
+            ],
+            "range": [
+              "#315b96",
+              "#a64a27"
+            ]
+          },
+          "legend": {
+            "title": null,
+            "orient": "bottom",
+            "direction": "horizontal"
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontWeight": "bold",
+        "fontSize": 13,
+        "color": "white"
+      },
+      "encoding": {
+        "x": {
+          "field": "midpoint",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              10
+            ]
+          },
+          "axis": {
+            "title": "Өдөрт зарцуулсан цаг",
+            "values": [
+              0,
+              2,
+              4,
+              6,
+              8,
+              10
+            ]
+          }
+        },
+        "text": {
+          "field": "clock",
+          "type": "nominal"
+        }
+      }
+    }
+  ]
+}

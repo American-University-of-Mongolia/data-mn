@@ -1,0 +1,17 @@
+{
+  "dataset_id": "mrpam-budget-revenue",
+  "version": 4,
+  "created_at": "2026-12-10T07:05:19Z",
+  "data_as_of": "2026-10-31",
+  "coverage_time_start": "2021-01",
+  "coverage_time_end": "2026-10",
+  "coverage_frequency": "monthly",
+  "row_count": 444,
+  "column_count": 6,
+  "data_hash_sha256": "f7e3adf2617126b132a649408814d52f59abf9b0b6ae5d3278b888e346f20c95",
+  "source": {
+    "id": "mrpam",
+    "report": "2026.10 opendata (2).pdf",
+    "report_url": "https://mrpam.gov.mn/public/pages/732/2026.10%20opendata%20%282%29.pdf"
+  }
+}

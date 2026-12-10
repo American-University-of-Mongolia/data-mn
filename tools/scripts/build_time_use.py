@@ -139,6 +139,16 @@ def build(lang, source):
     }
 
 
+def log_registration(registry):
+    history = registry.get_recent_activity(dataset_id=SLUG, limit=-1)
+    if any(row["action"] == "add" and row["status"] == "success" for row in history):
+        return
+    registry.log_activity(
+        "add", "success", "Registered v1 of the four-round time-use survey dataset.",
+        dataset_id=SLUG, source_id="nso-1212", details={"version": 1},
+    )
+
+
 def register():
     sys.path.insert(0, str(ROOT / "tools"))
     from registry.registry import Dataset, Registry, Version
@@ -152,6 +162,7 @@ def register():
     if versions:
         if versions[0].version != 1 or versions[0].data_hash != digest:
             raise ValueError("The registered snapshot differs from this transcription")
+        log_registration(registry)
         return
     if dataset is None:
         registry.add_dataset(Dataset(
@@ -177,6 +188,7 @@ def register():
         source_raw_files=[str((VERSION / "raw/time-use-trends.csv").relative_to(ROOT))],
         change_type="initial", change_summary="Four time-use survey rounds, 2011–2023.",
     ))
+    log_registration(registry)
 
 
 if __name__ == "__main__":

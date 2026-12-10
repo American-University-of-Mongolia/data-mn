@@ -20,6 +20,6 @@ python3 tools/scripts/validate_dataset.py --all time-use-paid-unpaid --base-dir 
 
 The builder verifies the reviewed transcription before regenerating the versioned and public CSVs, four chart specifications and both page-language workbooks. Excel uses the repository's shared openpyxl exporter. Each workbook contains four survey years and six series, with integer minutes and an asterisk on the two unweighted rounds.
 
-To register the checked files on the current main registry, run `python3 tools/scripts/build_time_use.py --register`. Repeating the command verifies the existing version. The initial registry diff should add one dataset and one version. The maintainer can publish the slug at merge time with `(cd tools && python3 -m registry publish time-use-paid-unpaid)`.
+To register the checked files on the current main registry, run `python3 tools/scripts/build_time_use.py --register`. The initial registry diff should add one dataset, its v1 version and one activity log entry. Repeating the command verifies the existing version and preserves the single registration entry. The maintainer can publish the slug at merge time with `(cd tools && python3 -m registry publish time-use-paid-unpaid)`.
 
 For a new survey round, check the source report's activity definitions, population and weighting first. Archive the new transcription under the next version, retain the earlier snapshot and update the survey choices, weighting notes, dates, numerical claims and chart ranges before publishing.

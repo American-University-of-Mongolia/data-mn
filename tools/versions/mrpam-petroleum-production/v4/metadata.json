@@ -1,0 +1,17 @@
+{
+  "dataset_id": "mrpam-petroleum-production",
+  "version": 4,
+  "created_at": "2026-12-10T07:05:19Z",
+  "data_as_of": "2026-10-31",
+  "coverage_time_start": "2021-01",
+  "coverage_time_end": "2026-10",
+  "coverage_frequency": "monthly",
+  "row_count": 70,
+  "column_count": 4,
+  "data_hash_sha256": "d06ab0d3479dbe6ba81d0448a968e9e0434c2f13c9ff1f0c065d7ac52e1328eb",
+  "source": {
+    "id": "mrpam",
+    "report": "2026.10 opendata (2).pdf",
+    "report_url": "https://mrpam.gov.mn/public/pages/732/2026.10%20opendata%20%282%29.pdf"
+  }
+}

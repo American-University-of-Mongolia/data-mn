@@ -1,0 +1,17 @@
+{
+  "dataset_id": "mrpam-commodity-prices",
+  "version": 4,
+  "created_at": "2026-12-10T07:05:19Z",
+  "data_as_of": "2026-10-31",
+  "coverage_time_start": "2021-01",
+  "coverage_time_end": "2026-10",
+  "coverage_frequency": "monthly",
+  "row_count": 1036,
+  "column_count": 5,
+  "data_hash_sha256": "ac86ff617eb71c6fa7ef5b46ee245d38bee6faa27c61fec2a0ba7be1ce9f225c",
+  "source": {
+    "id": "mrpam",
+    "report": "2026.10 opendata (2).pdf",
+    "report_url": "https://mrpam.gov.mn/public/pages/732/2026.10%20opendata%20%282%29.pdf"
+  }
+}

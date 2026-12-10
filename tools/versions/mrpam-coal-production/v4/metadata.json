@@ -1,0 +1,17 @@
+{
+  "dataset_id": "mrpam-coal-production",
+  "version": 4,
+  "created_at": "2026-12-10T07:05:19Z",
+  "data_as_of": "2026-10-31",
+  "coverage_time_start": "2021-01",
+  "coverage_time_end": "2026-10",
+  "coverage_frequency": "monthly",
+  "row_count": 70,
+  "column_count": 5,
+  "data_hash_sha256": "2ecb16b78fab18cc29987a1dcfb9662112f18bbe26a0cc713a4fbc76d5b9faed",
+  "source": {
+    "id": "mrpam",
+    "report": "2026.10 opendata (2).pdf",
+    "report_url": "https://mrpam.gov.mn/public/pages/732/2026.10%20opendata%20%282%29.pdf"
+  }
+}

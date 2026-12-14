@@ -139,10 +139,10 @@ z
     <text style="font-weight: 700; font-size: 12.96px; font-family: 'Segoe UI'; text-anchor: start; fill: #172f3a" x="282.24" y="124.56" transform="rotate(-0 282.24 124.56)">November games</text>
    </g>
    <g id="text_7">
-    <text style="font-weight: 700; font-size: 11.52px; font-family: 'Segoe UI'; text-anchor: end; fill: #172f3a" x="509.76" y="116.64" transform="rotate(-0 509.76 116.64)">Full days</text>
+    <text style="font-weight: 700; font-size: 11.52px; font-family: 'Segoe UI'; text-anchor: end; fill: #172f3a" x="509.76" y="115">Full days</text>
    </g>
    <g id="text_8">
-    <text style="font-weight: 700; font-size: 11.52px; font-family: 'Segoe UI'; text-anchor: end; fill: #172f3a" x="509.76" y="130.32" transform="rotate(-0 509.76 130.32)">between games</text>
+    <text style="font-weight: 700; font-size: 11.52px; font-family: 'Segoe UI'; text-anchor: end; fill: #172f3a" x="509.76" y="132">between games</text>
    </g>
    <g id="text_9">
     <text style="font-size: 9.36px; font-family: 'Segoe UI'; text-anchor: middle; fill: #415960" x="126" y="244.08" transform="rotate(-0 126 244.08)">0</text>

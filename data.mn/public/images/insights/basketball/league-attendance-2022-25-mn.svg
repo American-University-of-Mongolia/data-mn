@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="456" viewBox="0 0 720 456"
+     lang="mn" role="img" aria-labelledby="title desc">
+  <title id="title">2024–25 оны улирал хүртэл лигийн үзэгчдийн тоо өсжээ</title>
+  <desc id="desc">Лигийн үзэгчдийн дундаж тоо 2022–23 онд 900, 2023–24 онд 1,100, 2024–25 онд 1,200–1,300 байв. Ямар тоглолтуудыг хамруулсан, үзэгчдийг нэг тоглолтоор эсвэл нэг тасалбарт багтсан тоглолтуудаар тоолсон эсэх нь тодорхойгүй.</desc>
+  <style>
+    text { font: 17px 'Segoe UI', Arial, sans-serif; fill: #172f3a }
+    .label { font-size: 14px; font-weight: 700; fill: #276963 }
+    .headline { font: bold 29px Georgia, 'Times New Roman', serif }
+    .axis text { font-size: 14px; text-anchor: middle; fill: #415960 }
+    .season text { font-size: 21px; font-weight: 700 }
+    .count text { font-size: 22px; font-weight: 700; fill: #276963; text-anchor: end }
+    .notes text { fill: #415960; font-size: 15px }
+    a text { fill: #276963; font-size: 15px }
+  </style>
+  <rect width="720" height="456" fill="#fcfcf7"/>
+  <text x="26" y="32" class="label">DATA.MN　/　МОНГОЛЫН САГСАН БӨМБӨГ</text>
+  <text x="26" y="77" class="headline">Гурван улиралд үзэгчдийн тоо өсжээ</text>
+  <text x="26" y="112">Үзэгчдийн дундаж тоо улирлаар, 2025 оны тавдугаар сарын ярилцлагаас</text>
+  <path d="M26 136H694 M26 348H694 M172 163V310 M302 163V310 M432 163V310" stroke="#cddad6"/>
+  <g class="axis">
+    <text x="172" y="332">0</text><text x="302" y="332">500</text><text x="432" y="332">1,000</text>
+  </g>
+  <g class="season">
+    <text x="26" y="191">2022–23</text>
+    <text x="26" y="243">2023–24</text>
+    <text x="26" y="295">2024–25</text>
+  </g>
+  <path d="M172 184H406 M172 236H458 M172 288H484" stroke="#ebf1ec" stroke-width="5"/>
+  <g fill="#276963">
+    <circle cx="406" cy="184" r="6"/>
+    <circle cx="458" cy="236" r="6"/>
+  </g>
+  <path d="M484 288H510" stroke="#276963" stroke-width="8"/>
+  <path d="M484 278V298 M510 278V298" stroke="#276963" stroke-width="3"/>
+  <g class="count">
+    <text x="694" y="192">900</text>
+    <text x="694" y="244">1,100</text>
+    <text x="694" y="296">1,200–1,300</text>
+  </g>
+  <g class="notes">
+    <text x="26" y="376">Ямар тоглолтуудыг хамруулсан, үзэгчдийг тоглолт бүрээр тоолсон уу, эсвэл нэг</text>
+    <text x="26" y="398">тасалбараар үзэх тоглолтуудыг хамтад нь тооцсон уу гэдгийг тодруулаагүй.</text>
+  </g>
+  <a href="https://www.graph.mn/news/3114">
+    <text x="26" y="432">Graph.mn, С.Төгсжаргал, Л.Золбоо нартай хийсэн ярилцлага, 2025 оны 5-р сарын 30</text>
+  </a>
+</svg>

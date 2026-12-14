@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="529.92pt" height="331.92pt" viewBox="0 0 529.92 331.92" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-desc"><title id="figure-title">League crowds grew through 2024–25</title><desc id="figure-desc">Reported league averages: 900 spectators in 2022–23, 1,100 in 2023–24, and a reported range of 1,200–1,300 in 2024–25. The interview did not specify which competitions or counting unit were included.</desc>
+ <title>League crowds grew through 2024–25</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>League crowds grew through 2024–25</dc:title>
+    <dc:date>2026-12-08T22:34:29.190587</dc:date>
+    <dc:description>Reported league averages: 900 spectators in 2022–23, 1,100 in 2023–24, and a reported range of 1,200–1,300 in 2024–25. The interview did not specify which competitions or counting unit were included.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 331.92
+L 529.92 331.92
+L 529.92 0
+L 0 0
+z
+" style="fill: #fcfcf7"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 20.88 101.52
+L 509.76 101.52
+" clip-path="url(#p3ac01f1550)" style="fill: none; stroke: #cddad6"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 129.6 122.4
+L 129.6 227.52
+" clip-path="url(#p3ac01f1550)" style="fill: none; stroke: #cddad6"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 225.771429 122.4
+L 225.771429 227.52
+" clip-path="url(#p3ac01f1550)" style="fill: none; stroke: #cddad6"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 321.942857 122.4
+L 321.942857 227.52
+" clip-path="url(#p3ac01f1550)" style="fill: none; stroke: #cddad6"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 129.6 136.8
+L 302.708571 136.8
+" clip-path="url(#p3ac01f1550)" style="fill: none; stroke: #ebf1ec; stroke-width: 4"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 129.6 174.96
+L 341.177143 174.96
+" clip-path="url(#p3ac01f1550)" style="fill: none; stroke: #ebf1ec; stroke-width: 4"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 129.6 213.12
+L 360.411429 213.12
+" clip-path="url(#p3ac01f1550)" style="fill: none; stroke: #ebf1ec; stroke-width: 4"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 20.88 259.92
+L 509.76 259.92
+" clip-path="url(#p3ac01f1550)" style="fill: none; stroke: #cddad6"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.08px; font-family: 'Segoe UI'; text-anchor: start; fill: #276963" x="20.88" y="24.48" transform="rotate(-0 20.88 24.48)">DATA.MN   /   MONGOLIAN BASKETBALL</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 24.48px; font-family: 'Georgia'; text-anchor: start; fill: #172f3a" x="19.44" y="59.76" transform="rotate(-0 19.44 59.76)">League crowds grew through 2024–25</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 13.68px; font-family: 'Segoe UI'; text-anchor: start; fill: #172f3a" x="20.88" y="85.68" transform="rotate(-0 20.88 85.68)">Average spectators by season, as reported in a May 2025 interview</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #415960" x="129.6" y="246.24" transform="rotate(-0 129.6 246.24)">0</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #415960" x="225.771429" y="246.24" transform="rotate(-0 225.771429 246.24)">500</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #415960" x="321.942857" y="246.24" transform="rotate(-0 321.942857 246.24)">1,000</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 15.12px; font-family: 'Segoe UI'; text-anchor: start; fill: #172f3a" x="20.88" y="141.12" transform="rotate(-0 20.88 141.12)">2022–23</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 16.56px; font-family: 'Segoe UI'; text-anchor: end; fill: #276963" x="509.76" y="141.84" transform="rotate(-0 509.76 141.84)">900</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 15.12px; font-family: 'Segoe UI'; text-anchor: start; fill: #172f3a" x="20.88" y="179.28" transform="rotate(-0 20.88 179.28)">2023–24</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 16.56px; font-family: 'Segoe UI'; text-anchor: end; fill: #276963" x="509.76" y="180" transform="rotate(-0 509.76 180)">1,100</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 15.12px; font-family: 'Segoe UI'; text-anchor: start; fill: #172f3a" x="20.88" y="217.44" transform="rotate(-0 20.88 217.44)">2024–25</text>
+   </g>
+   <g id="line2d_9">
+    <path d="M 360.411429 213.12
+L 379.645714 213.12
+" clip-path="url(#p3ac01f1550)" style="fill: none; stroke: #276963; stroke-width: 6"/>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 16.56px; font-family: 'Segoe UI'; text-anchor: end; fill: #276963" x="509.76" y="218.16" transform="rotate(-0 509.76 218.16)">1,200–1,300</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 12.24px; font-family: 'Segoe UI'; text-anchor: start; fill: #415960" x="20.88" y="280.08" transform="rotate(-0 20.88 280.08)">Graph gave a range for 2024–25. The interview does not specify which games</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11.52px; font-family: 'Segoe UI'; text-anchor: start; fill: #415960" x="20.88" y="297.36" transform="rotate(-0 20.88 297.36)">were included or whether spectators were counted per game or per ticketed session.</text>
+   </g>
+   <g id="text_15">
+    <a xlink:href="https://www.graph.mn/news/3114">
+     <text style="font-size: 10.8px; font-family: 'Segoe UI'; text-anchor: start; fill: #276963" x="20.88" y="319.68" transform="rotate(-0 20.88 319.68)">Graph interview with the federation and arena operator, May 30, 2025.</text>
+    </a>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m95b66716cc" d="M 0 4.301163
+C 1.140682 4.301163 2.234798 3.847965 3.041381 3.041381
+C 3.847965 2.234798 4.301163 1.140682 4.301163 0
+C 4.301163 -1.140682 3.847965 -2.234798 3.041381 -3.041381
+C 2.234798 -3.847965 1.140682 -4.301163 0 -4.301163
+C -1.140682 -4.301163 -2.234798 -3.847965 -3.041381 -3.041381
+C -3.847965 -2.234798 -4.301163 -1.140682 -4.301163 0
+C -4.301163 1.140682 -3.847965 2.234798 -3.041381 3.041381
+C -2.234798 3.847965 -1.140682 4.301163 0 4.301163
+z
+" style="stroke: #276963"/>
+    </defs>
+    <g clip-path="url(#p3ac01f1550)">
+     <use xlink:href="#m95b66716cc" x="302.708571" y="136.8" style="fill: #276963; stroke: #276963"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#p3ac01f1550)">
+     <use xlink:href="#m95b66716cc" x="341.177143" y="174.96" style="fill: #276963; stroke: #276963"/>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <path d="M 360.411429 206.64
+L 360.411429 219.6
+" clip-path="url(#p3ac01f1550)" style="fill: none; stroke: #276963; stroke-width: 2.1"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 379.645714 206.64
+L 379.645714 219.6
+" clip-path="url(#p3ac01f1550)" style="fill: none; stroke: #276963; stroke-width: 2.1"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3ac01f1550">
+   <rect x="0" y="0" width="529.92" height="331.92"/>
+  </clipPath>
+ </defs>
+</svg>

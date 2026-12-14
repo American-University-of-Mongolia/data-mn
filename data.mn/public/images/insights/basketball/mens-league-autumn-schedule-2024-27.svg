@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="529.92pt" height="321.12pt" viewBox="0 0 529.92 321.12" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-desc"><title id="figure-title">October went from 29 games to 56</title><desc id="figure-desc">The league played 26, 29 and 56 games in October and 19, 26 and 27 in November. The median number of full days between games for the same team was three in 2024–25, three in 2025–26 and one in 2026–27.</desc>
+ <title>October went from 29 games to 56</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>October went from 29 games to 56</dc:title>
+    <dc:date>2026-12-09T12:35:22.620033</dc:date>
+    <dc:description>The league played 26, 29 and 56 games in October and 19, 26 and 27 in November. The median number of full days between games for the same team was three in 2024–25, three in 2025–26 and one in 2026–27.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 321.12
+L 529.92 321.12
+L 529.92 0
+L 0 0
+z
+" style="fill: #fcfcf7"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 20.88 101.52
+L 509.76 101.52
+" clip-path="url(#pcf3f393a91)" style="fill: none; stroke: #cddad6"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 126 141.84
+L 126 227.52
+" clip-path="url(#pcf3f393a91)" style="fill: none; stroke: #cddad6"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 178.56 141.84
+L 178.56 227.52
+" clip-path="url(#pcf3f393a91)" style="fill: none; stroke: #cddad6"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 231.12 141.84
+L 231.12 227.52
+" clip-path="url(#pcf3f393a91)" style="fill: none; stroke: #cddad6"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 282.24 141.84
+L 282.24 227.52
+" clip-path="url(#pcf3f393a91)" style="fill: none; stroke: #cddad6"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 334.8 141.84
+L 334.8 227.52
+" clip-path="url(#pcf3f393a91)" style="fill: none; stroke: #cddad6"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 387.36 141.84
+L 387.36 227.52
+" clip-path="url(#pcf3f393a91)" style="fill: none; stroke: #cddad6"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 20.88 257.76
+L 509.76 257.76
+" clip-path="url(#pcf3f393a91)" style="fill: none; stroke: #cddad6"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 126 147.6
+L 171.552 147.6
+L 171.552 159.12
+L 126 159.12
+z
+" clip-path="url(#pcf3f393a91)" style="fill: #276963"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 126 180
+L 176.808 180
+L 176.808 191.52
+L 126 191.52
+z
+" clip-path="url(#pcf3f393a91)" style="fill: #276963"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 126 212.4
+L 224.112 212.4
+L 224.112 223.92
+L 126 223.92
+z
+" clip-path="url(#pcf3f393a91)" style="fill: #a84025"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 282.24 147.6
+L 315.528 147.6
+L 315.528 159.12
+L 282.24 159.12
+z
+" clip-path="url(#pcf3f393a91)" style="fill: #276963"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 282.24 180
+L 327.792 180
+L 327.792 191.52
+L 282.24 191.52
+z
+" clip-path="url(#pcf3f393a91)" style="fill: #276963"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 282.24 212.4
+L 329.544 212.4
+L 329.544 223.92
+L 282.24 223.92
+z
+" clip-path="url(#pcf3f393a91)" style="fill: #a84025"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.08px; font-family: 'Segoe UI'; text-anchor: start; fill: #276963" x="20.88" y="24.48" transform="rotate(-0 20.88 24.48)">DATA.MN   /   MONGOLIA’S MEN’S NATIONAL BASKETBALL LEAGUE</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 25.2px; font-family: 'Georgia'; text-anchor: start; fill: #172f3a" x="19.44" y="59.76" transform="rotate(-0 19.44 59.76)">October went from 29 games to 56</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 13.68px; font-family: 'Segoe UI'; text-anchor: start; fill: #172f3a" x="20.88" y="85.68" transform="rotate(-0 20.88 85.68)">The league added 27 games in October 2026 and one in November</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11.52px; font-family: 'Segoe UI'; text-anchor: start; fill: #415960" x="20.88" y="124.56" transform="rotate(-0 20.88 124.56)">Season</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12.96px; font-family: 'Segoe UI'; text-anchor: start; fill: #172f3a" x="126" y="124.56" transform="rotate(-0 126 124.56)">October games</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12.96px; font-family: 'Segoe UI'; text-anchor: start; fill: #172f3a" x="282.24" y="124.56" transform="rotate(-0 282.24 124.56)">November games</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11.52px; font-family: 'Segoe UI'; text-anchor: end; fill: #172f3a" x="509.76" y="116.64" transform="rotate(-0 509.76 116.64)">Full days</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 11.52px; font-family: 'Segoe UI'; text-anchor: end; fill: #172f3a" x="509.76" y="130.32" transform="rotate(-0 509.76 130.32)">between games</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.36px; font-family: 'Segoe UI'; text-anchor: middle; fill: #415960" x="126" y="244.08" transform="rotate(-0 126 244.08)">0</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.36px; font-family: 'Segoe UI'; text-anchor: middle; fill: #415960" x="178.56" y="244.08" transform="rotate(-0 178.56 244.08)">30</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9.36px; font-family: 'Segoe UI'; text-anchor: middle; fill: #415960" x="231.12" y="244.08" transform="rotate(-0 231.12 244.08)">60</text>
+   </g>
+   <g id="text_12">
+    <a xlink:href="https://www.koo.mn/basketball/men/deed-league/results/2024-25/">
+     <text style="font-weight: 700; font-size: 12.96px; font-family: 'Segoe UI'; text-anchor: start; fill: #276963" x="176.592" y="157.68" transform="rotate(-0 176.592 157.68)">26</text>
+    </a>
+   </g>
+   <g id="text_13">
+    <a xlink:href="https://mongolia.basketball/en/competitions/league/schedule?season=c1a0488c-31a5-429d-8254-3b27aa45e702&amp;type=regular&amp;month=2025-10">
+     <text style="font-weight: 700; font-size: 12.96px; font-family: 'Segoe UI'; text-anchor: start; fill: #276963" x="181.848" y="190.08" transform="rotate(-0 181.848 190.08)">29</text>
+    </a>
+   </g>
+   <g id="text_14">
+    <a xlink:href="https://mongolia.basketball/en/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&amp;type=regular&amp;month=2026-10">
+     <text style="font-weight: 700; font-size: 12.96px; font-family: 'Segoe UI'; text-anchor: start; fill: #a84025" x="229.152" y="222.48" transform="rotate(-0 229.152 222.48)">56</text>
+    </a>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.36px; font-family: 'Segoe UI'; text-anchor: middle; fill: #415960" x="282.24" y="244.08" transform="rotate(-0 282.24 244.08)">0</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.36px; font-family: 'Segoe UI'; text-anchor: middle; fill: #415960" x="334.8" y="244.08" transform="rotate(-0 334.8 244.08)">30</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.36px; font-family: 'Segoe UI'; text-anchor: middle; fill: #415960" x="387.36" y="244.08" transform="rotate(-0 387.36 244.08)">60</text>
+   </g>
+   <g id="text_18">
+    <a xlink:href="https://www.koo.mn/basketball/men/deed-league/results/2024-25/">
+     <text style="font-weight: 700; font-size: 12.96px; font-family: 'Segoe UI'; text-anchor: start; fill: #276963" x="320.568" y="157.68" transform="rotate(-0 320.568 157.68)">19</text>
+    </a>
+   </g>
+   <g id="text_19">
+    <a xlink:href="https://mongolia.basketball/en/competitions/league/schedule?season=c1a0488c-31a5-429d-8254-3b27aa45e702&amp;type=regular&amp;month=2025-11">
+     <text style="font-weight: 700; font-size: 12.96px; font-family: 'Segoe UI'; text-anchor: start; fill: #276963" x="332.832" y="190.08" transform="rotate(-0 332.832 190.08)">26</text>
+    </a>
+   </g>
+   <g id="text_20">
+    <a xlink:href="https://mongolia.basketball/en/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&amp;type=regular&amp;month=2026-11">
+     <text style="font-weight: 700; font-size: 12.96px; font-family: 'Segoe UI'; text-anchor: start; fill: #a84025" x="334.584" y="222.48" transform="rotate(-0 334.584 222.48)">27</text>
+    </a>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 14.4px; font-family: 'Segoe UI'; text-anchor: start; fill: #172f3a" x="20.88" y="158.4" transform="rotate(-0 20.88 158.4)">2024–25</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 15.12px; font-family: 'Segoe UI'; text-anchor: end; fill: #172f3a" x="509.76" y="158.4" transform="rotate(-0 509.76 158.4)">3 days</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 14.4px; font-family: 'Segoe UI'; text-anchor: start; fill: #172f3a" x="20.88" y="190.8" transform="rotate(-0 20.88 190.8)">2025–26</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 15.12px; font-family: 'Segoe UI'; text-anchor: end; fill: #172f3a" x="509.76" y="190.8" transform="rotate(-0 509.76 190.8)">3 days</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 14.4px; font-family: 'Segoe UI'; text-anchor: start; fill: #a84025" x="20.88" y="223.2" transform="rotate(-0 20.88 223.2)">2026–27</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 15.12px; font-family: 'Segoe UI'; text-anchor: end; fill: #a84025" x="509.76" y="223.2" transform="rotate(-0 509.76 223.2)">1 day</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 11.52px; font-family: 'Segoe UI'; text-anchor: start; fill: #415960" x="20.88" y="277.92" transform="rotate(-0 20.88 277.92)">Full days between games are the league median for October and November.</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 11.52px; font-family: 'Segoe UI'; text-anchor: start; fill: #415960" x="20.88" y="293.76" transform="rotate(-0 20.88 293.76)">When a team plays on Monday and again on Wednesday, only Tuesday counts.</text>
+   </g>
+   <g id="text_29">
+    <a xlink:href="https://www.koo.mn/basketball/men/deed-league/results/2024-25/">
+     <text style="font-size: 10.8px; font-family: 'Segoe UI'; text-anchor: start; fill: #276963" x="20.88" y="313.2" transform="rotate(-0 20.88 313.2)">Koo.mn (2024–25)</text>
+    </a>
+   </g>
+   <g id="text_30">
+    <a xlink:href="https://mongolia.basketball/en/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&amp;type=regular&amp;month=2026-10">
+     <text style="font-size: 10.8px; font-family: 'Segoe UI'; text-anchor: start; fill: #276963" x="137.52" y="313.2" transform="rotate(-0 137.52 313.2)">Mongolian Basketball Association (2025–26 and 2026–27)</text>
+    </a>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcf3f393a91">
+   <rect x="0" y="0" width="529.92" height="321.12"/>
+  </clipPath>
+ </defs>
+</svg>

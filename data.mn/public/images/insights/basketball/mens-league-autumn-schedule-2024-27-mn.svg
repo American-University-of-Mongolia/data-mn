@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="456" viewBox="0 0 720 456"
+     lang="mn" role="img" aria-labelledby="title desc">
+  <title id="title">Аравдугаар сарын тоглолтын тоо 29-өөс 56 болжээ</title>
+  <desc id="desc">2024–25, 2025–26, 2026–27 оны улирлуудад аравдугаар сард 26, 29, 56 тоглолт, арваннэгдүгээр сард 19, 26, 27 тоглолт болов. Нэг багийн дараалсан тоглолтын хоорондох бүтэн өдрийн тооны медиан 3, 3, 1 байв.</desc>
+  <style>
+    text { font: 16px 'Segoe UI', Arial, sans-serif; fill: #172f3a }
+    .label { font-size: 14px; font-weight: 700; fill: #276963 }
+    .headline { font: bold 29px Georgia, 'Times New Roman', serif }
+    .header text { font-weight: 700 }
+    .axis text { font-size: 13px; text-anchor: middle; fill: #415960 }
+    .row text { font-weight: 700; font-size: 19px }
+    .row rect, .row .count { fill: #276963 }
+    .latest rect, .latest text, .latest .count { fill: #a84025 }
+    .notes text { fill: #415960; font-size: 15px }
+    a text { fill: #276963; font-size: 15px }
+  </style>
+  <rect width="720" height="456" fill="#fcfcf7"/>
+  <text x="26" y="32" class="label">DATA.MN　/　ЭРЭГТЭЙЧҮҮДИЙН ҮНДЭСНИЙ ДЭЭД ЛИГ</text>
+  <text x="26" y="77" class="headline">10-р сарын тоглолтын тоо 29-өөс 56 болжээ</text>
+  <text x="26" y="112">Өнгөрсөн оныхоос 2026 оны 10-р сард 27, 11-р сард нэг тоглолтоор илүү байв.</text>
+  <path d="M26 136H694 M26 348H694" stroke="#cddad6"/>
+  <g class="header">
+    <text x="26" y="171">Улирал</text>
+    <text x="158" y="171">10-р сарын тоглолт</text>
+    <text x="360" y="171">11-р сарын тоглолт</text>
+    <text x="694" y="161" text-anchor="end">Тоглолт хоорондын</text>
+    <text x="694" y="181" text-anchor="end">бүтэн өдөр</text>
+  </g>
+  <!-- Both scales start at zero and use 2.5 units per game. -->
+  <path d="M158 193V309 M233 193V309 M308 193V309 M360 193V309 M435 193V309 M510 193V309" stroke="#cddad6"/>
+  <g class="axis">
+    <text x="158" y="330">0</text><text x="233" y="330">30</text><text x="308" y="330">60</text>
+    <text x="360" y="330">0</text><text x="435" y="330">30</text><text x="510" y="330">60</text>
+  </g>
+  <g class="row">
+    <text x="26" y="214">2024–25</text>
+    <rect x="158" y="199" width="65" height="16"/><text x="230" y="214" class="count">26</text>
+    <rect x="360" y="199" width="47.5" height="16"/><text x="414.5" y="214" class="count">19</text>
+    <text x="694" y="214" text-anchor="end">3 өдөр</text>
+  </g>
+  <g class="row">
+    <text x="26" y="258">2025–26</text>
+    <rect x="158" y="243" width="72.5" height="16"/><text x="237.5" y="258" class="count">29</text>
+    <rect x="360" y="243" width="65" height="16"/><text x="432" y="258" class="count">26</text>
+    <text x="694" y="258" text-anchor="end">3 өдөр</text>
+  </g>
+  <g class="row latest">
+    <text x="26" y="302">2026–27</text>
+    <rect x="158" y="287" width="140" height="16"/><text x="305" y="302" class="count">56</text>
+    <rect x="360" y="287" width="67.5" height="16"/><text x="434.5" y="302" class="count">27</text>
+    <text x="694" y="302" text-anchor="end">1 өдөр</text>
+  </g>
+  <g class="notes">
+    <text x="26" y="376">Хоёр сарын турш баг бүрийн дараалсан тоглолтын хооронд хэдэн бүтэн өдөр</text>
+    <text x="26" y="398">байсныг тоолж, медианыг олов. Даваа, лхагвад тогловол зөвхөн мягмар гараг үлдэнэ.</text>
+  </g>
+  <a href="https://www.koo.mn/basketball/men/deed-league/results/2024-25/">
+    <text x="26" y="432">Koo.mn (2024–25)</text>
+  </a>
+  <a href="https://mongolia.basketball/mn/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&amp;type=regular&amp;month=2026-10">
+    <text x="184" y="432">Монголын сагсан бөмбөгийн холбоо (2025–26, 2026–27)</text>
+  </a>
+</svg>

@@ -22,7 +22,7 @@ Run comprehensive validation across all data.mn datasets and generate a report.
 ### Step 1: Get Dataset List
 
 ```bash
-cd /home/ritz/Insync/robert@aum.edu.mn/Google\ Drive/data/data.mn
+cd data.mn   # from the repository root
 ls src/data/data/en/*.mdx | xargs -n1 basename | sed 's/.mdx//'
 ```
 

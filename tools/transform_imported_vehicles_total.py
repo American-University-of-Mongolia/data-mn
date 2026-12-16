@@ -12,7 +12,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).parent))
 
 def main():
-    base_dir = Path("/Users/ritz/Library/CloudStorage/GoogleDrive-robert@aum.edu.mn/My Drive/data/data.mn")
+    base_dir = Path(__file__).resolve().parents[1] / "data.mn"
 
     # Load raw data
     en_raw = pd.read_csv("/tmp/imported-vehicles-test/nso-1200-013v5-en.csv")

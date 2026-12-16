@@ -272,8 +272,23 @@ Read-only agent for searching and checking sources:
 | Bank of Mongolia | `mongolbank` | Mixed | `tools/sources/mongolbank/source.md` |
 | eBarilga Geoportal (UB) | `ebarilga` | WFS geo API | `tools/sources/ebarilga/source.md` |
 | Air Quality Portal (NAMEM) | `agaar` | JSON API (undocumented) | `tools/sources/agaar/source.md` |
+| State Great Khural (Parliament) | `parliament` | Web scrape | `tools/sources/parliament/source.md` |
 
 To add a new source, use the `datamn-source-template` skill.
+
+### Scheduled Updates: Cloud vs Local
+
+`ebarilga` and `parliament` refuse connections from outside Mongolia, so they
+can't be updated from Claude Code cloud sessions. Everything else can.
+
+| Job | Runs | Covers | Definition |
+|-----|------|--------|------------|
+| Weekly cloud update | Claude Code cloud scheduled task | `nso-1212`, `mongolbank`, `mrpam`, `agaar` | `tools/scheduled/cloud-weekly-update/prompt.md` |
+| Local sources update | systemd timer on ritz, monthly | `ebarilga`, `parliament` | `tools/scheduled/local-sources/` |
+| agaar archive | systemd timer on ritz, monthly | agaar hourly archive | `tools/scheduled/agaar-archive/` |
+
+All three open a PR and never merge or deploy. In a cloud session, run
+`/data-update --exclude-source ebarilga,parliament`.
 
 ---
 

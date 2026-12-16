@@ -53,7 +53,7 @@ This is a split dataset. Updates are managed through the parent dataset `nso-bop
 
 1. Check if parent dataset has updates:
    ```bash
-   cd /home/ritz/Insync/robert@aum.edu.mn/Google Drive/data/tools
+   cd tools   # from the repository root
    python -m registry info nso-bop-monthly
    ```
 

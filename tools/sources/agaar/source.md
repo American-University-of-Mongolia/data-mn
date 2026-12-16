@@ -67,9 +67,7 @@ if the archive passes ~100 MB.
 ## Older data
 
 PDF annual reports (2021–2025) and monthly reports (2025 onward) are listed at
-https://agaar.gov.mn/web/detailViewDown?pMENU_SN=125. MinIO also holds
-`agaar/agaar_air_quality.parquet` from an earlier scrape (see the
-`datamn-minio` skill); its coverage has not been checked against this archive.
+https://agaar.gov.mn/web/detailViewDown?pMENU_SN=125.
 
 ## Notes
 

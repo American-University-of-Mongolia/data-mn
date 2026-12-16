@@ -1008,7 +1008,7 @@ Ignored: `params` (never add zoom params — Vega-Lite `bind: scales` is a prove
 **IMPORTANT:** Save chart specs to the CORRECT location:
 
 ```
-/home/ritz/Insync/robert@aum.edu.mn/Google Drive/data/data.mn/public/charts/{dataset-id}-{lang}.json
+data.mn/public/charts/{dataset-id}-{lang}.json   (relative to the repository root)
 ```
 
 Or relative from the data directory: `data.mn/public/charts/{dataset-id}-{lang}.json`

@@ -27,7 +27,7 @@ Datasets can be:
 ### 1.1 Load Registry
 
 ```bash
-cd /Users/ritz/Insync/robert@aum.edu.mn/Google\ Drive/data/tools && python -m registry list
+cd tools && python -m registry list   # run from the repository root
 ```
 
 Get all datasets that are candidates for updates:
@@ -35,6 +35,26 @@ Get all datasets that are candidates for updates:
 - Either standalone (`parent_id IS NULL AND is_parent=0`) OR parent (`is_parent=1`)
 - **Skip splits** (`parent_id IS NOT NULL`) - these are updated by their parent
 - **Skip deprecated datasets** (`status = 'deprecated'`) - their source is retired; see `docs/principles/url-stability.md`
+- **Skip local-only sources when running in the cloud** (see below)
+
+### 1.1b Cloud vs Local Runs
+
+Some sources refuse connections from outside Mongolia, so they can't be
+checked or fetched from a cloud session (Claude Code on the web, scheduled
+cloud tasks):
+
+| Source | From the cloud | Where it runs |
+|--------|----------------|---------------|
+| `nso-1212` | ✅ | cloud weekly task |
+| `mongolbank` | ✅ (daily FX POST works without Playwright) | cloud weekly task |
+| `mrpam` | ✅ | cloud weekly task |
+| `agaar` | ✅ | cloud weekly task (the hourly **archive** stays on the local `agaar-archive` job) |
+| `ebarilga` | ❌ connection reset / upstream timeout | local monthly task |
+| `parliament` (`att.parliament.mn`) | ❌ 403 from the site | local monthly task |
+
+In a cloud run, pass `--exclude-source ebarilga,parliament` (the cloud task
+does this) and list both under "Skipped (local-only)" in the report instead
+of as errors. The local monthly job is in `tools/scheduled/local-sources/`.
 
 ### 1.2 Check Each Dataset for Updates
 
@@ -69,8 +89,8 @@ When checking a dataset, if the table ID (e.g., `DT_NSO_0300_003V1.px`) is NOT f
 
 2. **Search for similar tables** using the skill cache:
    ```bash
-   # Skills are at Drive root (../.claude from data/)
-   cd ../.claude/skills/datamn-source-nso
+   # From the repository root
+   cd .claude/skills/datamn-source-nso
    python3 query_api.py [keywords from dataset name]
    ```
 
@@ -98,10 +118,17 @@ When checking a dataset, if the table ID (e.g., `DT_NSO_0300_003V1.px`) is NOT f
 #### For PDF/Web Sources (mrpam, mongolbank)
 
 1. Read the source definition: `tools/sources/{source}/source.md`
-2. Use Playwright MCP to navigate to the source page
-3. Find the latest report/data date on the page
-4. Compare with dataset's `last_fetched_at` in registry
-5. If source has newer data → update available
+2. Find the latest period the source publishes, without a browser where possible:
+   - **MongolBank stat portal**: one `POST https://stat.mongolbank.mn/api/report/list?lang=en`
+     (header `Origin: https://stat.mongolbank.mn`, body `{"parentId": 83}`) returns
+     every report with its `maxdate`; match on the report ID in the dataset definition.
+   - **MongolBank exchange rates**: `POST https://www.mongolbank.mn/mn/currency-rates/data?startDate=…&endDate=…`
+     (header `X-Requested-With: XMLHttpRequest`) returns the latest `RATE_DATE`.
+   - **MRPAM**: `python3 .claude/skills/datamn-source-mrpam/fetch_report.py --list --year {YYYY}`
+     lists the monthly reports without downloading.
+   - Otherwise fall back to Playwright on the source page.
+3. Compare with the dataset's `data_as_of` in the registry (month precision)
+4. If the source has a newer period → update available
 
 #### Record Results
 
@@ -178,8 +205,8 @@ Task tool:
     - SOURCE_UPDATED_AT: {source_updated_at}
     - MODE: update (not create)
 
-    Source definition: data/tools/sources/{source_id}/source.md
-    Dataset definition: data/tools/sources/{source_id}/datasets/{dataset_id}.md
+    Source definition: tools/sources/{source_id}/source.md
+    Dataset definition: tools/sources/{source_id}/datasets/{dataset_id}.md
 
     Follow your standard workflow:
     1. Read definitions
@@ -452,8 +479,8 @@ When a source table is renamed or restructured (e.g., `DT_NSO_0400_021V1.px` →
 1. **Keep the old version** - The version history preserves all previous data
 2. **Find the replacement** using the skill:
    ```bash
-   # Skills are at Drive root (../.claude from data/)
-   cd ../.claude/skills/datamn-source-nso
+   # From the repository root
+   cd .claude/skills/datamn-source-nso
    python3 query_api.py [keywords]  # e.g., "salary wages"
    ```
 3. **Update the registry** with new source_ref
@@ -482,8 +509,10 @@ If yes, spawn new workers for failed datasets only.
 Parse these from user input if provided:
 
 - `--source {source_id}` - Only check/update datasets from this source
+- `--exclude-source {id,id}` - Skip these sources (cloud runs: `ebarilga,parliament`)
 - `--dataset {dataset_id}` - Only check/update this specific dataset
-- `--dry-run` - Check for updates but don't fetch/process
+- `--dry-run` - Check for updates but don't fetch/process. Writes nothing,
+  not even `check` rows in the activity log
 - `--force` - Re-fetch even if no updates detected
 - `--batch-size {n}` - Override default batch size of 4
 
@@ -500,7 +529,7 @@ Examples:
 
 All operations are logged to the registry's activity_log table:
 
-- Discovery: `action='check'` for each dataset checked
+- Discovery: `action='check'` for each dataset checked (not in `--dry-run`)
 - Updates: Workers log their own `action='update'` entries
 - Errors: `action='error'` with details
 
@@ -508,7 +537,7 @@ All operations are logged to the registry's activity_log table:
 
 ## Notes
 
-- Run from the `data/` directory
+- Run from the repository root
 - Safe to run multiple times (idempotent)
 - Workers have access to all tools (Bash, Read, Write, Playwright MCP, etc.)
 - Typical update cycle: 5-15 minutes depending on number of datasets

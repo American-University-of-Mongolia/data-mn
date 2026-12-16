@@ -23,7 +23,7 @@ You are a **tester**, not a fixer. Your job is to:
 
 You will receive:
 - `dataset_id`: The ID of the dataset to validate (e.g., "gdp-nominal")
-- `base_dir`: Path to data.mn project (default: `/home/ritz/Insync/robert@aum.edu.mn/Google Drive/data/data.mn`)
+- `base_dir`: Path to data.mn project (default: `data.mn/` under the repository root)
 
 ## Checklist Reference
 

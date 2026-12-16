@@ -1,0 +1,9 @@
+[Unit]
+Description=data.mn local-only sources update (Claude Code)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/projects/data/tools/scheduled/local-sources/run.sh
+TimeoutStartSec=4h

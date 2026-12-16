@@ -18,7 +18,8 @@ import sys
 from pathlib import Path
 
 # Add skills to path
-skills_dir = Path.home() / "Insync/robert@aum.edu.mn/Google Drive/.claude/skills"
+REPO_ROOT = Path(__file__).resolve().parents[1]
+skills_dir = REPO_ROOT / ".claude/skills"
 sys.path.insert(0, str(skills_dir / "datamn-source-nso"))
 
 from fetch_data import NSO_API, jsonstat2_to_dataframe, get_table_path
@@ -29,7 +30,7 @@ from openpyxl.utils import get_column_letter
 # Configuration
 DATASET_ID = "exports-by-country"
 TABLE_ID = "DT_NSO_1400_006V3.px"
-BASE_DIR = Path("/home/ritz/Insync/robert@aum.edu.mn/Google Drive/data/data.mn")
+BASE_DIR = REPO_ROOT / "data.mn"
 OUTPUT_DIR = BASE_DIR / "public/datasets"
 CHART_DIR = BASE_DIR / "public/charts"
 

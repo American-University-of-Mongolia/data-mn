@@ -1,0 +1,10 @@
+[Unit]
+Description=Monthly data.mn local-only sources update (eBarilga, Parliament)
+
+[Timer]
+OnCalendar=*-*-05 10:00
+Persistent=true
+RandomizedDelaySec=15min
+
+[Install]
+WantedBy=timers.target

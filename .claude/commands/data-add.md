@@ -175,7 +175,7 @@ Without checking, you risk:
 When the user requests a topic (e.g., "weekly prices"), search broadly:
 
 ```bash
-cd ../.claude/skills/datamn-source-nso
+cd .claude/skills/datamn-source-nso   # from the repository root
 python3 query_api.py "weekly prices"
 python3 query_api.py "price aimag"
 python3 query_api.py "price capital"

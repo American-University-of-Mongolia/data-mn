@@ -1,10 +1,10 @@
 {
  "layer": "planning_area",
  "host": "ebarilga",
- "features": 7007,
+ "features": 7440,
  "with_attributes": true,
  "complete": true,
  "srs": "EPSG:4326",
  "attrs_backfilled": true,
- "fetched_at": "2026-09-13T03:10:24.506198+00:00"
+ "fetched_at": "2026-12-16T07:44:18.634137+00:00"
 }

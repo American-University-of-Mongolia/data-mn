@@ -13,7 +13,7 @@
 - **Layer code**: `plan_dedbutets`
 - **Host**: `ebarilga`
 - **Geometry**: Polygon
-- **Features**: 572 (counts 2026-09-13)
+- **Features**: 587 (counts 2026-12-16)
 - **Attributes**: unprobed
 - **Raw files**: `tools/sources/ebarilga/raw/ebarilga-plan_dedbutets.{geojson,csv,meta.json}`
 - **Note**: raw GeoJSON is over 5 MB and stays on this server (see source.md Large-file policy).
@@ -26,7 +26,7 @@
 ## Description
 
 Engineering infrastructure planning assignments in Ulaanbaatar from the eBarilga geoportal
-(572 Polygon features). Attribute richness not yet surveyed; check the CSV headers.
+(587 Polygon features). Attribute richness not yet surveyed; check the CSV headers.
 All names, addresses, and attribute values are Mongolian-only; splits need
 the standard MN→EN translation pass.
 

@@ -13,7 +13,7 @@
 - **Layer code**: `planning_landscaping`
 - **Host**: `ebarilga`
 - **Geometry**: MultiPolygon
-- **Features**: 169 (counts 2026-09-13)
+- **Features**: 205 (counts 2026-12-16)
 - **Attributes**: unprobed
 - **Raw files**: `tools/sources/ebarilga/raw/ebarilga-planning_landscaping.{geojson,csv,meta.json}`
 
@@ -25,7 +25,7 @@
 ## Description
 
 Landscaping architecture planning assignments in Ulaanbaatar from the eBarilga geoportal
-(169 MultiPolygon features). Attribute richness not yet surveyed; check the CSV headers.
+(205 MultiPolygon features). Attribute richness not yet surveyed; check the CSV headers.
 All names, addresses, and attribute values are Mongolian-only; splits need
 the standard MN→EN translation pass.
 

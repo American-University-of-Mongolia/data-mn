@@ -1,10 +1,10 @@
 {
  "layer": "plan_dedbutets",
  "host": "ebarilga",
- "features": 572,
+ "features": 587,
  "with_attributes": true,
  "complete": true,
  "srs": "EPSG:4326",
  "attrs_backfilled": true,
- "fetched_at": "2026-09-13T03:10:26.956613+00:00"
+ "fetched_at": "2026-12-16T07:43:55.186811+00:00"
 }

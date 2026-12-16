@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-09-23T02:38:30.087777+00:00",
+  "fetched_at": "2026-12-16T07:34:20.671844+00:00",
   "source": {
     "dashboard": "https://att.parliament.mn",
     "sessions": "https://att.parliament.mn/sessions",
@@ -7,26 +7,30 @@
   },
   "coverage": {
     "first_sitting": "2024-10-17",
-    "last_sitting": "2026-09-22"
+    "last_sitting": "2026-12-14"
   },
   "counts": {
     "members": 126,
-    "sessions": 146,
-    "attendance_records": 18396,
+    "sessions": 168,
+    "attendance_records": 21168,
     "archive_posts": 409
   },
   "status_counts": {
-    "present": 10653,
-    "mission_foreign": 1099,
-    "late": 3948,
-    "absent_unexplained": 894,
-    "mission_local": 324,
-    "excused_general": 711,
-    "excused_medical": 767
+    "present": 12455,
+    "mission_foreign": 1351,
+    "late": 4422,
+    "absent_unexplained": 892,
+    "mission_local": 375,
+    "excused_general": 805,
+    "excused_medical": 868
   },
   "session_details_complete": true,
-  "archive_complete": true,
+  "archive_complete": false,
   "attachments_complete": true,
   "archive_reported_total": 409,
-  "attachment_links": 49
+  "attachment_links": 49,
+  "archive_carried_forward": {
+    "from_pull": "2026-09-23T02:38:30.087777+00:00",
+    "reason": "parliament.mn became a client-rendered SPA (Dec 2026); archive scrape and sourceUrl returned nothing. Archive catalog and per-sitting article/attachment URLs carried forward from previous pull for unchanged session_id+date."
+  }
 }

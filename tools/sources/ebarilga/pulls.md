@@ -8,6 +8,36 @@ audit-clean; 12 poison ids skipped, see meta.json files). Attribute backfill
 for all 70 eligible layers finished 2026-09-15 17:24 UTC, failures=0
 (log: `/tmp/ebarilga_attrs.log`). 5 layers are geometry-only (`--`).
 
+## 2026-12-16 monthly local update
+
+Live WFS counts checked for all 75 raw layers against `raw/*.meta.json`.
+The live `/map` page still lists the same 80 layer codes (no layers added or
+removed), but its markup changed, so `query_api.py --refresh` now finds 0
+layers (the `TAG_RE` regex needs updating; `layers.json` left unchanged).
+
+Re-fetched (geometry, then `--attrs-only` from the attrs cache; no schema
+changes):
+
+| Layer | Before | After | Note |
+|---|---|---|---|
+| plan_building | 25174 | 24280 | -3.6%; +1167 / -2061 ids; >5 MB, refreshed (change >1%) |
+| planning_area | 7007 | 7440 | +6.2%; >5 MB; attrs empty for ids 3264374, 3264446 |
+| plan_landscaping | 3972 | 4122 | +3.8%; >5 MB |
+| plan_road | 2663 | 2773 | +4.1%; >5 MB |
+| plan_dedbutets | 572 | 587 | +2.6%; >5 MB |
+| planning_landscaping | 169 | 205 | +21% |
+
+Live count rose by 1 but the extra feature is unfetchable (data unchanged,
+files kept): data_pub_camp_resorts (new poison id 6536), data_pub_restaurant
+(new poison id 7127).
+
+Changed by <1%, skipped (>5 MB, local-only): built_building 325072 -> 325982,
+ddp_het_buschlel 5306 -> 5315, map_road 5362 -> 5363,
+ddt_aoz_tuluvlult_2030 5390 -> 5391.
+
+Transco (pz_city_line 49, pz_city_substation 39): unchanged. All other
+layers unchanged. `derive.py` rerun.
+
 ## Batch 1 - reference (boundaries, zones, roads)
 
 | Layer | Features | G | A | Notes |

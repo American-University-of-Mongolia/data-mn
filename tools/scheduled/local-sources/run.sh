@@ -26,6 +26,19 @@ claude -p "$(cat tools/scheduled/local-sources/prompt.md)" \
   --allowedTools "Bash Read Edit Write Glob Grep" \
   --output-format text || status=$?
 echo "== $(date -Is) claude exit $status"
+if [ "$status" -ne 0 ]; then
+  # Keep the worktree so a human can inspect or salvage the partial run.
+  echo "== worktree kept for inspection: $WT"
+  exit $status
+fi
+# Git-ignored source files (eBarilga geojsons over 5 MB, .attrs.jsonl caches) are
+# not in the PR, and this server holds the only copy. The worktree started
+# with none of them, so every one here was written by this run: copy them back
+# into the main checkout before the worktree is deleted.
+git ls-files -z -o -i --exclude-standard -- tools/sources \
+  | { grep -zv '__pycache__' || true; } \
+  | rsync -a --from0 --files-from=- --itemize-changes "$WT/" "$REPO/" || status=$?
+echo "== $(date -Is) ignored source files copied back (rsync exit $status)"
 cd "$REPO"
-git worktree remove --force "$WT" || true
+[ "$status" -eq 0 ] && git worktree remove --force "$WT"
 exit $status

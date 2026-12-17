@@ -9,7 +9,7 @@ Code headless on a machine in Mongolia, the same way as `agaar-archive`.
 | File | Purpose |
 |------|---------|
 | `prompt.md` | Instructions for the headless run (read from `origin/main` at run time) |
-| `run.sh` | Creates a throwaway worktree, runs `claude -p`, cleans up |
+| `run.sh` | Creates a throwaway worktree, runs `claude -p`, copies git-ignored source files (large eBarilga geojsons, attribute caches) back to `~/projects/data`, cleans up. A failed run keeps its worktree in `~/.cache/datamn/` |
 | `datamn-local-sources.{service,timer}` | systemd user units: 5th of each month, 10:00 |
 
 Each run opens a PR "Local sources update YYYY-MM-DD" with before/after counts

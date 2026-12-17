@@ -60,8 +60,8 @@ python tools/sources/basketball/build_public.py
 python tools/sources/basketball/register.py
 ```
 
-The current data produces 593 game results, 65 team-season-stage records and
-9,082 player-game records, including 1,746 explicit did-not-play rows. Blank
+The current data produces 686 game results, 75 team-season-stage records and
+11,600 player-game records, including 2,396 explicit did-not-play rows. Blank
 statistics remain unavailable. Team records use game results and support the
 older results-only seasons; player statistics do not exist for those seasons.
 
@@ -102,3 +102,11 @@ The builder updates download sizes and `dataDate`; coverage prose is reviewed
 manually. Then run the global chart validation, lint and build described in
 `docs/basketball-statistics-preview.md`. Permanent dataset URLs already exist;
 adding a season does not create new dataset IDs or require republishing them.
+
+## 2026–27 ongoing season
+
+The ongoing 2026–27 season includes 93 completed regular-season games from October 2 through December 14, 2026, collected on December 15. All 93 have bilingual league box scores. These are season-to-date figures and will change as more games are played.
+
+The December 15 collection is archived locally under `outputs/basketball-league-2026-27-20261215/`. The committed `season-2026-27-pages-manifest.json` retains source URLs, retrieval times and hashes. `season-2026-27-validation.json` records the collection counts and checks. Team short names come from the league schedule. All 10 team logos were downloaded from the league schedule image links on December 16. Original image bytes are retained in their actual PNG or WebP format. Source URLs and hashes are recorded in `season-2026-27-logos-manifest.json`. Reproduce with `python tools/sources/basketball/fetch_logos.py --archive outputs/basketball-league-2026-27-20261215 --season 2026-27`.
+
+To reproduce the append from the previous four-season JSON, use the archived collection with `add_season.py --archive outputs/basketball-league-2026-27-20261215 --season 2026-27 --stage "Regular season" --as-of 2026-12-15 --ongoing`. Existing-season updates still require reconciliation.

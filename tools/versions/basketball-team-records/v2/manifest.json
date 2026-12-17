@@ -1,0 +1,11 @@
+{
+  "dataset": "basketball-team-records",
+  "version": 2,
+  "input": "data.mn\\public\\sports\\basketball.json",
+  "input_sha256": "a865c4b2f9db620055efb7dec4047bca2f3f319a1305520e9b2c1ba27b539921",
+  "files": {
+    "data-en.csv": "b5275ffb9eb7b42d7218a05c25e2337adf6067911f6b714b5529c274db4ca77c",
+    "data-mn.csv": "d84b4af6a2538df3e4477172b04d25fb5dc7b44db060805156cd561a4799ca22"
+  },
+  "command": "python tools/sources/basketball/build_public.py"
+}

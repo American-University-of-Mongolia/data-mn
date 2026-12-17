@@ -3,8 +3,10 @@
 import argparse
 import gzip
 import hashlib
+from html import unescape
 import json
 import re
+from datetime import date
 from pathlib import Path
 
 from fetch_league import parse_game
@@ -29,7 +31,11 @@ def numeric_stats(raw):
     return out
 
 
-def add(archive, season_id, stage, input_path, output_path):
+def add(archive, season_id, stage, input_path, output_path, as_of=None, ongoing=False):
+    if ongoing and not as_of:
+        raise ValueError('An ongoing season requires --as-of YYYY-MM-DD')
+    if as_of:
+        date.fromisoformat(as_of)
     data = json.loads(input_path.read_text(encoding='utf-8'))
     if any(s['id'] == season_id for s in data['seasons']):
         raise ValueError('Season already exists; this command only appends a new season and never replaces reviewed data')
@@ -39,6 +45,20 @@ def add(archive, season_id, stage, input_path, output_path):
     if read(archive/'fetch-errors.json'):
         raise ValueError('Collection has fetch errors; resolve them before importing')
     manifest, collected = read(archive/'manifest.json'), read(archive/'boxscores.json')
+    short_names = {}
+    for key, record in manifest.items():
+        if not key.startswith('schedule'):
+            continue
+        path = (archive/record['file']).resolve()
+        if not path.is_relative_to(archive.resolve()):
+            raise ValueError('Unsafe archive path')
+        raw = gzip.decompress(path.read_bytes())
+        if hashlib.sha256(raw).hexdigest() != record['sha256_html']:
+            raise ValueError('Schedule hash mismatch')
+        for slug, body in re.findall(r'<a[^>]+href="/mn/teams/([^"/]+)"[^>]*>(.*?)</a>', raw.decode('utf-8')):
+            short = re.search(r'<span class="sm:hidden">([^<]+)</span>', body)
+            if short:
+                short_names[slug] = unescape(short[1])
     if not collected:
         raise ValueError('Empty collection')
     season = dict(id=season_id, resultsOnly=False, games=[], players=[], totals=[], issues=[], missing=[],
@@ -66,13 +86,16 @@ def add(archive, season_id, stage, input_path, output_path):
             raise ValueError('Bilingual dates disagree')
         if int(en['date'][:4]) not in (int(season_id[:4]), int(season_id[:4])+1):
             raise ValueError('Game date is outside the named season years')
+        if as_of and en['date'] > as_of:
+            raise ValueError('Game date is after the collection cutoff')
         gid=f'LEAGUE-{season_id}-{sid}'
         codes=[]
         for a,b in zip(en['teams'],mn['teams'],strict=True):
             if any(a[k]!=b[k] for k in ('team_slug','score','period_scores','totals')) or len(a['players'])!=len(b['players']):
                 raise ValueError('Bilingual team data disagree')
             code=f'LEAGUE-{season_id}-{a["team_slug"]}';codes.append(code)
-            data['teams'][code]=[a['name'],b['name'],'#4467a8']
+            abbreviation = short_names.get(a['team_slug'], a['name'])
+            data['teams'][code]=[a['name'],b['name'],'#4467a8',abbreviation]
             total=numeric_stats(a['totals']); total['minutes']=a['totals'].get('MIN')
             season['totals'].append(dict(game=gid,team=code,**total))
             points=0; identities=set()
@@ -98,6 +121,13 @@ def add(archive, season_id, stage, input_path, output_path):
             source=f'game-{sid}-en.html.gz / game-{sid}-mn.html.gz',dateSource=None,
             sourceUrl={lang:parsed[lang]['url'] for lang in ('en','mn')},minutesPrecision='whole'))
     season['games'].sort(key=lambda g:(g['date'],g['id']))
+    if ongoing:
+        season['status'] = 'ongoing'
+        season['asOf'] = as_of
+        season['coverageNote'] = {
+            'en': f'Ongoing season. Collected on {as_of}. Includes {len(season["games"])} completed games through {season["games"][-1]["date"]}. Season totals will change as more games are played.',
+            'mn': f'Улирал үргэлжилж байна. Өгөгдлийг {as_of}-нд татав. {season["games"][-1]["date"]} хүртэл дууссан {len(season["games"])} тоглолтыг хамарсан бөгөөд дараагийн тоглолтуудын дараа үзүүлэлтүүд өөрчлөгдөнө.',
+        }
     data['seasons'].append(season);data['seasons'].sort(key=lambda s:s['id'])
     temp=output_path.with_suffix('.tmp')
     temp.write_text(json.dumps(data,ensure_ascii=False),encoding='utf-8');temp.replace(output_path)
@@ -111,4 +141,6 @@ if __name__=='__main__':
     p.add_argument('--stage',choices=list(STAGES),default='Regular season')
     p.add_argument('--input',type=Path,default=INPUT)
     p.add_argument('--output',type=Path,default=INPUT)
-    a=p.parse_args();add(a.archive,a.season,a.stage,a.input,a.output)
+    p.add_argument('--as-of', help='Collection cutoff date, YYYY-MM-DD')
+    p.add_argument('--ongoing', action='store_true', help='Label this season as still in progress')
+    a=p.parse_args();add(a.archive,a.season,a.stage,a.input,a.output,a.as_of,a.ongoing)

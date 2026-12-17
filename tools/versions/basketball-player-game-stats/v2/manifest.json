@@ -1,0 +1,11 @@
+{
+  "dataset": "basketball-player-game-stats",
+  "version": 2,
+  "input": "data.mn\\public\\sports\\basketball.json",
+  "input_sha256": "a865c4b2f9db620055efb7dec4047bca2f3f319a1305520e9b2c1ba27b539921",
+  "files": {
+    "data-en.csv": "a0135d8774fe9e00e4d06e2a2bea867fb79a4c0b520efa595173e04db73d734f",
+    "data-mn.csv": "495974cbd04087c4255a2113fa2fd3500e8dcaffbf7f2c6ba410c30f1266d195"
+  },
+  "command": "python tools/sources/basketball/build_public.py"
+}

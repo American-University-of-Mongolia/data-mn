@@ -16,8 +16,11 @@ include the team. Defaults, coverage and comparison options derive from the data
 | 2023–24 | 156 | 156 | — | — | 0 | 0 |
 | 2024–25 | 172 | 130 / 135 | 37 | 5 | 167 | 6 |
 | 2025–26 | 175 | 135 | 37 | 3 | 175 | 86 |
+| 2026–27 (ongoing) | 93 | 93 | — | — | 93 | 0 |
 
-There are 593 games across four seasons. The 2022–23 and 2023–24 seasons
+The ongoing 2026–27 season includes 93 completed regular-season games from October 2 through December 14, 2026, collected on December 15. All 93 have bilingual league box scores. These are season-to-date figures and will change as more games are played.
+
+There are 686 games across five seasons. The 2022–23 and 2023–24 seasons
 are labeled results-only: team records and scoring averages can be compared,
 while player, shooting, rebound and assist statistics remain unavailable.
 Historical team labels and season-scoped identities are preserved.
@@ -73,7 +76,7 @@ Team wins and scoring averages use selected game results. Shooting uses
 total makes divided by total attempts. Other averages use the available
 box-score sample; any missing value makes that aggregate unavailable.
 Player leaderboards require three appearances. The independent validator
-checks all 684 supplied team box scores against player points and final scores.
+checks all 870 supplied team box scores against player points and final scores.
 
 ## Source archives and reproduction
 
@@ -122,13 +125,13 @@ The dataset pages provide a language-matched CSV and a bilingual XLSX:
 
 | Dataset ID | Row grain | Current rows |
 | --- | --- | ---: |
-| `basketball-game-results` | One recorded game | 593 |
-| `basketball-team-records` | One team, season and stage | 65 |
-| `basketball-player-game-stats` | One rostered player in one game | 9,082 |
+| `basketball-game-results` | One recorded game | 686 |
+| `basketball-team-records` | One team, season and stage | 75 |
+| `basketball-player-game-stats` | One rostered player in one game | 11,600 |
 
-The last dataset includes 1,746 explicit did-not-play rows. Team records use
+The last dataset includes 2,396 explicit did-not-play rows. Team records use
 final scores, so they also cover the two results-only seasons. The player
-dataset covers only 2024–25 and 2025–26. Missing statistics stay blank;
+dataset covers 2024–25, 2025–26 and the ongoing 2026–27 season. Missing statistics stay blank;
 source types, public game URLs and review flags are retained. The datasets
 are linked from the browser's coverage tab and its Full datasets menu.
 

@@ -1,0 +1,11 @@
+{
+  "dataset": "basketball-game-results",
+  "version": 2,
+  "input": "data.mn\\public\\sports\\basketball.json",
+  "input_sha256": "a865c4b2f9db620055efb7dec4047bca2f3f319a1305520e9b2c1ba27b539921",
+  "files": {
+    "data-en.csv": "3437ff892df46a5b84b9de18404d67411b2108f4408423b8f765e724f37ecbb5",
+    "data-mn.csv": "838a2727143c93643c3abde9daa7ae92ca502645a10730787cf2176707d5db20"
+  },
+  "command": "python tools/sources/basketball/build_public.py"
+}

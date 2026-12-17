@@ -1,0 +1,37 @@
+{
+  "season": "2026-27",
+  "status": "ongoing",
+  "collected_on": "2026-12-15",
+  "schedule_url": "https://mongolia.basketball/mn/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&type=regular",
+  "games": 93,
+  "teams": 10,
+  "first_game": "2026-10-02",
+  "last_game": "2026-12-14",
+  "player_rows": 2518,
+  "appearances": 1868,
+  "dnp_rows": 650,
+  "team_box_scores": 186,
+  "monthly_games": {
+    "2026-10": 56,
+    "2026-11": 27,
+    "2026-12": 10
+  },
+  "schedule_scores_verified": 93,
+  "bilingual_reports_verified": 93,
+  "point_reconciliations": 186,
+  "available_stat_sums_verified": true,
+  "minute_exceptions": [],
+  "source_flags": [],
+  "logos": "All 10 team logos downloaded from league schedule image links on 2026-12-16",
+  "checks": {
+    "public_download_tests": "passed",
+    "basketball_data_validator": "passed",
+    "three_dataset_validators": "passed",
+    "all_charts_validator": "passed",
+    "site_check": "passed",
+    "production_build": "passed",
+    "browser_preview": "English and Mongolian, desktop and mobile; team list, player list, game box score, no JavaScript errors",
+    "archive_reproduction": "matched imported data",
+    "logo_preview": "10 source images loaded in English and Mongolian team tables, team dialogs and game dialogs; mobile layout passed"
+  }
+}

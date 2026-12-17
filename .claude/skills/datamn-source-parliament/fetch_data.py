@@ -22,7 +22,12 @@ from urllib3.util.retry import Retry
 
 DASHBOARD_BASE = "https://att.parliament.mn"
 SESSIONS_URL = f"{DASHBOARD_BASE}/sessions"
-ARCHIVE_URL = "https://www.parliament.mn/nc/635/"
+# parliament.mn was rebuilt as a JavaScript app in 2026 and dropped the old
+# /nc/ and /nn/ pages. The old site still serves the attendance archive (frozen
+# at 2026-09-25; Parliament publishes no attendance posts after that), so read
+# it there and store article links on that host, where they still resolve.
+ARCHIVE_URL = "https://old.parliament.mn/nc/635/"
+LEGACY_ARTICLE_RE = re.compile(r"^https?://(?:www\.)?parliament\.mn(/nn/\d+/?)$")
 REPO_ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_OUTPUT = REPO_ROOT / "tools" / "sources" / "parliament" / "raw"
 USER_AGENT = "data.mn Parliament attendance collector/0.1 (+https://data.mn)"
@@ -128,6 +133,12 @@ def parse_detail(page: str, date: str) -> dict:
         "actual_start_time": marker.group("actual") or "",
         "title_mn": title,
     }
+
+
+def legacy_article_url(url: str) -> str:
+    """Move a dead www.parliament.mn/nn/<id>/ link to old.parliament.mn."""
+    match = LEGACY_ARTICLE_RE.match(url or "")
+    return f"https://old.parliament.mn{match.group(1)}" if match else (url or "")
 
 
 def parse_archive_page(page: str, page_number: int) -> tuple[list[dict], int | None, int]:
@@ -274,7 +285,15 @@ def pull(args: argparse.Namespace) -> dict:
         archive_rows = sorted(
             archive_by_url.values(), key=lambda row: (row["publication_date"], row["article_url"])
         )
-        if archive_reported_total is not None and len(archive_rows) != archive_reported_total:
+        if archive_reported_total is None or not archive_rows:
+            # Fail closed: an unparseable page means the site changed, not that
+            # the archive is empty. Never write an empty archive as complete.
+            raise ValueError(
+                f"Archive page {ARCHIVE_URL} parsed to {len(archive_rows)} posts "
+                "and no 'Нийт' total; the page layout probably changed. "
+                "Fix parse_archive_page or rerun with --skip-archive."
+            )
+        if len(archive_rows) != archive_reported_total:
             raise ValueError(
                 f"Archive returned {len(archive_rows)} unique posts; "
                 f"reported total is {archive_reported_total}"
@@ -289,7 +308,7 @@ def pull(args: argparse.Namespace) -> dict:
         recent = recent_by_date.get(date, {})
         title = detail.get("title_mn", "")
         article_url_by_date[date] = (
-            recent.get("sourceUrl") or archive_url_by_title.get(title, "")
+            legacy_article_url(recent.get("sourceUrl") or archive_url_by_title.get(title, ""))
         )
 
     attachment_by_article = {}

@@ -6,6 +6,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import re
 import shutil
 import sqlite3
 import statistics
@@ -23,6 +24,16 @@ RAW = HERE / "raw"
 sys.path.insert(0, str(TOOLS))
 
 from registry import Dataset, Registry, Version  # noqa: E402
+
+
+# www.parliament.mn dropped its /nn/<id>/ article pages in the 2026 redesign;
+# the same pages still resolve on old.parliament.mn (see source.md).
+LEGACY_ARTICLE_RE = re.compile(r"^https?://(?:www\.)?parliament\.mn(/nn/\d+/?)$")
+
+
+def article_url(url: str) -> str:
+    match = LEGACY_ARTICLE_RE.match(url or "")
+    return f"https://old.parliament.mn{match.group(1)}" if match else (url or "")
 
 
 COMMITTEE_EN = {
@@ -308,7 +319,7 @@ def build_sessions(sessions: list[dict]) -> None:
                     "actual_start": session["actual_start_time"],
                     "timing_status": timing_status(session, "en"),
                     "data_status": "Provisional" if session["data_provisional"] == "True" else "Final",
-                    "source_article_url": session["source_article_url"],
+                    "source_article_url": article_url(session["source_article_url"]),
                     "source_attachment_url": session["source_attachment_url"],
                     "metric": label_en,
                     "value": values[key],
@@ -323,7 +334,7 @@ def build_sessions(sessions: list[dict]) -> None:
                     "эхэлсэн_цаг": session["actual_start_time"],
                     "цагийн_мэдээллийн_төлөв": timing_status(session, "mn"),
                     "өгөгдлийн_төлөв": "Түр" if session["data_provisional"] == "True" else "Эцсийн",
-                    "эх_сурвалжийн_нийтлэл": session["source_article_url"],
+                    "эх_сурвалжийн_нийтлэл": article_url(session["source_article_url"]),
                     "эх_файлын_холбоос": session["source_attachment_url"],
                     "үзүүлэлт": label_mn,
                     "утга": values[key],

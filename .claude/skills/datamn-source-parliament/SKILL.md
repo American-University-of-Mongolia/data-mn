@@ -6,9 +6,20 @@ description: Pull and normalize Mongolian Parliament plenary attendance, arrival
 # Parliament Attendance Source
 
 Use the official attendance dashboard as the structured source for the current
-Parliament. Use the `parliament.mn/nc/635/` archive as provenance and for later
+Parliament. Use the `old.parliament.mn/nc/635/` archive as provenance and for later
 historical backfill. Do not infer individual statuses from screenshots when the
 dashboard supplies a structured status.
+
+> **2026 site redesign.** www.parliament.mn is now a JavaScript app; its old
+> `/nc/` and `/nn/<id>/` pages are gone. The collector reads the archive from
+> https://old.parliament.mn/nc/635/ and stores article links there, where they
+> still resolve (`/files/` attachment links still work on www). The archive is
+> frozen at 2026-09-25: Parliament published no attendance posts after that,
+> so later sittings have only a dashboard link. The new site's API
+> (`https://parliament.mn/api/news/articles/?category__in=398`, category
+> "Хуралдааны ирц", old id 635) carries the same posts through July 2026 only.
+> If old.parliament.mn goes away, the collector stops with an error instead of
+> writing an empty archive.
 
 ## Overview
 
@@ -16,7 +27,7 @@ dashboard supplies a structured status.
 |---|---|
 | Source ID | `parliament` |
 | Organization | State Great Khural of Mongolia |
-| Website | https://www.parliament.mn/nc/635/ |
+| Website | https://www.parliament.mn/ (archive: https://old.parliament.mn/nc/635/) |
 | Structured dashboard | https://att.parliament.mn/ |
 | Data type | HTML/embedded JSON + XLSX attachments |
 | Update frequency | Per plenary sitting; records may be corrected later |

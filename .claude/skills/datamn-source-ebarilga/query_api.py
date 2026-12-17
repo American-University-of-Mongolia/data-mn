@@ -27,13 +27,31 @@ CATALOG = f"{HERE}/layers.json"
 MAP_URL = "https://ebarilga.ub.gov.mn/map"
 WFS_URL = "https://ebarilga.ub.gov.mn/api/geoserver/wfs"
 
-TAG_RE = re.compile(
-    r'<div id="map-selecter-([^"]+)" class="map-selector"'
-    r' data-iscache="([^"]*)" data-layertypecode="([^"]+)"'
-    r' data-isexternal="([^"]*)" data-externalcode="([^"]*)"'
-    r' data-externalurl="([^"]*)">.*?<div class="sub-selector-name">([^<]+)</div>',
-    re.S,
-)
+# One <div ... class="...map-selector..." ...> per layer. The /map page has
+# changed markup before (2026-12: attribute order, a hidden duplicate of the
+# old menu, name moved to <span class="panel-child-name">), so read attributes
+# in any order and accept either name element.
+SELECTOR_RE = re.compile(r'<div\b(?=[^>]*\bmap-selector\b)([^>]*)>', re.S)
+ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
+NAME_RE = re.compile(
+    r'<(?:span|div) class="(?:panel-child-name|sub-selector-name)">([^<]+)<')
+
+
+def parse_layer_list(page):
+    """Return {code: {"name_mn", "external"}} from the /map page HTML."""
+    found = {}
+    for m in SELECTOR_RE.finditer(page):
+        attrs = dict(ATTR_RE.findall(m.group(1)))
+        code = attrs.get("data-layertypecode")
+        if not code:
+            continue
+        nm = NAME_RE.search(page, m.end(), m.end() + 1500)
+        name = html.unescape(nm.group(1).strip()) if nm else ""
+        entry = found.setdefault(code, {"name_mn": name, "external": False})
+        if not entry["name_mn"]:
+            entry["name_mn"] = name
+        entry["external"] |= bool(attrs.get("data-isexternal"))
+    return found
 
 
 def load_catalog():
@@ -144,16 +162,14 @@ def cmd_layer(cat, code, as_json=False):
 def cmd_refresh(cat):
     print("scraping layer list from /map ...")
     page = http_get(MAP_URL).decode("utf-8", "replace")
-    found = {}
-    for m in TAG_RE.finditer(page):
-        _sel, iscache, code, isext, extcode, exturl, name = m.groups()
-        if code in cat.get("ui_only_codes", []):
-            continue
-        found[code] = {
-            "name_mn": html.unescape(name.strip()),
-            "external": bool(isext),
-        }
+    found = {c: v for c, v in parse_layer_list(page).items()
+             if c not in cat.get("ui_only_codes", [])}
     print(f"found {len(found)} data layers on /map")
+    if not found:
+        # A markup change, not 80 layers vanishing: don't touch the catalog.
+        print("ERROR: parsed 0 layers; /map markup probably changed. "
+              "Catalog not saved.", file=sys.stderr)
+        return 1
     known = {l["code"]: l for l in cat["layers"]}
     for code in sorted(set(known) - set(found)):
         print(f"  layer disappeared from map UI: {code} (kept in catalog)")

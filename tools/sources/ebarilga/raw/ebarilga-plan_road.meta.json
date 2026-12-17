@@ -1,10 +1,10 @@
 {
  "layer": "plan_road",
  "host": "ebarilga",
- "features": 2663,
+ "features": 2773,
  "with_attributes": true,
  "complete": true,
  "srs": "EPSG:4326",
  "attrs_backfilled": true,
- "fetched_at": "2026-09-13T03:10:46.992283+00:00"
+ "fetched_at": "2026-12-16T07:44:06.166972+00:00"
 }

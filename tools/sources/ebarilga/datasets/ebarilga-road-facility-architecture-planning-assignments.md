@@ -13,7 +13,7 @@
 - **Layer code**: `plan_road`
 - **Host**: `ebarilga`
 - **Geometry**: Polygon
-- **Features**: 2663 (counts 2026-09-13)
+- **Features**: 2773 (counts 2026-12-16)
 - **Attributes**: unprobed
 - **Raw files**: `tools/sources/ebarilga/raw/ebarilga-plan_road.{geojson,csv,meta.json}`
 - **Note**: raw GeoJSON is over 5 MB and stays on this server (see source.md Large-file policy).
@@ -26,7 +26,7 @@
 ## Description
 
 Road facility architecture planning assignments in Ulaanbaatar from the eBarilga geoportal
-(2663 Polygon features). Attribute richness not yet surveyed; check the CSV headers.
+(2773 Polygon features). Attribute richness not yet surveyed; check the CSV headers.
 All names, addresses, and attribute values are Mongolian-only; splits need
 the standard MN→EN translation pass.
 

@@ -13,7 +13,7 @@
 - **Layer code**: `plan_landscaping`
 - **Host**: `ebarilga`
 - **Geometry**: Polygon
-- **Features**: 3972 (counts 2026-09-13)
+- **Features**: 4122 (counts 2026-12-16)
 - **Attributes**: unprobed
 - **Raw files**: `tools/sources/ebarilga/raw/ebarilga-plan_landscaping.{geojson,csv,meta.json}`
 - **Note**: raw GeoJSON is over 5 MB and stays on this server (see source.md Large-file policy).
@@ -26,7 +26,7 @@
 ## Description
 
 Landscaping model designs in Ulaanbaatar from the eBarilga geoportal
-(3972 Polygon features). Attribute richness not yet surveyed; check the CSV headers.
+(4122 Polygon features). Attribute richness not yet surveyed; check the CSV headers.
 All names, addresses, and attribute values are Mongolian-only; splits need
 the standard MN→EN translation pass.
 

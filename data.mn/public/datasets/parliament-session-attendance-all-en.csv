@@ -47,30 +47,30 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2024-10-31,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/63246/,,Physically attended,102,count
 2024-10-31,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/63246/,,Physical attendance rate,81.0,percent
 2024-10-31,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/63246/,,Official on-time rate among appearances,71.6,percent
-2024-11-01,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63256/,,Agenda items,0,count
-2024-11-01,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63256/,,Sitting start delay,,minutes
-2024-11-01,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63256/,,Officially on time,70,count
-2024-11-01,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63256/,,Officially late,30,count
-2024-11-01,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63256/,,General leave,3,count
-2024-11-01,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63256/,,Medical leave,5,count
-2024-11-01,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63256/,,Domestic official assignments,2,count
-2024-11-01,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63256/,,Foreign official assignments,12,count
-2024-11-01,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63256/,,Unexplained absences,4,count
-2024-11-01,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63256/,,Physically attended,100,count
-2024-11-01,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63256/,,Physical attendance rate,79.4,percent
-2024-11-01,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63256/,,Official on-time rate among appearances,70.0,percent
-2024-11-08,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63306/,,Agenda items,0,count
-2024-11-08,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63306/,,Sitting start delay,,minutes
-2024-11-08,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63306/,,Officially on time,72,count
-2024-11-08,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63306/,,Officially late,35,count
-2024-11-08,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63306/,,General leave,5,count
-2024-11-08,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63306/,,Medical leave,5,count
-2024-11-08,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63306/,,Domestic official assignments,0,count
-2024-11-08,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63306/,,Foreign official assignments,3,count
-2024-11-08,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63306/,,Unexplained absences,6,count
-2024-11-08,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63306/,,Physically attended,107,count
-2024-11-08,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63306/,,Physical attendance rate,84.9,percent
-2024-11-08,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63306/,,Official on-time rate among appearances,67.3,percent
+2024-11-01,Autumn regular session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/63256/,,Agenda items,0,count
+2024-11-01,Autumn regular session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/63256/,,Sitting start delay,1,minutes
+2024-11-01,Autumn regular session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/63256/,,Officially on time,81,count
+2024-11-01,Autumn regular session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/63256/,,Officially late,19,count
+2024-11-01,Autumn regular session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/63256/,,General leave,3,count
+2024-11-01,Autumn regular session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/63256/,,Medical leave,5,count
+2024-11-01,Autumn regular session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/63256/,,Domestic official assignments,2,count
+2024-11-01,Autumn regular session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/63256/,,Foreign official assignments,12,count
+2024-11-01,Autumn regular session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/63256/,,Unexplained absences,4,count
+2024-11-01,Autumn regular session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/63256/,,Physically attended,100,count
+2024-11-01,Autumn regular session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/63256/,,Physical attendance rate,79.4,percent
+2024-11-01,Autumn regular session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/63256/,,Official on-time rate among appearances,81.0,percent
+2024-11-08,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63306/,,Agenda items,0,count
+2024-11-08,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63306/,,Sitting start delay,5,minutes
+2024-11-08,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63306/,,Officially on time,81,count
+2024-11-08,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63306/,,Officially late,26,count
+2024-11-08,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63306/,,General leave,5,count
+2024-11-08,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63306/,,Medical leave,5,count
+2024-11-08,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63306/,,Domestic official assignments,0,count
+2024-11-08,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63306/,,Foreign official assignments,3,count
+2024-11-08,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63306/,,Unexplained absences,6,count
+2024-11-08,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63306/,,Physically attended,107,count
+2024-11-08,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63306/,,Physical attendance rate,84.9,percent
+2024-11-08,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63306/,,Official on-time rate among appearances,75.7,percent
 2024-11-14,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/63344/,,Agenda items,0,count
 2024-11-14,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/63344/,,Sitting start delay,,minutes
 2024-11-14,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/63344/,,Officially on time,79,count
@@ -119,18 +119,18 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2024-11-22,Autumn regular session,15:00,15:06,Complete,Final,https://www.parliament.mn/nn/63410/,,Physically attended,90,count
 2024-11-22,Autumn regular session,15:00,15:06,Complete,Final,https://www.parliament.mn/nn/63410/,,Physical attendance rate,71.4,percent
 2024-11-22,Autumn regular session,15:00,15:06,Complete,Final,https://www.parliament.mn/nn/63410/,,Official on-time rate among appearances,77.8,percent
-2024-11-28,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63471/,,Agenda items,0,count
-2024-11-28,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63471/,,Sitting start delay,,minutes
-2024-11-28,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63471/,,Officially on time,49,count
-2024-11-28,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63471/,,Officially late,36,count
-2024-11-28,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63471/,,General leave,1,count
-2024-11-28,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63471/,,Medical leave,2,count
-2024-11-28,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63471/,,Domestic official assignments,4,count
-2024-11-28,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63471/,,Foreign official assignments,32,count
-2024-11-28,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63471/,,Unexplained absences,2,count
-2024-11-28,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63471/,,Physically attended,85,count
-2024-11-28,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63471/,,Physical attendance rate,67.5,percent
-2024-11-28,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63471/,,Official on-time rate among appearances,57.6,percent
+2024-11-28,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/63471/,,Agenda items,0,count
+2024-11-28,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/63471/,,Sitting start delay,9,minutes
+2024-11-28,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/63471/,,Officially on time,67,count
+2024-11-28,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/63471/,,Officially late,18,count
+2024-11-28,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/63471/,,General leave,1,count
+2024-11-28,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/63471/,,Medical leave,2,count
+2024-11-28,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/63471/,,Domestic official assignments,4,count
+2024-11-28,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/63471/,,Foreign official assignments,32,count
+2024-11-28,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/63471/,,Unexplained absences,2,count
+2024-11-28,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/63471/,,Physically attended,85,count
+2024-11-28,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/63471/,,Physical attendance rate,67.5,percent
+2024-11-28,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/63471/,,Official on-time rate among appearances,78.8,percent
 2024-11-29,Autumn regular session,10:00,10:06,Complete,Final,https://www.parliament.mn/nn/63485/,,Agenda items,0,count
 2024-11-29,Autumn regular session,10:00,10:06,Complete,Final,https://www.parliament.mn/nn/63485/,,Sitting start delay,6,minutes
 2024-11-29,Autumn regular session,10:00,10:06,Complete,Final,https://www.parliament.mn/nn/63485/,,Officially on time,68,count
@@ -167,51 +167,51 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2024-12-03,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/63519/,,Physically attended,105,count
 2024-12-03,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/63519/,,Physical attendance rate,83.3,percent
 2024-12-03,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/63519/,,Official on-time rate among appearances,71.4,percent
-2024-12-04,Autumn regular session,11:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63536/,,Agenda items,0,count
-2024-12-04,Autumn regular session,11:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63536/,,Sitting start delay,,minutes
-2024-12-04,Autumn regular session,11:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63536/,,Officially on time,68,count
-2024-12-04,Autumn regular session,11:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63536/,,Officially late,28,count
-2024-12-04,Autumn regular session,11:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63536/,,General leave,2,count
-2024-12-04,Autumn regular session,11:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63536/,,Medical leave,5,count
-2024-12-04,Autumn regular session,11:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63536/,,Domestic official assignments,0,count
-2024-12-04,Autumn regular session,11:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63536/,,Foreign official assignments,12,count
-2024-12-04,Autumn regular session,11:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63536/,,Unexplained absences,11,count
-2024-12-04,Autumn regular session,11:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63536/,,Physically attended,96,count
-2024-12-04,Autumn regular session,11:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63536/,,Physical attendance rate,76.2,percent
-2024-12-04,Autumn regular session,11:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63536/,,Official on-time rate among appearances,70.8,percent
-2024-12-05,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63551/,,Agenda items,3,count
-2024-12-05,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63551/,,Sitting start delay,,minutes
-2024-12-05,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63551/,,Officially on time,86,count
-2024-12-05,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63551/,,Officially late,20,count
-2024-12-05,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63551/,,General leave,2,count
-2024-12-05,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63551/,,Medical leave,5,count
-2024-12-05,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63551/,,Domestic official assignments,0,count
-2024-12-05,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63551/,,Foreign official assignments,9,count
-2024-12-05,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63551/,,Unexplained absences,4,count
-2024-12-05,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63551/,,Physically attended,106,count
-2024-12-05,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63551/,,Physical attendance rate,84.1,percent
-2024-12-05,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63551/,,Official on-time rate among appearances,81.1,percent
-2024-12-06,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63569/,,Agenda items,3,count
-2024-12-06,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63569/,,Sitting start delay,,minutes
-2024-12-06,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63569/,,Officially on time,62,count
-2024-12-06,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63569/,,Officially late,40,count
-2024-12-06,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63569/,,General leave,2,count
-2024-12-06,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63569/,,Medical leave,7,count
-2024-12-06,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63569/,,Domestic official assignments,0,count
-2024-12-06,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63569/,,Foreign official assignments,10,count
-2024-12-06,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63569/,,Unexplained absences,5,count
-2024-12-06,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63569/,,Physically attended,102,count
-2024-12-06,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63569/,,Physical attendance rate,81.0,percent
-2024-12-06,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63569/,,Official on-time rate among appearances,60.8,percent
+2024-12-04,Autumn regular session,11:00,11:03,Complete,Final,https://www.parliament.mn/nn/63536/,,Agenda items,0,count
+2024-12-04,Autumn regular session,11:00,11:03,Complete,Final,https://www.parliament.mn/nn/63536/,,Sitting start delay,3,minutes
+2024-12-04,Autumn regular session,11:00,11:03,Complete,Final,https://www.parliament.mn/nn/63536/,,Officially on time,79,count
+2024-12-04,Autumn regular session,11:00,11:03,Complete,Final,https://www.parliament.mn/nn/63536/,,Officially late,17,count
+2024-12-04,Autumn regular session,11:00,11:03,Complete,Final,https://www.parliament.mn/nn/63536/,,General leave,2,count
+2024-12-04,Autumn regular session,11:00,11:03,Complete,Final,https://www.parliament.mn/nn/63536/,,Medical leave,5,count
+2024-12-04,Autumn regular session,11:00,11:03,Complete,Final,https://www.parliament.mn/nn/63536/,,Domestic official assignments,0,count
+2024-12-04,Autumn regular session,11:00,11:03,Complete,Final,https://www.parliament.mn/nn/63536/,,Foreign official assignments,12,count
+2024-12-04,Autumn regular session,11:00,11:03,Complete,Final,https://www.parliament.mn/nn/63536/,,Unexplained absences,11,count
+2024-12-04,Autumn regular session,11:00,11:03,Complete,Final,https://www.parliament.mn/nn/63536/,,Physically attended,96,count
+2024-12-04,Autumn regular session,11:00,11:03,Complete,Final,https://www.parliament.mn/nn/63536/,,Physical attendance rate,76.2,percent
+2024-12-04,Autumn regular session,11:00,11:03,Complete,Final,https://www.parliament.mn/nn/63536/,,Official on-time rate among appearances,82.3,percent
+2024-12-05,Autumn regular session,10:00,09:58,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/63551/,,Agenda items,3,count
+2024-12-05,Autumn regular session,10:00,09:58,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/63551/,,Sitting start delay,-2,minutes
+2024-12-05,Autumn regular session,10:00,09:58,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/63551/,,Officially on time,71,count
+2024-12-05,Autumn regular session,10:00,09:58,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/63551/,,Officially late,35,count
+2024-12-05,Autumn regular session,10:00,09:58,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/63551/,,General leave,2,count
+2024-12-05,Autumn regular session,10:00,09:58,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/63551/,,Medical leave,5,count
+2024-12-05,Autumn regular session,10:00,09:58,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/63551/,,Domestic official assignments,0,count
+2024-12-05,Autumn regular session,10:00,09:58,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/63551/,,Foreign official assignments,9,count
+2024-12-05,Autumn regular session,10:00,09:58,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/63551/,,Unexplained absences,4,count
+2024-12-05,Autumn regular session,10:00,09:58,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/63551/,,Physically attended,106,count
+2024-12-05,Autumn regular session,10:00,09:58,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/63551/,,Physical attendance rate,84.1,percent
+2024-12-05,Autumn regular session,10:00,09:58,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/63551/,,Official on-time rate among appearances,67.0,percent
+2024-12-06,Autumn regular session,10:00,10:12,Complete,Final,https://www.parliament.mn/nn/63569/,,Agenda items,3,count
+2024-12-06,Autumn regular session,10:00,10:12,Complete,Final,https://www.parliament.mn/nn/63569/,,Sitting start delay,12,minutes
+2024-12-06,Autumn regular session,10:00,10:12,Complete,Final,https://www.parliament.mn/nn/63569/,,Officially on time,82,count
+2024-12-06,Autumn regular session,10:00,10:12,Complete,Final,https://www.parliament.mn/nn/63569/,,Officially late,20,count
+2024-12-06,Autumn regular session,10:00,10:12,Complete,Final,https://www.parliament.mn/nn/63569/,,General leave,2,count
+2024-12-06,Autumn regular session,10:00,10:12,Complete,Final,https://www.parliament.mn/nn/63569/,,Medical leave,7,count
+2024-12-06,Autumn regular session,10:00,10:12,Complete,Final,https://www.parliament.mn/nn/63569/,,Domestic official assignments,0,count
+2024-12-06,Autumn regular session,10:00,10:12,Complete,Final,https://www.parliament.mn/nn/63569/,,Foreign official assignments,10,count
+2024-12-06,Autumn regular session,10:00,10:12,Complete,Final,https://www.parliament.mn/nn/63569/,,Unexplained absences,5,count
+2024-12-06,Autumn regular session,10:00,10:12,Complete,Final,https://www.parliament.mn/nn/63569/,,Physically attended,102,count
+2024-12-06,Autumn regular session,10:00,10:12,Complete,Final,https://www.parliament.mn/nn/63569/,,Physical attendance rate,81.0,percent
+2024-12-06,Autumn regular session,10:00,10:12,Complete,Final,https://www.parliament.mn/nn/63569/,,Official on-time rate among appearances,80.4,percent
 2024-12-11,Autumn regular session,15:00,15:05,Complete,Final,https://www.parliament.mn/nn/63609/,,Agenda items,3,count
 2024-12-11,Autumn regular session,15:00,15:05,Complete,Final,https://www.parliament.mn/nn/63609/,,Sitting start delay,5,minutes
 2024-12-11,Autumn regular session,15:00,15:05,Complete,Final,https://www.parliament.mn/nn/63609/,,Officially on time,82,count
 2024-12-11,Autumn regular session,15:00,15:05,Complete,Final,https://www.parliament.mn/nn/63609/,,Officially late,33,count
-2024-12-11,Autumn regular session,15:00,15:05,Complete,Final,https://www.parliament.mn/nn/63609/,,General leave,1,count
+2024-12-11,Autumn regular session,15:00,15:05,Complete,Final,https://www.parliament.mn/nn/63609/,,General leave,2,count
 2024-12-11,Autumn regular session,15:00,15:05,Complete,Final,https://www.parliament.mn/nn/63609/,,Medical leave,5,count
 2024-12-11,Autumn regular session,15:00,15:05,Complete,Final,https://www.parliament.mn/nn/63609/,,Domestic official assignments,0,count
 2024-12-11,Autumn regular session,15:00,15:05,Complete,Final,https://www.parliament.mn/nn/63609/,,Foreign official assignments,2,count
-2024-12-11,Autumn regular session,15:00,15:05,Complete,Final,https://www.parliament.mn/nn/63609/,,Unexplained absences,3,count
+2024-12-11,Autumn regular session,15:00,15:05,Complete,Final,https://www.parliament.mn/nn/63609/,,Unexplained absences,2,count
 2024-12-11,Autumn regular session,15:00,15:05,Complete,Final,https://www.parliament.mn/nn/63609/,,Physically attended,115,count
 2024-12-11,Autumn regular session,15:00,15:05,Complete,Final,https://www.parliament.mn/nn/63609/,,Physical attendance rate,91.3,percent
 2024-12-11,Autumn regular session,15:00,15:05,Complete,Final,https://www.parliament.mn/nn/63609/,,Official on-time rate among appearances,71.3,percent
@@ -227,18 +227,18 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2024-12-12,Autumn regular session,10:00,10:28,Complete,Final,https://www.parliament.mn/nn/63621/,,Physically attended,110,count
 2024-12-12,Autumn regular session,10:00,10:28,Complete,Final,https://www.parliament.mn/nn/63621/,,Physical attendance rate,87.3,percent
 2024-12-12,Autumn regular session,10:00,10:28,Complete,Final,https://www.parliament.mn/nn/63621/,,Official on-time rate among appearances,77.3,percent
-2024-12-13,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63631/,,Agenda items,0,count
-2024-12-13,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63631/,,Sitting start delay,,minutes
-2024-12-13,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63631/,,Officially on time,52,count
-2024-12-13,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63631/,,Officially late,51,count
-2024-12-13,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63631/,,General leave,2,count
-2024-12-13,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63631/,,Medical leave,9,count
-2024-12-13,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63631/,,Domestic official assignments,0,count
-2024-12-13,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63631/,,Foreign official assignments,2,count
-2024-12-13,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63631/,,Unexplained absences,10,count
-2024-12-13,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63631/,,Physically attended,103,count
-2024-12-13,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63631/,,Physical attendance rate,81.7,percent
-2024-12-13,Autumn regular session,10:00,,Scheduled start only,Final,https://www.parliament.mn/nn/63631/,,Official on-time rate among appearances,50.5,percent
+2024-12-13,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63631/,,Agenda items,0,count
+2024-12-13,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63631/,,Sitting start delay,5,minutes
+2024-12-13,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63631/,,Officially on time,65,count
+2024-12-13,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63631/,,Officially late,38,count
+2024-12-13,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63631/,,General leave,3,count
+2024-12-13,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63631/,,Medical leave,9,count
+2024-12-13,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63631/,,Domestic official assignments,0,count
+2024-12-13,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63631/,,Foreign official assignments,2,count
+2024-12-13,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63631/,,Unexplained absences,9,count
+2024-12-13,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63631/,,Physically attended,103,count
+2024-12-13,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63631/,,Physical attendance rate,81.7,percent
+2024-12-13,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63631/,,Official on-time rate among appearances,63.1,percent
 2024-12-20,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/63680/,,Agenda items,4,count
 2024-12-20,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/63680/,,Sitting start delay,3,minutes
 2024-12-20,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/63680/,,Officially on time,69,count
@@ -256,10 +256,10 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2024-12-26,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63738/,,Officially on time,71,count
 2024-12-26,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63738/,,Officially late,34,count
 2024-12-26,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63738/,,General leave,4,count
-2024-12-26,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63738/,,Medical leave,4,count
+2024-12-26,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63738/,,Medical leave,5,count
 2024-12-26,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63738/,,Domestic official assignments,3,count
 2024-12-26,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63738/,,Foreign official assignments,3,count
-2024-12-26,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63738/,,Unexplained absences,7,count
+2024-12-26,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63738/,,Unexplained absences,6,count
 2024-12-26,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63738/,,Physically attended,105,count
 2024-12-26,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63738/,,Physical attendance rate,83.3,percent
 2024-12-26,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/63738/,,Official on-time rate among appearances,67.6,percent
@@ -311,42 +311,42 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2025-01-16,Autumn regular session,10:00,10:04,Complete,Final,https://www.parliament.mn/nn/73907/,,Physically attended,93,count
 2025-01-16,Autumn regular session,10:00,10:04,Complete,Final,https://www.parliament.mn/nn/73907/,,Physical attendance rate,73.8,percent
 2025-01-16,Autumn regular session,10:00,10:04,Complete,Final,https://www.parliament.mn/nn/73907/,,Official on-time rate among appearances,69.9,percent
-2025-01-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73918/,,Agenda items,0,count
-2025-01-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73918/,,Sitting start delay,,minutes
-2025-01-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73918/,,Officially on time,53,count
-2025-01-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73918/,,Officially late,38,count
-2025-01-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73918/,,General leave,11,count
-2025-01-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73918/,,Medical leave,7,count
-2025-01-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73918/,,Domestic official assignments,3,count
-2025-01-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73918/,,Foreign official assignments,13,count
-2025-01-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73918/,,Unexplained absences,1,count
-2025-01-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73918/,,Physically attended,91,count
-2025-01-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73918/,,Physical attendance rate,72.2,percent
-2025-01-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73918/,,Official on-time rate among appearances,58.2,percent
-2025-01-23,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73954/,,Agenda items,0,count
-2025-01-23,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73954/,,Sitting start delay,9,minutes
-2025-01-23,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73954/,,Officially on time,88,count
-2025-01-23,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73954/,,Officially late,12,count
-2025-01-23,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73954/,,General leave,9,count
-2025-01-23,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73954/,,Medical leave,10,count
-2025-01-23,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73954/,,Domestic official assignments,0,count
-2025-01-23,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73954/,,Foreign official assignments,5,count
-2025-01-23,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73954/,,Unexplained absences,2,count
-2025-01-23,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73954/,,Physically attended,100,count
-2025-01-23,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73954/,,Physical attendance rate,79.4,percent
-2025-01-23,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73954/,,Official on-time rate among appearances,88.0,percent
-2025-01-24,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73962/,,Agenda items,0,count
-2025-01-24,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73962/,,Sitting start delay,,minutes
-2025-01-24,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73962/,,Officially on time,50,count
-2025-01-24,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73962/,,Officially late,50,count
-2025-01-24,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73962/,,General leave,9,count
-2025-01-24,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73962/,,Medical leave,10,count
-2025-01-24,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73962/,,Domestic official assignments,0,count
-2025-01-24,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73962/,,Foreign official assignments,6,count
-2025-01-24,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73962/,,Unexplained absences,1,count
-2025-01-24,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73962/,,Physically attended,100,count
-2025-01-24,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73962/,,Physical attendance rate,79.4,percent
-2025-01-24,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73962/,,Official on-time rate among appearances,50.0,percent
+2025-01-17,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/73918/,,Agenda items,0,count
+2025-01-17,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/73918/,,Sitting start delay,5,minutes
+2025-01-17,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/73918/,,Officially on time,66,count
+2025-01-17,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/73918/,,Officially late,25,count
+2025-01-17,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/73918/,,General leave,11,count
+2025-01-17,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/73918/,,Medical leave,7,count
+2025-01-17,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/73918/,,Domestic official assignments,3,count
+2025-01-17,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/73918/,,Foreign official assignments,13,count
+2025-01-17,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/73918/,,Unexplained absences,1,count
+2025-01-17,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/73918/,,Physically attended,91,count
+2025-01-17,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/73918/,,Physical attendance rate,72.2,percent
+2025-01-17,Autumn regular session,10:00,10:05,Complete,Final,https://www.parliament.mn/nn/73918/,,Official on-time rate among appearances,72.5,percent
+2025-01-23,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73954/,,Agenda items,0,count
+2025-01-23,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73954/,,Sitting start delay,,minutes
+2025-01-23,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73954/,,Officially on time,66,count
+2025-01-23,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73954/,,Officially late,34,count
+2025-01-23,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73954/,,General leave,9,count
+2025-01-23,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73954/,,Medical leave,10,count
+2025-01-23,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73954/,,Domestic official assignments,0,count
+2025-01-23,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73954/,,Foreign official assignments,5,count
+2025-01-23,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73954/,,Unexplained absences,2,count
+2025-01-23,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73954/,,Physically attended,100,count
+2025-01-23,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73954/,,Physical attendance rate,79.4,percent
+2025-01-23,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/73954/,,Official on-time rate among appearances,66.0,percent
+2025-01-24,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73962/,,Agenda items,0,count
+2025-01-24,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73962/,,Sitting start delay,9,minutes
+2025-01-24,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73962/,,Officially on time,72,count
+2025-01-24,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73962/,,Officially late,28,count
+2025-01-24,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73962/,,General leave,9,count
+2025-01-24,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73962/,,Medical leave,10,count
+2025-01-24,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73962/,,Domestic official assignments,0,count
+2025-01-24,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73962/,,Foreign official assignments,6,count
+2025-01-24,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73962/,,Unexplained absences,1,count
+2025-01-24,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73962/,,Physically attended,100,count
+2025-01-24,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73962/,,Physical attendance rate,79.4,percent
+2025-01-24,Autumn regular session,10:00,10:09,Complete,Final,https://www.parliament.mn/nn/73962/,,Official on-time rate among appearances,72.0,percent
 2025-03-17,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74246/,,Agenda items,2,count
 2025-03-17,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74246/,,Sitting start delay,,minutes
 2025-03-17,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74246/,,Officially on time,83,count
@@ -498,8 +498,8 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2025-05-01,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74668/,,General leave,4,count
 2025-05-01,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74668/,,Medical leave,6,count
 2025-05-01,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74668/,,Domestic official assignments,2,count
-2025-05-01,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74668/,,Foreign official assignments,8,count
-2025-05-01,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74668/,,Unexplained absences,6,count
+2025-05-01,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74668/,,Foreign official assignments,9,count
+2025-05-01,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74668/,,Unexplained absences,5,count
 2025-05-01,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74668/,,Physically attended,100,count
 2025-05-01,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74668/,,Physical attendance rate,79.4,percent
 2025-05-01,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74668/,,Official on-time rate among appearances,77.0,percent
@@ -510,8 +510,8 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2025-05-02,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74688/,,General leave,4,count
 2025-05-02,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74688/,,Medical leave,6,count
 2025-05-02,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74688/,,Domestic official assignments,4,count
-2025-05-02,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74688/,,Foreign official assignments,5,count
-2025-05-02,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74688/,,Unexplained absences,12,count
+2025-05-02,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74688/,,Foreign official assignments,6,count
+2025-05-02,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74688/,,Unexplained absences,11,count
 2025-05-02,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74688/,,Physically attended,95,count
 2025-05-02,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74688/,,Physical attendance rate,75.4,percent
 2025-05-02,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/74688/,,Official on-time rate among appearances,81.1,percent
@@ -582,8 +582,8 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2025-05-23,Spring regular session,,14:00,Actual start only,Final,https://www.parliament.mn/nn/74860/,,General leave,5,count
 2025-05-23,Spring regular session,,14:00,Actual start only,Final,https://www.parliament.mn/nn/74860/,,Medical leave,3,count
 2025-05-23,Spring regular session,,14:00,Actual start only,Final,https://www.parliament.mn/nn/74860/,,Domestic official assignments,5,count
-2025-05-23,Spring regular session,,14:00,Actual start only,Final,https://www.parliament.mn/nn/74860/,,Foreign official assignments,6,count
-2025-05-23,Spring regular session,,14:00,Actual start only,Final,https://www.parliament.mn/nn/74860/,,Unexplained absences,10,count
+2025-05-23,Spring regular session,,14:00,Actual start only,Final,https://www.parliament.mn/nn/74860/,,Foreign official assignments,7,count
+2025-05-23,Spring regular session,,14:00,Actual start only,Final,https://www.parliament.mn/nn/74860/,,Unexplained absences,9,count
 2025-05-23,Spring regular session,,14:00,Actual start only,Final,https://www.parliament.mn/nn/74860/,,Physically attended,97,count
 2025-05-23,Spring regular session,,14:00,Actual start only,Final,https://www.parliament.mn/nn/74860/,,Physical attendance rate,77.0,percent
 2025-05-23,Spring regular session,,14:00,Actual start only,Final,https://www.parliament.mn/nn/74860/,,Official on-time rate among appearances,67.0,percent
@@ -827,18 +827,18 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2025-07-09,Spring regular session,10:00,08:07,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/75375/,,Physically attended,107,count
 2025-07-09,Spring regular session,10:00,08:07,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/75375/,,Physical attendance rate,84.9,percent
 2025-07-09,Spring regular session,10:00,08:07,Actual start precedes scheduled start,Final,https://www.parliament.mn/nn/75375/,,Official on-time rate among appearances,65.4,percent
-2025-09-15,Autumn regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/75669/,,Agenda items,1,count
-2025-09-15,Autumn regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/75669/,,Sitting start delay,2,minutes
-2025-09-15,Autumn regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/75669/,,Officially on time,112,count
-2025-09-15,Autumn regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/75669/,,Officially late,6,count
-2025-09-15,Autumn regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/75669/,,General leave,2,count
-2025-09-15,Autumn regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/75669/,,Medical leave,4,count
-2025-09-15,Autumn regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/75669/,,Domestic official assignments,0,count
-2025-09-15,Autumn regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/75669/,,Foreign official assignments,0,count
-2025-09-15,Autumn regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/75669/,,Unexplained absences,2,count
-2025-09-15,Autumn regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/75669/,,Physically attended,118,count
-2025-09-15,Autumn regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/75669/,,Physical attendance rate,93.7,percent
-2025-09-15,Autumn regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/75669/,,Official on-time rate among appearances,94.9,percent
+2025-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75669/,,Agenda items,1,count
+2025-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75669/,,Sitting start delay,,minutes
+2025-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75669/,,Officially on time,101,count
+2025-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75669/,,Officially late,17,count
+2025-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75669/,,General leave,2,count
+2025-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75669/,,Medical leave,4,count
+2025-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75669/,,Domestic official assignments,0,count
+2025-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75669/,,Foreign official assignments,0,count
+2025-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75669/,,Unexplained absences,2,count
+2025-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75669/,,Physically attended,118,count
+2025-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75669/,,Physical attendance rate,93.7,percent
+2025-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75669/,,Official on-time rate among appearances,85.6,percent
 2025-09-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75690/,,Agenda items,0,count
 2025-09-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75690/,,Sitting start delay,,minutes
 2025-09-17,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75690/,,Officially on time,87,count
@@ -916,10 +916,10 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2025-10-02,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75791/,,Officially on time,74,count
 2025-10-02,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75791/,,Officially late,24,count
 2025-10-02,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75791/,,General leave,3,count
-2025-10-02,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75791/,,Medical leave,3,count
+2025-10-02,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75791/,,Medical leave,4,count
 2025-10-02,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75791/,,Domestic official assignments,8,count
 2025-10-02,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75791/,,Foreign official assignments,5,count
-2025-10-02,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75791/,,Unexplained absences,9,count
+2025-10-02,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75791/,,Unexplained absences,8,count
 2025-10-02,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75791/,,Physically attended,98,count
 2025-10-02,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75791/,,Physical attendance rate,77.8,percent
 2025-10-02,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/75791/,,Official on-time rate among appearances,75.5,percent
@@ -928,10 +928,10 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2025-10-09,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/75823/,,Officially on time,80,count
 2025-10-09,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/75823/,,Officially late,28,count
 2025-10-09,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/75823/,,General leave,2,count
-2025-10-09,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/75823/,,Medical leave,5,count
+2025-10-09,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/75823/,,Medical leave,6,count
 2025-10-09,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/75823/,,Domestic official assignments,1,count
 2025-10-09,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/75823/,,Foreign official assignments,0,count
-2025-10-09,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/75823/,,Unexplained absences,10,count
+2025-10-09,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/75823/,,Unexplained absences,9,count
 2025-10-09,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/75823/,,Physically attended,108,count
 2025-10-09,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/75823/,,Physical attendance rate,85.7,percent
 2025-10-09,Autumn regular session,10:00,10:03,Complete,Final,https://www.parliament.mn/nn/75823/,,Official on-time rate among appearances,74.1,percent
@@ -983,18 +983,18 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2025-10-31,Autumn regular session,,14:00,Actual start only,Final,https://www.parliament.mn/nn/76000/,,Physically attended,101,count
 2025-10-31,Autumn regular session,,14:00,Actual start only,Final,https://www.parliament.mn/nn/76000/,,Physical attendance rate,80.2,percent
 2025-10-31,Autumn regular session,,14:00,Actual start only,Final,https://www.parliament.mn/nn/76000/,,Official on-time rate among appearances,66.3,percent
-2025-11-05,Autumn regular session,14:00,14:03,Complete,Final,https://www.parliament.mn/nn/76027/,,Agenda items,4,count
-2025-11-05,Autumn regular session,14:00,14:03,Complete,Final,https://www.parliament.mn/nn/76027/,,Sitting start delay,3,minutes
-2025-11-05,Autumn regular session,14:00,14:03,Complete,Final,https://www.parliament.mn/nn/76027/,,Officially on time,77,count
-2025-11-05,Autumn regular session,14:00,14:03,Complete,Final,https://www.parliament.mn/nn/76027/,,Officially late,24,count
-2025-11-05,Autumn regular session,14:00,14:03,Complete,Final,https://www.parliament.mn/nn/76027/,,General leave,6,count
-2025-11-05,Autumn regular session,14:00,14:03,Complete,Final,https://www.parliament.mn/nn/76027/,,Medical leave,3,count
-2025-11-05,Autumn regular session,14:00,14:03,Complete,Final,https://www.parliament.mn/nn/76027/,,Domestic official assignments,0,count
-2025-11-05,Autumn regular session,14:00,14:03,Complete,Final,https://www.parliament.mn/nn/76027/,,Foreign official assignments,8,count
-2025-11-05,Autumn regular session,14:00,14:03,Complete,Final,https://www.parliament.mn/nn/76027/,,Unexplained absences,8,count
-2025-11-05,Autumn regular session,14:00,14:03,Complete,Final,https://www.parliament.mn/nn/76027/,,Physically attended,101,count
-2025-11-05,Autumn regular session,14:00,14:03,Complete,Final,https://www.parliament.mn/nn/76027/,,Physical attendance rate,80.2,percent
-2025-11-05,Autumn regular session,14:00,14:03,Complete,Final,https://www.parliament.mn/nn/76027/,,Official on-time rate among appearances,76.2,percent
+2025-11-05,Autumn regular session,14:00,14:04,Complete,Final,https://www.parliament.mn/nn/76027/,,Agenda items,4,count
+2025-11-05,Autumn regular session,14:00,14:04,Complete,Final,https://www.parliament.mn/nn/76027/,,Sitting start delay,4,minutes
+2025-11-05,Autumn regular session,14:00,14:04,Complete,Final,https://www.parliament.mn/nn/76027/,,Officially on time,77,count
+2025-11-05,Autumn regular session,14:00,14:04,Complete,Final,https://www.parliament.mn/nn/76027/,,Officially late,24,count
+2025-11-05,Autumn regular session,14:00,14:04,Complete,Final,https://www.parliament.mn/nn/76027/,,General leave,6,count
+2025-11-05,Autumn regular session,14:00,14:04,Complete,Final,https://www.parliament.mn/nn/76027/,,Medical leave,3,count
+2025-11-05,Autumn regular session,14:00,14:04,Complete,Final,https://www.parliament.mn/nn/76027/,,Domestic official assignments,0,count
+2025-11-05,Autumn regular session,14:00,14:04,Complete,Final,https://www.parliament.mn/nn/76027/,,Foreign official assignments,8,count
+2025-11-05,Autumn regular session,14:00,14:04,Complete,Final,https://www.parliament.mn/nn/76027/,,Unexplained absences,8,count
+2025-11-05,Autumn regular session,14:00,14:04,Complete,Final,https://www.parliament.mn/nn/76027/,,Physically attended,101,count
+2025-11-05,Autumn regular session,14:00,14:04,Complete,Final,https://www.parliament.mn/nn/76027/,,Physical attendance rate,80.2,percent
+2025-11-05,Autumn regular session,14:00,14:04,Complete,Final,https://www.parliament.mn/nn/76027/,,Official on-time rate among appearances,76.2,percent
 2025-11-06,Autumn regular session,10:00,10:04,Complete,Final,https://www.parliament.mn/nn/76033/,,Agenda items,2,count
 2025-11-06,Autumn regular session,10:00,10:04,Complete,Final,https://www.parliament.mn/nn/76033/,,Sitting start delay,4,minutes
 2025-11-06,Autumn regular session,10:00,10:04,Complete,Final,https://www.parliament.mn/nn/76033/,,Officially on time,72,count
@@ -1643,18 +1643,18 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2026-06-30,Spring regular session,14:00,14:01,Complete,Final,https://www.parliament.mn/nn/77739/,https://www.parliament.mn/files/621067d388094bb2ac9812b77612e759/?d=1,Physically attended,109,count
 2026-06-30,Spring regular session,14:00,14:01,Complete,Final,https://www.parliament.mn/nn/77739/,https://www.parliament.mn/files/621067d388094bb2ac9812b77612e759/?d=1,Physical attendance rate,86.5,percent
 2026-06-30,Spring regular session,14:00,14:01,Complete,Final,https://www.parliament.mn/nn/77739/,https://www.parliament.mn/files/621067d388094bb2ac9812b77612e759/?d=1,Official on-time rate among appearances,78.9,percent
-2026-07-01,Spring regular session,14:00,14:21,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Agenda items,5,count
-2026-07-01,Spring regular session,14:00,14:21,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Sitting start delay,21,minutes
-2026-07-01,Spring regular session,14:00,14:21,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Officially on time,100,count
-2026-07-01,Spring regular session,14:00,14:21,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Officially late,10,count
-2026-07-01,Spring regular session,14:00,14:21,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,General leave,9,count
-2026-07-01,Spring regular session,14:00,14:21,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Medical leave,5,count
-2026-07-01,Spring regular session,14:00,14:21,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Domestic official assignments,0,count
-2026-07-01,Spring regular session,14:00,14:21,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Foreign official assignments,1,count
-2026-07-01,Spring regular session,14:00,14:21,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Unexplained absences,1,count
-2026-07-01,Spring regular session,14:00,14:21,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Physically attended,110,count
-2026-07-01,Spring regular session,14:00,14:21,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Physical attendance rate,87.3,percent
-2026-07-01,Spring regular session,14:00,14:21,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Official on-time rate among appearances,90.9,percent
+2026-07-01,Spring regular session,14:00,14:18,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Agenda items,5,count
+2026-07-01,Spring regular session,14:00,14:18,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Sitting start delay,18,minutes
+2026-07-01,Spring regular session,14:00,14:18,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Officially on time,96,count
+2026-07-01,Spring regular session,14:00,14:18,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Officially late,14,count
+2026-07-01,Spring regular session,14:00,14:18,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,General leave,9,count
+2026-07-01,Spring regular session,14:00,14:18,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Medical leave,6,count
+2026-07-01,Spring regular session,14:00,14:18,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Domestic official assignments,0,count
+2026-07-01,Spring regular session,14:00,14:18,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Foreign official assignments,1,count
+2026-07-01,Spring regular session,14:00,14:18,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Unexplained absences,0,count
+2026-07-01,Spring regular session,14:00,14:18,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Physically attended,110,count
+2026-07-01,Spring regular session,14:00,14:18,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Physical attendance rate,87.3,percent
+2026-07-01,Spring regular session,14:00,14:18,Complete,Final,https://www.parliament.mn/nn/77760/,https://www.parliament.mn/files/cf1610c6aede4445a71e12f60c104eb7/?d=1,Official on-time rate among appearances,87.3,percent
 2026-07-02,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/77774/,https://www.parliament.mn/files/34843398f7c14e10aed012fbbd8ab005/?d=1,Agenda items,15,count
 2026-07-02,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/77774/,https://www.parliament.mn/files/34843398f7c14e10aed012fbbd8ab005/?d=1,Sitting start delay,,minutes
 2026-07-02,Spring regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/77774/,https://www.parliament.mn/files/34843398f7c14e10aed012fbbd8ab005/?d=1,Officially on time,71,count
@@ -1679,75 +1679,339 @@ date,session,scheduled_start,actual_start,timing_status,data_status,source_artic
 2026-07-03,Spring regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/77792/,https://www.parliament.mn/files/b713ed23d7cb4d70b44f1b8089b6cc40/?d=1,Physically attended,105,count
 2026-07-03,Spring regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/77792/,https://www.parliament.mn/files/b713ed23d7cb4d70b44f1b8089b6cc40/?d=1,Physical attendance rate,83.3,percent
 2026-07-03,Spring regular session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/77792/,https://www.parliament.mn/files/b713ed23d7cb4d70b44f1b8089b6cc40/?d=1,Official on-time rate among appearances,70.5,percent
-2026-09-07,Extraordinary session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Agenda items,3,count
-2026-09-07,Extraordinary session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Sitting start delay,1,minutes
-2026-09-07,Extraordinary session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Officially on time,81,count
-2026-09-07,Extraordinary session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Officially late,6,count
-2026-09-07,Extraordinary session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,General leave,7,count
-2026-09-07,Extraordinary session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Medical leave,4,count
-2026-09-07,Extraordinary session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Domestic official assignments,10,count
-2026-09-07,Extraordinary session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Foreign official assignments,18,count
-2026-09-07,Extraordinary session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Unexplained absences,0,count
-2026-09-07,Extraordinary session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Physically attended,87,count
-2026-09-07,Extraordinary session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Physical attendance rate,69.0,percent
-2026-09-07,Extraordinary session,10:00,10:01,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Official on-time rate among appearances,93.1,percent
-2026-09-14,Extraordinary session,16:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Agenda items,2,count
-2026-09-14,Extraordinary session,16:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Sitting start delay,,minutes
-2026-09-14,Extraordinary session,16:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Officially on time,57,count
-2026-09-14,Extraordinary session,16:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Officially late,11,count
-2026-09-14,Extraordinary session,16:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,General leave,5,count
-2026-09-14,Extraordinary session,16:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Medical leave,6,count
-2026-09-14,Extraordinary session,16:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Domestic official assignments,6,count
-2026-09-14,Extraordinary session,16:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Foreign official assignments,3,count
-2026-09-14,Extraordinary session,16:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Unexplained absences,38,count
-2026-09-14,Extraordinary session,16:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Physically attended,68,count
-2026-09-14,Extraordinary session,16:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Physical attendance rate,54.0,percent
-2026-09-14,Extraordinary session,16:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Official on-time rate among appearances,83.8,percent
-2026-09-15,Autumn regular session,14:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78062/,,Agenda items,3,count
-2026-09-15,Autumn regular session,14:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78062/,,Sitting start delay,,minutes
-2026-09-15,Autumn regular session,14:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78062/,,Officially on time,111,count
-2026-09-15,Autumn regular session,14:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78062/,,Officially late,0,count
-2026-09-15,Autumn regular session,14:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78062/,,General leave,2,count
-2026-09-15,Autumn regular session,14:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78062/,,Medical leave,4,count
-2026-09-15,Autumn regular session,14:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78062/,,Domestic official assignments,2,count
-2026-09-15,Autumn regular session,14:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78062/,,Foreign official assignments,3,count
-2026-09-15,Autumn regular session,14:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78062/,,Unexplained absences,4,count
-2026-09-15,Autumn regular session,14:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78062/,,Physically attended,111,count
-2026-09-15,Autumn regular session,14:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78062/,,Physical attendance rate,88.1,percent
-2026-09-15,Autumn regular session,14:00,,Scheduled start only,Final,https://www.parliament.mn/nn/78062/,,Official on-time rate among appearances,100.0,percent
-2026-09-17,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78080/,,Agenda items,5,count
-2026-09-17,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78080/,,Sitting start delay,,minutes
-2026-09-17,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78080/,,Officially on time,52,count
-2026-09-17,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78080/,,Officially late,0,count
-2026-09-17,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78080/,,General leave,7,count
-2026-09-17,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78080/,,Medical leave,8,count
-2026-09-17,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78080/,,Domestic official assignments,4,count
-2026-09-17,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78080/,,Foreign official assignments,8,count
-2026-09-17,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78080/,,Unexplained absences,47,count
-2026-09-17,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78080/,,Physically attended,52,count
-2026-09-17,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78080/,,Physical attendance rate,41.3,percent
-2026-09-17,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78080/,,Official on-time rate among appearances,100.0,percent
-2026-09-21,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78100/,,Agenda items,6,count
-2026-09-21,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78100/,,Sitting start delay,,minutes
-2026-09-21,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78100/,,Officially on time,63,count
-2026-09-21,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78100/,,Officially late,0,count
-2026-09-21,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78100/,,General leave,2,count
-2026-09-21,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78100/,,Medical leave,6,count
-2026-09-21,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78100/,,Domestic official assignments,3,count
-2026-09-21,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78100/,,Foreign official assignments,5,count
-2026-09-21,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78100/,,Unexplained absences,47,count
-2026-09-21,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78100/,,Physically attended,63,count
-2026-09-21,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78100/,,Physical attendance rate,50.0,percent
-2026-09-21,Autumn regular session,14:00,,Scheduled start only,Provisional,https://www.parliament.mn/nn/78100/,,Official on-time rate among appearances,100.0,percent
+2026-09-07,Extraordinary session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Agenda items,3,count
+2026-09-07,Extraordinary session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Sitting start delay,2,minutes
+2026-09-07,Extraordinary session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Officially on time,81,count
+2026-09-07,Extraordinary session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Officially late,6,count
+2026-09-07,Extraordinary session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,General leave,7,count
+2026-09-07,Extraordinary session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Medical leave,4,count
+2026-09-07,Extraordinary session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Domestic official assignments,10,count
+2026-09-07,Extraordinary session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Foreign official assignments,18,count
+2026-09-07,Extraordinary session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Unexplained absences,0,count
+2026-09-07,Extraordinary session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Physically attended,87,count
+2026-09-07,Extraordinary session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Physical attendance rate,69.0,percent
+2026-09-07,Extraordinary session,10:00,10:02,Complete,Final,https://www.parliament.mn/nn/78009/,https://www.parliament.mn/files/47f4fd9ee8ca424894b35bf5807c3feb/?d=1,Official on-time rate among appearances,93.1,percent
+2026-09-14,Extraordinary session,16:00,16:23,Complete,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Agenda items,2,count
+2026-09-14,Extraordinary session,16:00,16:23,Complete,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Sitting start delay,23,minutes
+2026-09-14,Extraordinary session,16:00,16:23,Complete,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Officially on time,68,count
+2026-09-14,Extraordinary session,16:00,16:23,Complete,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Officially late,0,count
+2026-09-14,Extraordinary session,16:00,16:23,Complete,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,General leave,6,count
+2026-09-14,Extraordinary session,16:00,16:23,Complete,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Medical leave,7,count
+2026-09-14,Extraordinary session,16:00,16:23,Complete,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Domestic official assignments,6,count
+2026-09-14,Extraordinary session,16:00,16:23,Complete,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Foreign official assignments,3,count
+2026-09-14,Extraordinary session,16:00,16:23,Complete,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Unexplained absences,36,count
+2026-09-14,Extraordinary session,16:00,16:23,Complete,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Physically attended,68,count
+2026-09-14,Extraordinary session,16:00,16:23,Complete,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Physical attendance rate,54.0,percent
+2026-09-14,Extraordinary session,16:00,16:23,Complete,Final,https://www.parliament.mn/nn/78055/,https://www.parliament.mn/files/ad2499cb6acc4c30b22847563a27ef8a/?d=1,Official on-time rate among appearances,100.0,percent
+2026-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/78062/,,Agenda items,3,count
+2026-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/78062/,,Sitting start delay,,minutes
+2026-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/78062/,,Officially on time,87,count
+2026-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/78062/,,Officially late,24,count
+2026-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/78062/,,General leave,2,count
+2026-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/78062/,,Medical leave,4,count
+2026-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/78062/,,Domestic official assignments,2,count
+2026-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/78062/,,Foreign official assignments,4,count
+2026-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/78062/,,Unexplained absences,3,count
+2026-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/78062/,,Physically attended,111,count
+2026-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/78062/,,Physical attendance rate,88.1,percent
+2026-09-15,Autumn regular session,,10:00,Actual start only,Final,https://www.parliament.mn/nn/78062/,,Official on-time rate among appearances,78.4,percent
 2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,Agenda items,2,count
 2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,Sitting start delay,1,minutes
 2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,Officially on time,75,count
 2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,Officially late,20,count
 2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,General leave,1,count
-2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,Medical leave,6,count
+2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,Medical leave,7,count
 2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,Domestic official assignments,5,count
-2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,Foreign official assignments,5,count
-2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,Unexplained absences,14,count
+2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,Foreign official assignments,10,count
+2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,Unexplained absences,8,count
 2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,Physically attended,95,count
 2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,Physical attendance rate,75.4,percent
 2026-09-22,Autumn regular session,14:00,14:01,Complete,Final,,,Official on-time rate among appearances,78.9,percent
+2026-09-25,Autumn regular session,10:00,11:35,Complete,Final,,,Agenda items,4,count
+2026-09-25,Autumn regular session,10:00,11:35,Complete,Final,,,Sitting start delay,95,minutes
+2026-09-25,Autumn regular session,10:00,11:35,Complete,Final,,,Officially on time,71,count
+2026-09-25,Autumn regular session,10:00,11:35,Complete,Final,,,Officially late,26,count
+2026-09-25,Autumn regular session,10:00,11:35,Complete,Final,,,General leave,2,count
+2026-09-25,Autumn regular session,10:00,11:35,Complete,Final,,,Medical leave,5,count
+2026-09-25,Autumn regular session,10:00,11:35,Complete,Final,,,Domestic official assignments,3,count
+2026-09-25,Autumn regular session,10:00,11:35,Complete,Final,,,Foreign official assignments,9,count
+2026-09-25,Autumn regular session,10:00,11:35,Complete,Final,,,Unexplained absences,10,count
+2026-09-25,Autumn regular session,10:00,11:35,Complete,Final,,,Physically attended,97,count
+2026-09-25,Autumn regular session,10:00,11:35,Complete,Final,,,Physical attendance rate,77.0,percent
+2026-09-25,Autumn regular session,10:00,11:35,Complete,Final,,,Official on-time rate among appearances,73.2,percent
+2026-10-02,Autumn regular session,,14:00,Actual start only,Final,,,Agenda items,9,count
+2026-10-02,Autumn regular session,,14:00,Actual start only,Final,,,Sitting start delay,,minutes
+2026-10-02,Autumn regular session,,14:00,Actual start only,Final,,,Officially on time,77,count
+2026-10-02,Autumn regular session,,14:00,Actual start only,Final,,,Officially late,21,count
+2026-10-02,Autumn regular session,,14:00,Actual start only,Final,,,General leave,3,count
+2026-10-02,Autumn regular session,,14:00,Actual start only,Final,,,Medical leave,4,count
+2026-10-02,Autumn regular session,,14:00,Actual start only,Final,,,Domestic official assignments,8,count
+2026-10-02,Autumn regular session,,14:00,Actual start only,Final,,,Foreign official assignments,8,count
+2026-10-02,Autumn regular session,,14:00,Actual start only,Final,,,Unexplained absences,5,count
+2026-10-02,Autumn regular session,,14:00,Actual start only,Final,,,Physically attended,98,count
+2026-10-02,Autumn regular session,,14:00,Actual start only,Final,,,Physical attendance rate,77.8,percent
+2026-10-02,Autumn regular session,,14:00,Actual start only,Final,,,Official on-time rate among appearances,78.6,percent
+2026-10-05,Autumn regular session,,14:00,Actual start only,Final,,,Agenda items,2,count
+2026-10-05,Autumn regular session,,14:00,Actual start only,Final,,,Sitting start delay,,minutes
+2026-10-05,Autumn regular session,,14:00,Actual start only,Final,,,Officially on time,95,count
+2026-10-05,Autumn regular session,,14:00,Actual start only,Final,,,Officially late,11,count
+2026-10-05,Autumn regular session,,14:00,Actual start only,Final,,,General leave,2,count
+2026-10-05,Autumn regular session,,14:00,Actual start only,Final,,,Medical leave,4,count
+2026-10-05,Autumn regular session,,14:00,Actual start only,Final,,,Domestic official assignments,3,count
+2026-10-05,Autumn regular session,,14:00,Actual start only,Final,,,Foreign official assignments,6,count
+2026-10-05,Autumn regular session,,14:00,Actual start only,Final,,,Unexplained absences,5,count
+2026-10-05,Autumn regular session,,14:00,Actual start only,Final,,,Physically attended,106,count
+2026-10-05,Autumn regular session,,14:00,Actual start only,Final,,,Physical attendance rate,84.1,percent
+2026-10-05,Autumn regular session,,14:00,Actual start only,Final,,,Official on-time rate among appearances,89.6,percent
+2026-10-08,Autumn regular session,,14:00,Actual start only,Final,,,Agenda items,5,count
+2026-10-08,Autumn regular session,,14:00,Actual start only,Final,,,Sitting start delay,,minutes
+2026-10-08,Autumn regular session,,14:00,Actual start only,Final,,,Officially on time,89,count
+2026-10-08,Autumn regular session,,14:00,Actual start only,Final,,,Officially late,13,count
+2026-10-08,Autumn regular session,,14:00,Actual start only,Final,,,General leave,3,count
+2026-10-08,Autumn regular session,,14:00,Actual start only,Final,,,Medical leave,5,count
+2026-10-08,Autumn regular session,,14:00,Actual start only,Final,,,Domestic official assignments,6,count
+2026-10-08,Autumn regular session,,14:00,Actual start only,Final,,,Foreign official assignments,7,count
+2026-10-08,Autumn regular session,,14:00,Actual start only,Final,,,Unexplained absences,3,count
+2026-10-08,Autumn regular session,,14:00,Actual start only,Final,,,Physically attended,102,count
+2026-10-08,Autumn regular session,,14:00,Actual start only,Final,,,Physical attendance rate,81.0,percent
+2026-10-08,Autumn regular session,,14:00,Actual start only,Final,,,Official on-time rate among appearances,87.3,percent
+2026-10-09,Autumn regular session,10:00,10:01,Complete,Final,,,Agenda items,5,count
+2026-10-09,Autumn regular session,10:00,10:01,Complete,Final,,,Sitting start delay,1,minutes
+2026-10-09,Autumn regular session,10:00,10:01,Complete,Final,,,Officially on time,84,count
+2026-10-09,Autumn regular session,10:00,10:01,Complete,Final,,,Officially late,30,count
+2026-10-09,Autumn regular session,10:00,10:01,Complete,Final,,,General leave,0,count
+2026-10-09,Autumn regular session,10:00,10:01,Complete,Final,,,Medical leave,5,count
+2026-10-09,Autumn regular session,10:00,10:01,Complete,Final,,,Domestic official assignments,0,count
+2026-10-09,Autumn regular session,10:00,10:01,Complete,Final,,,Foreign official assignments,6,count
+2026-10-09,Autumn regular session,10:00,10:01,Complete,Final,,,Unexplained absences,1,count
+2026-10-09,Autumn regular session,10:00,10:01,Complete,Final,,,Physically attended,114,count
+2026-10-09,Autumn regular session,10:00,10:01,Complete,Final,,,Physical attendance rate,90.5,percent
+2026-10-09,Autumn regular session,10:00,10:01,Complete,Final,,,Official on-time rate among appearances,73.7,percent
+2026-10-15,Autumn regular session,10:00,10:02,Complete,Final,,,Agenda items,6,count
+2026-10-15,Autumn regular session,10:00,10:02,Complete,Final,,,Sitting start delay,2,minutes
+2026-10-15,Autumn regular session,10:00,10:02,Complete,Final,,,Officially on time,65,count
+2026-10-15,Autumn regular session,10:00,10:02,Complete,Final,,,Officially late,37,count
+2026-10-15,Autumn regular session,10:00,10:02,Complete,Final,,,General leave,2,count
+2026-10-15,Autumn regular session,10:00,10:02,Complete,Final,,,Medical leave,7,count
+2026-10-15,Autumn regular session,10:00,10:02,Complete,Final,,,Domestic official assignments,4,count
+2026-10-15,Autumn regular session,10:00,10:02,Complete,Final,,,Foreign official assignments,9,count
+2026-10-15,Autumn regular session,10:00,10:02,Complete,Final,,,Unexplained absences,2,count
+2026-10-15,Autumn regular session,10:00,10:02,Complete,Final,,,Physically attended,102,count
+2026-10-15,Autumn regular session,10:00,10:02,Complete,Final,,,Physical attendance rate,81.0,percent
+2026-10-15,Autumn regular session,10:00,10:02,Complete,Final,,,Official on-time rate among appearances,63.7,percent
+2026-10-16,Autumn regular session,,10:00,Actual start only,Final,,,Agenda items,7,count
+2026-10-16,Autumn regular session,,10:00,Actual start only,Final,,,Sitting start delay,,minutes
+2026-10-16,Autumn regular session,,10:00,Actual start only,Final,,,Officially on time,85,count
+2026-10-16,Autumn regular session,,10:00,Actual start only,Final,,,Officially late,20,count
+2026-10-16,Autumn regular session,,10:00,Actual start only,Final,,,General leave,2,count
+2026-10-16,Autumn regular session,,10:00,Actual start only,Final,,,Medical leave,8,count
+2026-10-16,Autumn regular session,,10:00,Actual start only,Final,,,Domestic official assignments,3,count
+2026-10-16,Autumn regular session,,10:00,Actual start only,Final,,,Foreign official assignments,7,count
+2026-10-16,Autumn regular session,,10:00,Actual start only,Final,,,Unexplained absences,1,count
+2026-10-16,Autumn regular session,,10:00,Actual start only,Final,,,Physically attended,105,count
+2026-10-16,Autumn regular session,,10:00,Actual start only,Final,,,Physical attendance rate,83.3,percent
+2026-10-16,Autumn regular session,,10:00,Actual start only,Final,,,Official on-time rate among appearances,81.0,percent
+2026-10-22,Autumn regular session,,14:00,Actual start only,Final,,,Agenda items,10,count
+2026-10-22,Autumn regular session,,14:00,Actual start only,Final,,,Sitting start delay,,minutes
+2026-10-22,Autumn regular session,,14:00,Actual start only,Final,,,Officially on time,83,count
+2026-10-22,Autumn regular session,,14:00,Actual start only,Final,,,Officially late,11,count
+2026-10-22,Autumn regular session,,14:00,Actual start only,Final,,,General leave,0,count
+2026-10-22,Autumn regular session,,14:00,Actual start only,Final,,,Medical leave,6,count
+2026-10-22,Autumn regular session,,14:00,Actual start only,Final,,,Domestic official assignments,0,count
+2026-10-22,Autumn regular session,,14:00,Actual start only,Final,,,Foreign official assignments,22,count
+2026-10-22,Autumn regular session,,14:00,Actual start only,Final,,,Unexplained absences,4,count
+2026-10-22,Autumn regular session,,14:00,Actual start only,Final,,,Physically attended,94,count
+2026-10-22,Autumn regular session,,14:00,Actual start only,Final,,,Physical attendance rate,74.6,percent
+2026-10-22,Autumn regular session,,14:00,Actual start only,Final,,,Official on-time rate among appearances,88.3,percent
+2026-10-23,Autumn regular session,10:00,10:04,Complete,Final,,,Agenda items,7,count
+2026-10-23,Autumn regular session,10:00,10:04,Complete,Final,,,Sitting start delay,4,minutes
+2026-10-23,Autumn regular session,10:00,10:04,Complete,Final,,,Officially on time,68,count
+2026-10-23,Autumn regular session,10:00,10:04,Complete,Final,,,Officially late,26,count
+2026-10-23,Autumn regular session,10:00,10:04,Complete,Final,,,General leave,1,count
+2026-10-23,Autumn regular session,10:00,10:04,Complete,Final,,,Medical leave,7,count
+2026-10-23,Autumn regular session,10:00,10:04,Complete,Final,,,Domestic official assignments,1,count
+2026-10-23,Autumn regular session,10:00,10:04,Complete,Final,,,Foreign official assignments,21,count
+2026-10-23,Autumn regular session,10:00,10:04,Complete,Final,,,Unexplained absences,2,count
+2026-10-23,Autumn regular session,10:00,10:04,Complete,Final,,,Physically attended,94,count
+2026-10-23,Autumn regular session,10:00,10:04,Complete,Final,,,Physical attendance rate,74.6,percent
+2026-10-23,Autumn regular session,10:00,10:04,Complete,Final,,,Official on-time rate among appearances,72.3,percent
+2026-10-29,Autumn regular session,,10:00,Actual start only,Final,,,Agenda items,6,count
+2026-10-29,Autumn regular session,,10:00,Actual start only,Final,,,Sitting start delay,,minutes
+2026-10-29,Autumn regular session,,10:00,Actual start only,Final,,,Officially on time,78,count
+2026-10-29,Autumn regular session,,10:00,Actual start only,Final,,,Officially late,27,count
+2026-10-29,Autumn regular session,,10:00,Actual start only,Final,,,General leave,0,count
+2026-10-29,Autumn regular session,,10:00,Actual start only,Final,,,Medical leave,7,count
+2026-10-29,Autumn regular session,,10:00,Actual start only,Final,,,Domestic official assignments,0,count
+2026-10-29,Autumn regular session,,10:00,Actual start only,Final,,,Foreign official assignments,11,count
+2026-10-29,Autumn regular session,,10:00,Actual start only,Final,,,Unexplained absences,3,count
+2026-10-29,Autumn regular session,,10:00,Actual start only,Final,,,Physically attended,105,count
+2026-10-29,Autumn regular session,,10:00,Actual start only,Final,,,Physical attendance rate,83.3,percent
+2026-10-29,Autumn regular session,,10:00,Actual start only,Final,,,Official on-time rate among appearances,74.3,percent
+2026-10-30,Autumn regular session,,10:00,Actual start only,Final,,,Agenda items,6,count
+2026-10-30,Autumn regular session,,10:00,Actual start only,Final,,,Sitting start delay,,minutes
+2026-10-30,Autumn regular session,,10:00,Actual start only,Final,,,Officially on time,77,count
+2026-10-30,Autumn regular session,,10:00,Actual start only,Final,,,Officially late,28,count
+2026-10-30,Autumn regular session,,10:00,Actual start only,Final,,,General leave,0,count
+2026-10-30,Autumn regular session,,10:00,Actual start only,Final,,,Medical leave,7,count
+2026-10-30,Autumn regular session,,10:00,Actual start only,Final,,,Domestic official assignments,0,count
+2026-10-30,Autumn regular session,,10:00,Actual start only,Final,,,Foreign official assignments,10,count
+2026-10-30,Autumn regular session,,10:00,Actual start only,Final,,,Unexplained absences,4,count
+2026-10-30,Autumn regular session,,10:00,Actual start only,Final,,,Physically attended,105,count
+2026-10-30,Autumn regular session,,10:00,Actual start only,Final,,,Physical attendance rate,83.3,percent
+2026-10-30,Autumn regular session,,10:00,Actual start only,Final,,,Official on-time rate among appearances,73.3,percent
+2026-11-05,Autumn regular session,,10:00,Actual start only,Final,,,Agenda items,6,count
+2026-11-05,Autumn regular session,,10:00,Actual start only,Final,,,Sitting start delay,,minutes
+2026-11-05,Autumn regular session,,10:00,Actual start only,Final,,,Officially on time,68,count
+2026-11-05,Autumn regular session,,10:00,Actual start only,Final,,,Officially late,29,count
+2026-11-05,Autumn regular session,,10:00,Actual start only,Final,,,General leave,14,count
+2026-11-05,Autumn regular session,,10:00,Actual start only,Final,,,Medical leave,4,count
+2026-11-05,Autumn regular session,,10:00,Actual start only,Final,,,Domestic official assignments,1,count
+2026-11-05,Autumn regular session,,10:00,Actual start only,Final,,,Foreign official assignments,7,count
+2026-11-05,Autumn regular session,,10:00,Actual start only,Final,,,Unexplained absences,3,count
+2026-11-05,Autumn regular session,,10:00,Actual start only,Final,,,Physically attended,97,count
+2026-11-05,Autumn regular session,,10:00,Actual start only,Final,,,Physical attendance rate,77.0,percent
+2026-11-05,Autumn regular session,,10:00,Actual start only,Final,,,Official on-time rate among appearances,70.1,percent
+2026-11-06,Autumn regular session,,10:00,Actual start only,Final,,,Agenda items,5,count
+2026-11-06,Autumn regular session,,10:00,Actual start only,Final,,,Sitting start delay,,minutes
+2026-11-06,Autumn regular session,,10:00,Actual start only,Final,,,Officially on time,80,count
+2026-11-06,Autumn regular session,,10:00,Actual start only,Final,,,Officially late,20,count
+2026-11-06,Autumn regular session,,10:00,Actual start only,Final,,,General leave,12,count
+2026-11-06,Autumn regular session,,10:00,Actual start only,Final,,,Medical leave,5,count
+2026-11-06,Autumn regular session,,10:00,Actual start only,Final,,,Domestic official assignments,1,count
+2026-11-06,Autumn regular session,,10:00,Actual start only,Final,,,Foreign official assignments,7,count
+2026-11-06,Autumn regular session,,10:00,Actual start only,Final,,,Unexplained absences,1,count
+2026-11-06,Autumn regular session,,10:00,Actual start only,Final,,,Physically attended,100,count
+2026-11-06,Autumn regular session,,10:00,Actual start only,Final,,,Physical attendance rate,79.4,percent
+2026-11-06,Autumn regular session,,10:00,Actual start only,Final,,,Official on-time rate among appearances,80.0,percent
+2026-11-10,Autumn regular session,10:00,10:01,Complete,Final,,,Agenda items,1,count
+2026-11-10,Autumn regular session,10:00,10:01,Complete,Final,,,Sitting start delay,1,minutes
+2026-11-10,Autumn regular session,10:00,10:01,Complete,Final,,,Officially on time,95,count
+2026-11-10,Autumn regular session,10:00,10:01,Complete,Final,,,Officially late,0,count
+2026-11-10,Autumn regular session,10:00,10:01,Complete,Final,,,General leave,21,count
+2026-11-10,Autumn regular session,10:00,10:01,Complete,Final,,,Medical leave,2,count
+2026-11-10,Autumn regular session,10:00,10:01,Complete,Final,,,Domestic official assignments,2,count
+2026-11-10,Autumn regular session,10:00,10:01,Complete,Final,,,Foreign official assignments,6,count
+2026-11-10,Autumn regular session,10:00,10:01,Complete,Final,,,Unexplained absences,0,count
+2026-11-10,Autumn regular session,10:00,10:01,Complete,Final,,,Physically attended,95,count
+2026-11-10,Autumn regular session,10:00,10:01,Complete,Final,,,Physical attendance rate,75.4,percent
+2026-11-10,Autumn regular session,10:00,10:01,Complete,Final,,,Official on-time rate among appearances,100.0,percent
+2026-11-12,Autumn regular session,14:00,14:01,Complete,Final,,,Agenda items,4,count
+2026-11-12,Autumn regular session,14:00,14:01,Complete,Final,,,Sitting start delay,1,minutes
+2026-11-12,Autumn regular session,14:00,14:01,Complete,Final,,,Officially on time,85,count
+2026-11-12,Autumn regular session,14:00,14:01,Complete,Final,,,Officially late,16,count
+2026-11-12,Autumn regular session,14:00,14:01,Complete,Final,,,General leave,6,count
+2026-11-12,Autumn regular session,14:00,14:01,Complete,Final,,,Medical leave,4,count
+2026-11-12,Autumn regular session,14:00,14:01,Complete,Final,,,Domestic official assignments,4,count
+2026-11-12,Autumn regular session,14:00,14:01,Complete,Final,,,Foreign official assignments,7,count
+2026-11-12,Autumn regular session,14:00,14:01,Complete,Final,,,Unexplained absences,4,count
+2026-11-12,Autumn regular session,14:00,14:01,Complete,Final,,,Physically attended,101,count
+2026-11-12,Autumn regular session,14:00,14:01,Complete,Final,,,Physical attendance rate,80.2,percent
+2026-11-12,Autumn regular session,14:00,14:01,Complete,Final,,,Official on-time rate among appearances,84.2,percent
+2026-11-13,Autumn regular session,,10:00,Actual start only,Final,,,Agenda items,10,count
+2026-11-13,Autumn regular session,,10:00,Actual start only,Final,,,Sitting start delay,,minutes
+2026-11-13,Autumn regular session,,10:00,Actual start only,Final,,,Officially on time,84,count
+2026-11-13,Autumn regular session,,10:00,Actual start only,Final,,,Officially late,29,count
+2026-11-13,Autumn regular session,,10:00,Actual start only,Final,,,General leave,3,count
+2026-11-13,Autumn regular session,,10:00,Actual start only,Final,,,Medical leave,1,count
+2026-11-13,Autumn regular session,,10:00,Actual start only,Final,,,Domestic official assignments,1,count
+2026-11-13,Autumn regular session,,10:00,Actual start only,Final,,,Foreign official assignments,6,count
+2026-11-13,Autumn regular session,,10:00,Actual start only,Final,,,Unexplained absences,2,count
+2026-11-13,Autumn regular session,,10:00,Actual start only,Final,,,Physically attended,113,count
+2026-11-13,Autumn regular session,,10:00,Actual start only,Final,,,Physical attendance rate,89.7,percent
+2026-11-13,Autumn regular session,,10:00,Actual start only,Final,,,Official on-time rate among appearances,74.3,percent
+2026-11-19,Autumn regular session,,14:00,Actual start only,Final,,,Agenda items,4,count
+2026-11-19,Autumn regular session,,14:00,Actual start only,Final,,,Sitting start delay,,minutes
+2026-11-19,Autumn regular session,,14:00,Actual start only,Final,,,Officially on time,86,count
+2026-11-19,Autumn regular session,,14:00,Actual start only,Final,,,Officially late,18,count
+2026-11-19,Autumn regular session,,14:00,Actual start only,Final,,,General leave,1,count
+2026-11-19,Autumn regular session,,14:00,Actual start only,Final,,,Medical leave,1,count
+2026-11-19,Autumn regular session,,14:00,Actual start only,Final,,,Domestic official assignments,1,count
+2026-11-19,Autumn regular session,,14:00,Actual start only,Final,,,Foreign official assignments,18,count
+2026-11-19,Autumn regular session,,14:00,Actual start only,Final,,,Unexplained absences,1,count
+2026-11-19,Autumn regular session,,14:00,Actual start only,Final,,,Physically attended,104,count
+2026-11-19,Autumn regular session,,14:00,Actual start only,Final,,,Physical attendance rate,82.5,percent
+2026-11-19,Autumn regular session,,14:00,Actual start only,Final,,,Official on-time rate among appearances,82.7,percent
+2026-11-20,Autumn regular session,10:00,10:10,Complete,Final,,,Agenda items,6,count
+2026-11-20,Autumn regular session,10:00,10:10,Complete,Final,,,Sitting start delay,10,minutes
+2026-11-20,Autumn regular session,10:00,10:10,Complete,Final,,,Officially on time,64,count
+2026-11-20,Autumn regular session,10:00,10:10,Complete,Final,,,Officially late,27,count
+2026-11-20,Autumn regular session,10:00,10:10,Complete,Final,,,General leave,4,count
+2026-11-20,Autumn regular session,10:00,10:10,Complete,Final,,,Medical leave,4,count
+2026-11-20,Autumn regular session,10:00,10:10,Complete,Final,,,Domestic official assignments,2,count
+2026-11-20,Autumn regular session,10:00,10:10,Complete,Final,,,Foreign official assignments,19,count
+2026-11-20,Autumn regular session,10:00,10:10,Complete,Final,,,Unexplained absences,6,count
+2026-11-20,Autumn regular session,10:00,10:10,Complete,Final,,,Physically attended,91,count
+2026-11-20,Autumn regular session,10:00,10:10,Complete,Final,,,Physical attendance rate,72.2,percent
+2026-11-20,Autumn regular session,10:00,10:10,Complete,Final,,,Official on-time rate among appearances,70.3,percent
+2026-11-27,Autumn regular session,10:00,10:07,Complete,Final,,,Agenda items,10,count
+2026-11-27,Autumn regular session,10:00,10:07,Complete,Final,,,Sitting start delay,7,minutes
+2026-11-27,Autumn regular session,10:00,10:07,Complete,Final,,,Officially on time,65,count
+2026-11-27,Autumn regular session,10:00,10:07,Complete,Final,,,Officially late,28,count
+2026-11-27,Autumn regular session,10:00,10:07,Complete,Final,,,General leave,5,count
+2026-11-27,Autumn regular session,10:00,10:07,Complete,Final,,,Medical leave,4,count
+2026-11-27,Autumn regular session,10:00,10:07,Complete,Final,,,Domestic official assignments,2,count
+2026-11-27,Autumn regular session,10:00,10:07,Complete,Final,,,Foreign official assignments,20,count
+2026-11-27,Autumn regular session,10:00,10:07,Complete,Final,,,Unexplained absences,2,count
+2026-11-27,Autumn regular session,10:00,10:07,Complete,Final,,,Physically attended,93,count
+2026-11-27,Autumn regular session,10:00,10:07,Complete,Final,,,Physical attendance rate,73.8,percent
+2026-11-27,Autumn regular session,10:00,10:07,Complete,Final,,,Official on-time rate among appearances,69.9,percent
+2026-12-03,Autumn regular session,,14:00,Actual start only,Final,,,Agenda items,7,count
+2026-12-03,Autumn regular session,,14:00,Actual start only,Final,,,Sitting start delay,,minutes
+2026-12-03,Autumn regular session,,14:00,Actual start only,Final,,,Officially on time,82,count
+2026-12-03,Autumn regular session,,14:00,Actual start only,Final,,,Officially late,23,count
+2026-12-03,Autumn regular session,,14:00,Actual start only,Final,,,General leave,3,count
+2026-12-03,Autumn regular session,,14:00,Actual start only,Final,,,Medical leave,4,count
+2026-12-03,Autumn regular session,,14:00,Actual start only,Final,,,Domestic official assignments,3,count
+2026-12-03,Autumn regular session,,14:00,Actual start only,Final,,,Foreign official assignments,4,count
+2026-12-03,Autumn regular session,,14:00,Actual start only,Final,,,Unexplained absences,7,count
+2026-12-03,Autumn regular session,,14:00,Actual start only,Final,,,Physically attended,105,count
+2026-12-03,Autumn regular session,,14:00,Actual start only,Final,,,Physical attendance rate,83.3,percent
+2026-12-03,Autumn regular session,,14:00,Actual start only,Final,,,Official on-time rate among appearances,78.1,percent
+2026-12-04,Autumn regular session,10:00,10:08,Complete,Final,,,Agenda items,5,count
+2026-12-04,Autumn regular session,10:00,10:08,Complete,Final,,,Sitting start delay,8,minutes
+2026-12-04,Autumn regular session,10:00,10:08,Complete,Final,,,Officially on time,66,count
+2026-12-04,Autumn regular session,10:00,10:08,Complete,Final,,,Officially late,29,count
+2026-12-04,Autumn regular session,10:00,10:08,Complete,Final,,,General leave,6,count
+2026-12-04,Autumn regular session,10:00,10:08,Complete,Final,,,Medical leave,4,count
+2026-12-04,Autumn regular session,10:00,10:08,Complete,Final,,,Domestic official assignments,7,count
+2026-12-04,Autumn regular session,10:00,10:08,Complete,Final,,,Foreign official assignments,5,count
+2026-12-04,Autumn regular session,10:00,10:08,Complete,Final,,,Unexplained absences,9,count
+2026-12-04,Autumn regular session,10:00,10:08,Complete,Final,,,Physically attended,95,count
+2026-12-04,Autumn regular session,10:00,10:08,Complete,Final,,,Physical attendance rate,75.4,percent
+2026-12-04,Autumn regular session,10:00,10:08,Complete,Final,,,Official on-time rate among appearances,69.5,percent
+2026-12-10,Autumn regular session,10:00,10:13,Complete,Final,,,Agenda items,9,count
+2026-12-10,Autumn regular session,10:00,10:13,Complete,Final,,,Sitting start delay,13,minutes
+2026-12-10,Autumn regular session,10:00,10:13,Complete,Final,,,Officially on time,66,count
+2026-12-10,Autumn regular session,10:00,10:13,Complete,Final,,,Officially late,31,count
+2026-12-10,Autumn regular session,10:00,10:13,Complete,Final,,,General leave,3,count
+2026-12-10,Autumn regular session,10:00,10:13,Complete,Final,,,Medical leave,3,count
+2026-12-10,Autumn regular session,10:00,10:13,Complete,Final,,,Domestic official assignments,1,count
+2026-12-10,Autumn regular session,10:00,10:13,Complete,Final,,,Foreign official assignments,17,count
+2026-12-10,Autumn regular session,10:00,10:13,Complete,Final,,,Unexplained absences,5,count
+2026-12-10,Autumn regular session,10:00,10:13,Complete,Final,,,Physically attended,97,count
+2026-12-10,Autumn regular session,10:00,10:13,Complete,Final,,,Physical attendance rate,77.0,percent
+2026-12-10,Autumn regular session,10:00,10:13,Complete,Final,,,Official on-time rate among appearances,68.0,percent
+2026-12-11,Autumn regular session,10:00,10:17,Complete,Final,,,Agenda items,6,count
+2026-12-11,Autumn regular session,10:00,10:17,Complete,Final,,,Sitting start delay,17,minutes
+2026-12-11,Autumn regular session,10:00,10:17,Complete,Final,,,Officially on time,65,count
+2026-12-11,Autumn regular session,10:00,10:17,Complete,Final,,,Officially late,26,count
+2026-12-11,Autumn regular session,10:00,10:17,Complete,Final,,,General leave,3,count
+2026-12-11,Autumn regular session,10:00,10:17,Complete,Final,,,Medical leave,3,count
+2026-12-11,Autumn regular session,10:00,10:17,Complete,Final,,,Domestic official assignments,3,count
+2026-12-11,Autumn regular session,10:00,10:17,Complete,Final,,,Foreign official assignments,16,count
+2026-12-11,Autumn regular session,10:00,10:17,Complete,Final,,,Unexplained absences,10,count
+2026-12-11,Autumn regular session,10:00,10:17,Complete,Final,,,Physically attended,91,count
+2026-12-11,Autumn regular session,10:00,10:17,Complete,Final,,,Physical attendance rate,72.2,percent
+2026-12-11,Autumn regular session,10:00,10:17,Complete,Final,,,Official on-time rate among appearances,71.4,percent
+2026-12-14,Autumn regular session,14:00,17:40,Complete,Final,,,Agenda items,2,count
+2026-12-14,Autumn regular session,14:00,17:40,Complete,Final,,,Sitting start delay,220,minutes
+2026-12-14,Autumn regular session,14:00,17:40,Complete,Final,,,Officially on time,87,count
+2026-12-14,Autumn regular session,14:00,17:40,Complete,Final,,,Officially late,0,count
+2026-12-14,Autumn regular session,14:00,17:40,Complete,Final,,,General leave,4,count
+2026-12-14,Autumn regular session,14:00,17:40,Complete,Final,,,Medical leave,5,count
+2026-12-14,Autumn regular session,14:00,17:40,Complete,Final,,,Domestic official assignments,2,count
+2026-12-14,Autumn regular session,14:00,17:40,Complete,Final,,,Foreign official assignments,8,count
+2026-12-14,Autumn regular session,14:00,17:40,Complete,Final,,,Unexplained absences,20,count
+2026-12-14,Autumn regular session,14:00,17:40,Complete,Final,,,Physically attended,87,count
+2026-12-14,Autumn regular session,14:00,17:40,Complete,Final,,,Physical attendance rate,69.0,percent
+2026-12-14,Autumn regular session,14:00,17:40,Complete,Final,,,Official on-time rate among appearances,100.0,percent

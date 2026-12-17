@@ -13,7 +13,7 @@
 - **Layer code**: `plan_building`
 - **Host**: `ebarilga`
 - **Geometry**: Polygon
-- **Features**: 25174 (counts 2026-09-13)
+- **Features**: 24280 (counts 2026-12-16)
 - **Attributes**: rich
 - **Raw files**: `tools/sources/ebarilga/raw/ebarilga-plan_building.{geojson,csv,meta.json}`
 - **Note**: raw GeoJSON is over 5 MB and stays on this server (see source.md Large-file policy).
@@ -26,7 +26,7 @@
 ## Description
 
 Design drawings (model designs) in Ulaanbaatar from the eBarilga geoportal
-(25174 Polygon features). Rich Mongolian-only attributes per feature (names, addresses, permit numbers, years — varies by layer; see CSV headers).
+(24280 Polygon features). Rich Mongolian-only attributes per feature (names, addresses, permit numbers, years — varies by layer; see CSV headers).
 All names, addresses, and attribute values are Mongolian-only; splits need
 the standard MN→EN translation pass.
 

@@ -1,0 +1,112 @@
+[
+  {
+    "team_id": "LEAGUE-2026-27-bch-knights-2",
+    "team_en": "BCH Knights",
+    "team_mn": "Би Си Эйч Найтс",
+    "url": "https://mongolia.basketball/media/v/256/ed/ed2c7119e9785c2e3b15309cdd6e82f93583b6bd6b8a4a4fef49195d8a8a0612.png.webp",
+    "schedule_url": "https://mongolia.basketball/mn/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&type=regular&month=2027-01",
+    "retrieved_at_utc": "2026-12-15T19:04:29.106301+00:00",
+    "file": "data.mn/public/sports/logos/2026-27/bch-knights-2.png",
+    "bytes": 100945,
+    "sha256": "ed2c7119e9785c2e3b15309cdd6e82f93583b6bd6b8a4a4fef49195d8a8a0612"
+  },
+  {
+    "team_id": "LEAGUE-2026-27-darkhan-united-2",
+    "team_en": "Darkhan United",
+    "team_mn": "Дархан Юнайтед",
+    "url": "https://mongolia.basketball/media/v/256/c7/c749240b29e7da85ba41c6833703afe99eed9fbf52cee8a83bd63447ff9b5ceb.png.webp",
+    "schedule_url": "https://mongolia.basketball/mn/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&type=regular&month=2027-01",
+    "retrieved_at_utc": "2026-12-15T19:04:30.168607+00:00",
+    "file": "data.mn/public/sports/logos/2026-27/darkhan-united-2.png",
+    "bytes": 736977,
+    "sha256": "c749240b29e7da85ba41c6833703afe99eed9fbf52cee8a83bd63447ff9b5ceb"
+  },
+  {
+    "team_id": "LEAGUE-2026-27-khan-falcons",
+    "team_en": "Khan Falcons",
+    "team_mn": "Хаан Шонхорууд",
+    "url": "https://mongolia.basketball/media/v/256/0a/0a112d04b59ce1ac7dec7836d37f2ca0e500e6f88b2995806c6d13d0b8529703.png.webp",
+    "schedule_url": "https://mongolia.basketball/mn/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&type=regular&month=2027-01",
+    "retrieved_at_utc": "2026-12-15T19:04:31.586414+00:00",
+    "file": "data.mn/public/sports/logos/2026-27/khan-falcons.png",
+    "bytes": 1318603,
+    "sha256": "0a112d04b59ce1ac7dec7836d37f2ca0e500e6f88b2995806c6d13d0b8529703"
+  },
+  {
+    "team_id": "LEAGUE-2026-27-omni-erdenet-miners-2",
+    "team_en": "Omni Erdenet Miners",
+    "team_mn": "Омни Эрдэнэт Майнерс",
+    "url": "https://mongolia.basketball/media/v/256/8f/8f16c42be2ab3f7ded3cb9ae39e1a5fdf29bb55bca2cc67b6c8ca7803cc0740c.png.webp",
+    "schedule_url": "https://mongolia.basketball/mn/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&type=regular&month=2027-01",
+    "retrieved_at_utc": "2026-12-15T19:04:32.615622+00:00",
+    "file": "data.mn/public/sports/logos/2026-27/omni-erdenet-miners-2.png",
+    "bytes": 543942,
+    "sha256": "8f16c42be2ab3f7ded3cb9ae39e1a5fdf29bb55bca2cc67b6c8ca7803cc0740c"
+  },
+  {
+    "team_id": "LEAGUE-2026-27-selenge-bodons-2",
+    "team_en": "Selenge Bodons",
+    "team_mn": "Сэлэнгэ Бодонс",
+    "url": "https://mongolia.basketball/media/v/256/56/568c20719bb09436b90196a61bf74f678431ebde9200870eddaa0a91e82ab2d9.png.webp",
+    "schedule_url": "https://mongolia.basketball/mn/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&type=regular&month=2027-01",
+    "retrieved_at_utc": "2026-12-15T19:04:33.651703+00:00",
+    "file": "data.mn/public/sports/logos/2026-27/selenge-bodons-2.png",
+    "bytes": 669345,
+    "sha256": "568c20719bb09436b90196a61bf74f678431ebde9200870eddaa0a91e82ab2d9"
+  },
+  {
+    "team_id": "LEAGUE-2026-27-sg-apes-2",
+    "team_en": "SG Apes",
+    "team_mn": "Эс Жи Эйпс",
+    "url": "https://mongolia.basketball/media/v/256/94/94b659ba7caba326830f674a820b3b179daaad19d05eaa8d71c20e5f75dd27b7.png.webp",
+    "schedule_url": "https://mongolia.basketball/mn/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&type=regular&month=2027-01",
+    "retrieved_at_utc": "2026-12-15T19:04:34.819655+00:00",
+    "file": "data.mn/public/sports/logos/2026-27/sg-apes-2.png",
+    "bytes": 972675,
+    "sha256": "94b659ba7caba326830f674a820b3b179daaad19d05eaa8d71c20e5f75dd27b7"
+  },
+  {
+    "team_id": "LEAGUE-2026-27-sono-brothers-2",
+    "team_en": "Sono Brothers",
+    "team_mn": "Соно Бродерс",
+    "url": "https://mongolia.basketball/media/v/256/05/05204b000571fe0e1ea5ed33eb829bce0a33a102092429338d4c651e273c635c.png.webp",
+    "schedule_url": "https://mongolia.basketball/mn/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&type=regular&month=2027-01",
+    "retrieved_at_utc": "2026-12-15T19:04:35.884896+00:00",
+    "file": "data.mn/public/sports/logos/2026-27/sono-brothers-2.png",
+    "bytes": 54912,
+    "sha256": "05204b000571fe0e1ea5ed33eb829bce0a33a102092429338d4c651e273c635c"
+  },
+  {
+    "team_id": "LEAGUE-2026-27-south-gobi-broncos",
+    "team_en": "South Gobi Broncos",
+    "team_mn": "Өмнөговийн Хүлэгүүд",
+    "url": "https://mongolia.basketball/media/v/256/16/168c27b06531cc709d6cc45014f7f23cb338c46586a45cfb4185bb914f7fffd0.png.webp",
+    "schedule_url": "https://mongolia.basketball/mn/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&type=regular&month=2027-01",
+    "retrieved_at_utc": "2026-12-15T19:04:36.947518+00:00",
+    "file": "data.mn/public/sports/logos/2026-27/south-gobi-broncos.png",
+    "bytes": 429404,
+    "sha256": "168c27b06531cc709d6cc45014f7f23cb338c46586a45cfb4185bb914f7fffd0"
+  },
+  {
+    "team_id": "LEAGUE-2026-27-sua-tlg-tushig-bagana",
+    "team_en": "SUA TLG Tushig Bagana",
+    "team_mn": "СҮА ТЛЖ Түшиг Багана",
+    "url": "https://mongolia.basketball/media/v/256/c9/c9c62a77e896c8ca2256b0cc3c989a079e5bccc0eff8e14427ae61bdbf2ffd3c.png.webp",
+    "schedule_url": "https://mongolia.basketball/mn/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&type=regular&month=2027-01",
+    "retrieved_at_utc": "2026-12-15T19:04:38.658840+00:00",
+    "file": "data.mn/public/sports/logos/2026-27/sua-tlg-tushig-bagana.png",
+    "bytes": 2170378,
+    "sha256": "c9c62a77e896c8ca2256b0cc3c989a079e5bccc0eff8e14427ae61bdbf2ffd3c"
+  },
+  {
+    "team_id": "LEAGUE-2026-27-western-warriors",
+    "team_en": "Western Warriors",
+    "team_mn": "Барууны Дайчид",
+    "url": "https://mongolia.basketball/media/v/256/32/32efaddde442f8b8d7e8d821242e61e0c94d648f00b3c5c5c38315eab8c2d679.png.webp",
+    "schedule_url": "https://mongolia.basketball/mn/competitions/league/schedule?season=ac48cf7e-0249-4450-a2ee-42fc7b97dc16&type=regular&month=2027-01",
+    "retrieved_at_utc": "2026-12-15T19:04:39.878287+00:00",
+    "file": "data.mn/public/sports/logos/2026-27/western-warriors.png",
+    "bytes": 1424900,
+    "sha256": "32efaddde442f8b8d7e8d821242e61e0c94d648f00b3c5c5c38315eab8c2d679"
+  }
+]

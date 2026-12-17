@@ -163,11 +163,24 @@ async function mountSports() {
       SGA: '2025-26/SGA',
       ZVB: '2025-26/ZVB',
     },
+    '2026-27': {
+      'LEAGUE-2026-27-bch-knights-2': '2026-27/bch-knights-2.png',
+      'LEAGUE-2026-27-darkhan-united-2': '2026-27/darkhan-united-2.png',
+      'LEAGUE-2026-27-khan-falcons': '2026-27/khan-falcons.png',
+      'LEAGUE-2026-27-omni-erdenet-miners-2': '2026-27/omni-erdenet-miners-2.png',
+      'LEAGUE-2026-27-selenge-bodons-2': '2026-27/selenge-bodons-2.png',
+      'LEAGUE-2026-27-sg-apes-2': '2026-27/sg-apes-2.png',
+      'LEAGUE-2026-27-sono-brothers-2': '2026-27/sono-brothers-2.png',
+      'LEAGUE-2026-27-south-gobi-broncos': '2026-27/south-gobi-broncos.png',
+      'LEAGUE-2026-27-sua-tlg-tushig-bagana': '2026-27/sua-tlg-tushig-bagana.png',
+      'LEAGUE-2026-27-western-warriors': '2026-27/western-warriors.png',
+    },
   };
   const badge = (c, seasonId = state.season) => {
     const logo = teamLogos[seasonId]?.[c];
+    const logoPath = logo && (/\.(png|webp|jpg)$/.test(logo) ? logo : `${logo}.webp`);
     return logo
-      ? `<span class="sp-badge sp-badge-logo"><img src="/sports/logos/${logo}.webp" alt="" width="192" height="192" loading="lazy" decoding="async"></span>`
+      ? `<span class="sp-badge sp-badge-logo"><img src="/sports/logos/${logoPath}" alt="" width="192" height="192" loading="lazy" decoding="async"></span>`
       : `<span class="sp-badge" style="--team:${teamColor(c)}">${initials(c)}</span>`;
   };
   const teamLink = (c) =>
@@ -521,7 +534,9 @@ async function mountSports() {
     app.querySelector('#sp-summary').innerHTML = stats
       .map(([v, label]) => `<div><strong>${v.toLocaleString()}</strong><span>${label}</span></div>`)
       .join('');
-    app.querySelector('#sp-coverage-text').textContent = coverageSummary(s);
+    app.querySelector('#sp-coverage-text').textContent = [s.coverageNote?.[lang], coverageSummary(s)]
+      .filter(Boolean)
+      .join(' ');
     app.querySelector('#sp-season-label').textContent = state.season.replace('-', '–');
     app.querySelector('#sp-season').value = state.season;
     app.querySelector('#sp-stage').innerHTML = stagesFor(state.season)
@@ -590,7 +605,7 @@ async function mountSports() {
       `<td>${p.dnp ? t.dnp : escape(p.minutes)}${!p.dnp && s.issues.some((q) => q.game === id && q.team === p.team && q.stat === 'minutes') ? '<sup>†</sup>' : ''}</td>${['points', 'total_rebounds', 'assists', 'steals', 'blocks', 'turnovers'].map((k) => `<td>${p.dnp ? '—' : f(p[k], 0)}${!p.dnp && s.issues.some((q) => q.game === id && q.team === p.team && q.stat === k) ? '<sup>†</sup>' : ''}</td>`).join('')}<td>${p.dnp ? '—' : `${p.fg_made ?? '—'}/${p.fg_attempted ?? '—'}`}</td><td>${p.dnp ? '—' : `${p.three_pt_made ?? '—'}/${p.three_pt_attempted ?? '—'}`}</td><td>${p.dnp ? '—' : `${p.ft_made ?? '—'}/${p.ft_attempted ?? '—'}`}</td>`;
     showDialog(
       `${escape(teamName(g.a))} <span class="sp-modal-score">${g.scoreA} – ${g.scoreB}</span> ${escape(teamName(g.b))}`,
-      `<p class="sp-caption">${g.date} · ${phaseName(g.round)}${g.ot ? ' · ' + g.ot + t.overtime : ''}</p>${g.periods.length ? `<div class="sp-periods"><span></span>${g.periods.map((p, i) => `<span>${i < 4 ? t.quarter + (i + 1) : t.overtime + (i - 3)}</span>`).join('')}<strong>${g.a}</strong>${g.periods.map((p) => `<span>${p[0] ?? '—'}</span>`).join('')}<strong>${g.b}</strong>${g.periods.map((p) => `<span>${p[1] ?? '—'}</span>`).join('')}</div>` : ''}${
+      `<p class="sp-caption">${g.date} · ${phaseName(g.round)}${g.ot ? ' · ' + g.ot + t.overtime : ''}</p>${g.periods.length ? `<div class="sp-periods"><span></span>${g.periods.map((p, i) => `<span>${i < 4 ? t.quarter + (i + 1) : t.overtime + (i - 3)}</span>`).join('')}<strong>${escape(shortCode(g.a))}</strong>${g.periods.map((p) => `<span>${p[0] ?? '—'}</span>`).join('')}<strong>${escape(shortCode(g.b))}</strong>${g.periods.map((p) => `<span>${p[1] ?? '—'}</span>`).join('')}</div>` : ''}${
         g.box
           ? [g.a, g.b]
               .map(

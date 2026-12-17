@@ -5,11 +5,22 @@
 - **ID**: `parliament`
 - **Name**: State Great Khural of Mongolia
 - **Name (MN)**: Монгол Улсын Их Хурал
-- **Publication archive**: https://www.parliament.mn/nc/635/
+- **Publication archive**: https://old.parliament.mn/nc/635/ (was www.parliament.mn until the 2026 redesign)
 - **Structured dashboard**: https://att.parliament.mn/
 - **Type**: Mixed (HTML/embedded JSON + XLSX attachments)
 - **Update frequency**: Per plenary sitting; corrections can follow later
 - **Language**: Mongolian, with some English party metadata
+
+> **2026 site redesign.** www.parliament.mn is now a JavaScript app; its old
+> `/nc/` and `/nn/<id>/` pages are gone. The collector reads the archive from
+> https://old.parliament.mn/nc/635/ and stores article links there, where they
+> still resolve (`/files/` attachment links still work on www). The archive is
+> frozen at 2026-09-25: Parliament published no attendance posts after that,
+> so later sittings have only a dashboard link. The new site's API
+> (`https://parliament.mn/api/news/articles/?category__in=398`, category
+> "Хуралдааны ирц", old id 635) carries the same posts through July 2026 only.
+> If old.parliament.mn goes away, the collector stops with an error instead of
+> writing an empty archive.
 
 ## Scope
 

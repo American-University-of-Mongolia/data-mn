@@ -1,0 +1,233 @@
+---
+interface Props {
+  lang: 'en' | 'mn';
+}
+const mn = Astro.props.lang === 'mn';
+const days = mn ? 'хоног' : 'days';
+---
+
+<figure class="not-prose">
+  <figcaption>{mn ? 'Хоёр холбооны хамтын ажиллагаа' : 'From the five-party agreement to the election'}</figcaption>
+  <div class="fork">
+    <div>{mn ? 'Монголын сагсан бөмбөгийн холбоо' : 'Mongolian Basketball Association'}</div>
+    <div>{mn ? 'Монголын үндэсний сагсан бөмбөгийн холбоо' : 'Mongolian National Basketball Association'}</div>
+    <svg aria-hidden="true" viewBox="0 0 400 55" preserveAspectRatio="none" fill="none" stroke-width="2.4"
+      ><path stroke="#23665c" d="M100 2 V8 C100 36 200 13 200 44"></path><path
+        stroke="#a33f22"
+        d="M300 2 V8 C300 36 200 13 200 44"></path><path stroke="#182f3b" d="M200 42 V53"></path></svg
+    >
+  </div>
+  <div class="joint">
+    <a href="https://www.24tsag.mn/a/199415">{mn ? 'Нэгдсэн дээд лиг' : 'One joint league'}</a>
+    <small>{mn ? '2021.11.22 · Таван талын мэдэгдэл' : 'Nov 22, 2021 · Five groups announce their agreement'}</small>
+  </div>
+  <div class="measure">
+    {mn ? 'Лиг эхэлснээс сонгууль хүртэл' : 'From opening night to the vote'}<strong>120 {days}</strong>
+  </div>
+  <div class="ruler"><b>90 {days}</b><b>30 {days}</b></div>
+  <div class="ranges">
+    <div>
+      <a href="https://www.shuud.mn/a/536351">{mn ? 'Нээлт' : 'Opening night'}</a> → <a href="https://ub.life/p/28266"
+        >{mn ? 'Аварга тодров' : 'Title decided'}</a
+      >
+      <small>{mn ? '2021.12.21 – 2022.03.21' : 'Dec 21, 2021 – Mar 21, 2022'}</small>
+    </div>
+    <div>
+      <a href="https://itoim.mn/article/Q8ZPv/32824">{mn ? 'Сонгууль' : 'Election'}</a>
+      <small>{mn ? '2022.04.20' : 'Apr 20, 2022'}</small>
+    </div>
+  </div>
+  <div class="notes">
+    {
+      mn ? (
+        <>
+          Б.Ялалт <a href="https://ikon.mn/n/2hjw">гуравдугаар сарын 9-нд</a> Ерөнхийлөгчид хүсэлт гаргав.{' '}
+          <a href="https://ikon.mn/n/2hpq">Тав хоногийн дараа</a> талууд уулзав.
+        </>
+      ) : (
+        <>
+          During the semifinals, Yalalt made his <a href="https://ikon.mn/n/2hjw">March 9 appeal</a>. The{' '}
+          <a href="https://ikon.mn/n/2hpq">March 14 meeting</a> took place a week before the title was decided.
+        </>
+      )
+    }
+  </div>
+</figure>
+
+<style>
+  a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  figure {
+    background: #f1f5ef;
+    padding: 22px 24px;
+    border-block: 2px solid #24665f;
+    margin: 34px 0;
+  }
+  figure figcaption {
+    font-size: 14px;
+    color: #1b5f58;
+    letter-spacing: 0.05em;
+  }
+  .fork {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 22px 0 0;
+    position: relative;
+  }
+  .fork div {
+    display: grid;
+    place-items: center;
+    font:
+      650 clamp(14px, 2.2vw, 18px)/1.28 'Segoe UI',
+      sans-serif;
+    text-align: center;
+    color: #205f59;
+    padding-inline: 6px;
+    text-wrap: balance;
+  }
+  .fork div:nth-child(2) {
+    color: #a34020;
+  }
+  .fork svg {
+    grid-column: 1/-1;
+    width: 100%;
+    height: 55px;
+    margin-top: 6px;
+  }
+  figure .joint {
+    margin: 0 auto 22px;
+    text-align: center;
+    font:
+      700 clamp(19px, 3vw, 24px)/1.26 Georgia,
+      serif;
+    color: #182f3b;
+  }
+  .joint a {
+    color: inherit;
+    text-decoration-color: #85aca4;
+  }
+  .joint small {
+    display: block;
+    font:
+      500 14px/1.45 'Segoe UI',
+      sans-serif;
+    color: #445c64;
+    margin-top: 7px;
+  }
+  .measure {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    border-top: 1px solid #b4c9be;
+    padding-top: 16px;
+    font:
+      600 15px/1.28 'Segoe UI',
+      sans-serif;
+    color: #223f49;
+  }
+  .measure strong {
+    font:
+      bold 26px/1.1 Georgia,
+      serif;
+    white-space: nowrap;
+  }
+  .ruler {
+    display: grid;
+    grid-template-columns: 3fr minmax(72px, 1fr);
+    gap: 3px;
+    margin: 13px 0 10px;
+  }
+  .ruler b {
+    font:
+      700 15px/1.4 'Segoe UI',
+      sans-serif;
+    color: white;
+    background: #23665c;
+    text-align: center;
+    padding: 6px 0;
+  }
+  .ruler b + b {
+    background: #a33f22;
+  }
+  .ranges {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 3px;
+    font:
+      500 14px/1.4 'Segoe UI',
+      sans-serif;
+  }
+  .ranges > * {
+    padding-right: 5px;
+  }
+  .ranges small {
+    display: block;
+    font-variant-numeric: tabular-nums;
+    font-size: 13px;
+    color: #445c64;
+  }
+  .ranges a {
+    color: #1c3a41;
+  }
+  .notes {
+    font:
+      400 14px/1.5 'Segoe UI',
+      sans-serif;
+    margin-top: 20px;
+    border-top: 1px solid #b6cbc1;
+    padding-top: 10px;
+    color: #405b61;
+  }
+
+  @media (max-width: 530px) {
+    figure {
+      padding: 18px 12px;
+    }
+    .fork div {
+      padding: 0 3px;
+    }
+    .fork svg {
+      height: 40px;
+    }
+    .measure strong {
+      font-size: 22px;
+    }
+    .ranges {
+      grid-template-columns: 2fr 1fr;
+    }
+    .ranges small {
+      font-size: 12px;
+    }
+    .ranges a {
+      font-size: 14px;
+    }
+    .ruler b {
+      font-size: 13px;
+    }
+    .measure {
+      font-size: 14px;
+    }
+    .joint small {
+      font-size: 13px;
+    }
+    figure figcaption {
+      font-size: 12px;
+    }
+    .notes {
+      font-size: 13px;
+    }
+  }
+  @media print {
+    figure {
+      print-color-adjust: exact;
+    }
+    .fork svg {
+      height: 35px;
+    }
+  }
+</style>

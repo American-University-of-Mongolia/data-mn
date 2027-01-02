@@ -1,0 +1,148 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Median apartment asking price per m² by residential complex and year built, Ulaanbaatar, 2026",
+  "data": {
+    "url": "/datasets/apartment-asking-prices-by-complex-en.csv",
+    "format": {
+      "type": "csv"
+    }
+  },
+  "transform": [
+    {
+      "calculate": "isValid(datum['neighborhood']) && datum['neighborhood'] !== '' ? datum['neighborhood'] : '—'",
+      "as": "hood"
+    },
+    {
+      "calculate": "isValid(datum['rent_mnt_per_m2']) && datum['rent_mnt_per_m2'] !== '' ? format(datum['rent_mnt_per_m2'], ',.0f') : '—'",
+      "as": "rent"
+    },
+    {
+      "calculate": "isValid(datum['gross_rental_yield_pct']) && datum['gross_rental_yield_pct'] !== '' ? format(datum['gross_rental_yield_pct'], '.2f') : '—'",
+      "as": "yield"
+    }
+  ],
+  "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 45,
+    "opacity": 0.6
+  },
+  "encoding": {
+    "x": {
+      "field": "year_built",
+      "type": "quantitative",
+      "title": "Year built",
+      "scale": {
+        "zero": false
+      },
+      "axis": {
+        "format": "d",
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "price_mnt_per_m2",
+      "type": "quantitative",
+      "title": "MNT per m²",
+      "scale": {
+        "zero": false
+      },
+      "axis": {
+        "labelExpr": "format(datum.value/1000000, '.1f') + 'M'"
+      }
+    },
+    "color": {
+      "field": "district",
+      "type": "nominal",
+      "title": "District",
+      "scale": {
+        "domain": [
+          "Sukhbaatar",
+          "Chingeltei",
+          "Khan-Uul",
+          "Bayangol",
+          "Bayanzurkh",
+          "Songinokhairkhan"
+        ],
+        "range": [
+          "#1f77b4",
+          "#ff7f0e",
+          "#2ca02c",
+          "#d62728",
+          "#9467bd",
+          "#8c564b"
+        ]
+      },
+      "legend": {
+        "orient": "top",
+        "title": null,
+        "columns": 3
+      }
+    },
+    "tooltip": [
+      {
+        "field": "complex",
+        "type": "nominal",
+        "title": "Complex"
+      },
+      {
+        "field": "district",
+        "type": "nominal",
+        "title": "District"
+      },
+      {
+        "field": "khoroo",
+        "type": "nominal",
+        "title": "Khoroo"
+      },
+      {
+        "field": "hood",
+        "type": "nominal",
+        "title": "Neighborhood"
+      },
+      {
+        "field": "year_built",
+        "type": "quantitative",
+        "title": "Year built",
+        "format": "d"
+      },
+      {
+        "field": "price_mnt_per_m2",
+        "type": "quantitative",
+        "title": "Asking price (MNT/m²)",
+        "format": ",.0f"
+      },
+      {
+        "field": "rent",
+        "type": "nominal",
+        "title": "Monthly asking rent (MNT/m²)"
+      },
+      {
+        "field": "yield",
+        "type": "nominal",
+        "title": "Gross rental yield (%)"
+      },
+      {
+        "field": "sale_observations",
+        "type": "quantitative",
+        "title": "Listings observed",
+        "format": ",.0f"
+      }
+    ]
+  },
+  "config": {
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 16,
+      "labelColor": "#64748b",
+      "titleColor": "#334155"
+    },
+    "view": {
+      "stroke": "transparent"
+    },
+    "legend": {
+      "labelFontSize": 13,
+      "titleFontSize": 14
+    }
+  }
+}

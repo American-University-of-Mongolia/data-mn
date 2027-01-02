@@ -1,0 +1,39 @@
+---
+title: "Ulaanbaatar Apartment Asking Prices by Neighborhood, MNT per m² (January to December 2026)"
+publishDate: 2027-01-02
+excerpt: "Among the 25 Ulaanbaatar neighborhoods with the most apartment sale listings, the median asking price for January to December 2026 was highest in Hunnu & Central Stadium (7.80 million MNT per m²) and lowest in Nisekh (3.26 million MNT per m²). The download covers all 82 neighborhoods with at least 10 sale listings."
+category: "Prices & Inflation"
+tags: ["mongolia", "apartment", "housing", "real-estate", "ulaanbaatar", "prices"]
+keywords: ["ulaanbaatar apartment prices", "apartment prices by neighborhood", "mongolia real estate asking prices", "ulaanbaatar rental yield"]
+author: "Data.mn"
+dataVersion: 1
+dataDate: 2026-12-31
+dataFiles:
+- path: /datasets/apartment-asking-prices-by-neighborhood-all-en.csv
+  format: csv
+  size: 4 KB
+  description: Download as CSV
+- path: /datasets/apartment-asking-prices-by-neighborhood.xlsx
+  format: xlsx
+  size: 14 KB
+  description: Open in Excel
+methodology: |
+  Figures are asking prices from apartment listings compiled by ebair.mn, not completed sales. Each value is a median per square meter. Reposts of the same apartment within a calendar month are counted once. ebair keeps apartments of 15–400 m², sale prices of 1.5–20 million MNT per m² and monthly rents of 10,000–200,000 MNT per m².
+
+  Each figure pools all listings from January to December 2026. October holds almost half of them, so the medians lean towards that month. Neighborhoods follow ebair's own map, not official khoroo boundaries. The chart shows the 25 with the most sale listings; the download has all 82 with at least 10 sale listings. Rent and gross rental yield (annual asking rent divided by asking price) are left blank below 10 rental listings. A listing that runs for several months is counted once in each month.
+
+  Past months can be revised slightly in each monthly update. Source: ebair.mn — Ulaanbaatar Residential Asking-Price Dataset (CC BY 4.0), https://www.ebair.mn/en/price-index
+source:
+  name: "ebair.mn (CC BY 4.0)"
+  url: "https://www.ebair.mn/en/price-index"
+  tableId: "ebair-apartment-asking-prices"
+---
+
+import VegaChart from '~/components/ui/VegaChart.astro';
+
+Among the 25 Ulaanbaatar neighborhoods with the most apartment sale listings, the median asking price for January to December 2026 was highest in Hunnu & Central Stadium (7.80 million MNT per m²) and lowest in Nisekh (3.26 million MNT per m²). The download covers all 82 neighborhoods with at least 10 sale listings.
+
+<VegaChart
+  spec="/charts/apartment-asking-prices-by-neighborhood-en.json"
+  title="Ulaanbaatar Apartment Asking Prices by Neighborhood, MNT per m² (January to December 2026)"
+/>

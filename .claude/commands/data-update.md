@@ -51,6 +51,7 @@ cloud tasks):
 | `agaar` | ✅ | cloud weekly task (the hourly **archive** stays on the local `agaar-archive` job) |
 | `ebarilga` | ❌ connection reset / upstream timeout | local monthly task |
 | `parliament` (`att.parliament.mn`) | ❌ 403 from the site | local monthly task |
+| `ebair` | ❌ 403 from ebair's Cloudflare until ebair allows `/open-data/data-mn/` | by hand, monthly after the 2nd: see `tools/sources/ebair/source.md` |
 
 In a cloud run, pass `--exclude-source ebarilga,parliament` (the cloud task
 does this) and list both under "Skipped (local-only)" in the report instead

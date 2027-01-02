@@ -1,0 +1,37 @@
+---
+title: "ebair.mn дээрх орон сууцны идэвхтэй зар дүүргээр, зарын тоо (2026 оны 12-р сар)"
+publishDate: 2027-01-02
+excerpt: "2026 оны 12-р сарын байдлаар ebair.mn дээр Улаанбаатарын орон сууцны 4,165 идэвхтэй зар байсны 3,419 нь зарах, 746 нь түрээслэх зар байна. Зарах зар хамгийн олон нь Хан-Уул дүүрэгт буюу 1,474 байна."
+category: "Дэд бүтэц"
+tags: ["монгол", "орон сууц", "үл хөдлөх", "улаанбаатар", "үнэ"]
+keywords: ["улаанбаатарын орон сууцны зар", "орон сууц зарах зар", "орон сууц түрээслэх зар", "дүүргийн орон сууцны зар"]
+author: "Data.mn"
+dataVersion: 1
+dataDate: 2026-12-31
+dataFiles:
+- path: /datasets/apartment-active-listings-by-district-all-mn.csv
+  format: csv
+  size: 1 KB
+  description: CSV татах
+- path: /datasets/apartment-active-listings-by-district.xlsx
+  format: xlsx
+  size: 6 KB
+  description: Excel-ээр нээх
+methodology: |
+  Энэ тоо нь 2026 оны 12-р сарын байдлаар ebair.mn дээр хайж олох боломжтой байсан орон сууцны зарыг дүүргээр болон зарах, түрээслэх төрлөөр нь тоолсон дүн юм. Энэ нь нэг вэбсайтын тодорхой нэг үеийн зарыг харуулах бөгөөд зах зээл дээр санал болгож буй бүх орон сууц, эсвэл бодитоор хийгдсэн хэлцлийн тоо биш.
+
+  ebair.mn энэ тоог зөвхөн хамгийн сүүлийн сараар нийтэлдэг. Эх сурвалж: ebair.mn — Ulaanbaatar Residential Asking-Price Dataset (CC BY 4.0), https://www.ebair.mn/en/price-index
+source:
+  name: "ebair.mn (CC BY 4.0)"
+  url: "https://www.ebair.mn"
+  tableId: "ebair-apartment-asking-prices"
+---
+
+import VegaChart from '~/components/ui/VegaChart.astro';
+
+2026 оны 12-р сарын байдлаар ebair.mn дээр Улаанбаатарын орон сууцны 4,165 идэвхтэй зар байсны 3,419 нь зарах, 746 нь түрээслэх зар байна. Зарах зар хамгийн олон нь Хан-Уул дүүрэгт буюу 1,474 байна.
+
+<VegaChart
+  spec="/charts/apartment-active-listings-by-district-mn.json"
+  title="ebair.mn дээрх орон сууцны идэвхтэй зар дүүргээр, зарын тоо (2026 оны 12-р сар)"
+/>

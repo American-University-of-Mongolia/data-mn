@@ -1,0 +1,109 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Median asking price of Ulaanbaatar apartments by month, January to December 2026",
+  "data": {
+    "url": "/datasets/apartment-asking-prices-ulaanbaatar-en.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "month": "date:'%Y-%m-%d'"
+      }
+    }
+  },
+  "encoding": {
+    "x": {
+      "field": "month",
+      "type": "temporal",
+      "title": "Month",
+      "axis": {
+        "format": "%b %Y",
+        "labelAngle": -45,
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "price_mnt_per_m2",
+      "type": "quantitative",
+      "title": "MNT per m²",
+      "scale": {
+        "zero": false
+      },
+      "axis": {
+        "labelExpr": "format(datum.value/1000000, '.2f') + 'M'"
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "color": "#4c78a8",
+        "strokeWidth": 2.5
+      }
+    },
+    {
+      "params": [
+        {
+          "name": "hover",
+          "select": {
+            "type": "point",
+            "nearest": true,
+            "on": "pointerover",
+            "clear": "pointerout"
+          }
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "color": "#4c78a8",
+        "size": 100
+      },
+      "encoding": {
+        "opacity": {
+          "condition": {
+            "param": "hover",
+            "empty": false,
+            "value": 1
+          },
+          "value": 0
+        },
+        "tooltip": [
+          {
+            "field": "month",
+            "type": "temporal",
+            "title": "Month",
+            "format": "%b %Y"
+          },
+          {
+            "field": "price_mnt_per_m2",
+            "type": "quantitative",
+            "title": "MNT per m²",
+            "format": ",.0f"
+          },
+          {
+            "field": "observations",
+            "type": "quantitative",
+            "title": "Listings observed",
+            "format": ",.0f"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 16,
+      "labelColor": "#64748b",
+      "titleColor": "#334155"
+    },
+    "view": {
+      "stroke": "transparent"
+    },
+    "legend": {
+      "labelFontSize": 13,
+      "titleFontSize": 14
+    }
+  }
+}

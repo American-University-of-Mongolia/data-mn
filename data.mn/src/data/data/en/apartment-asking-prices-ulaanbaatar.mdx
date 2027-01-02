@@ -1,0 +1,39 @@
+---
+title: "Ulaanbaatar Apartment Asking Prices, MNT per m² (January to December 2026)"
+publishDate: 2027-01-02
+excerpt: "The citywide median asking price of Ulaanbaatar apartment listings was 4,500,000 MNT per m² in December 2026; over January to December 2026 the monthly median ranged from 4,329,302 MNT in June 2026 to 4,777,546 MNT in January 2026. The download also includes median asking rents and listing counts."
+category: "Prices & Inflation"
+tags: ["mongolia", "apartment", "housing", "real-estate", "ulaanbaatar", "prices"]
+keywords: ["ulaanbaatar apartment prices", "mongolia housing prices", "apartment asking price per square meter", "ulaanbaatar real estate listings"]
+author: "Data.mn"
+dataVersion: 1
+dataDate: 2026-12-31
+dataFiles:
+- path: /datasets/apartment-asking-prices-ulaanbaatar-all-en.csv
+  format: csv
+  size: 2 KB
+  description: Download as CSV
+- path: /datasets/apartment-asking-prices-ulaanbaatar.xlsx
+  format: xlsx
+  size: 6 KB
+  description: Open in Excel
+methodology: |
+  Figures are asking prices from apartment listings compiled by ebair.mn, not completed sales. Each value is a median per square meter. Reposts of the same apartment within a calendar month are counted once. ebair keeps apartments of 15–400 m², sale prices of 1.5–20 million MNT per m² and monthly rents of 10,000–200,000 MNT per m².
+
+  The median moves with the mix of apartments listed each month as well as with prices, so the apartment asking price index is the better guide to change over time. The series starts in January 2026 because ebair's 2025 months hold fewer than 135 sale listings each. The download also includes the median asking rent, which rests on only 66 listings in January and 57 in February, so the early rent figures are less reliable.
+
+  The number of listings observed varies widely by month: October 2026 alone holds almost half of all sale listings observed in 2026. Past months can be revised slightly in each monthly update. Source: ebair.mn — Ulaanbaatar Residential Asking-Price Dataset (CC BY 4.0), https://www.ebair.mn/en/price-index
+source:
+  name: "ebair.mn (CC BY 4.0)"
+  url: "https://www.ebair.mn/en/price-index"
+  tableId: "ebair-apartment-asking-prices"
+---
+
+import VegaChart from '~/components/ui/VegaChart.astro';
+
+The citywide median asking price of Ulaanbaatar apartment listings was 4,500,000 MNT per m² in December 2026; over January to December 2026 the monthly median ranged from 4,329,302 MNT in June 2026 to 4,777,546 MNT in January 2026. The download also includes median asking rents and listing counts.
+
+<VegaChart
+  spec="/charts/apartment-asking-prices-ulaanbaatar-en.json"
+  title="Ulaanbaatar Apartment Asking Prices, MNT per m² (January to December 2026)"
+/>

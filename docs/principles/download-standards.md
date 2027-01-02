@@ -67,7 +67,9 @@ Datasets without this setting retain the default bilingual workbook.
    rule but still get bilingual sheets. Exempt ids live in `EXEMPT_WIDE` in
    `rebuild_downloads.py` with a documented reason each; adding a new one
    requires a reason string there. The validator shares the same list.
-   Current exemptions: `gdp-by-sector`, `health-facilities-by-aimag`,
+   Current exemptions include `apartment-active-listings-by-district`,
+   `apartment-asking-prices-by-complex`,
+   `apartment-asking-prices-by-neighborhood`, `gdp-by-sector`, `health-facilities-by-aimag`,
    `health-facilities-by-type`, `hospital-beds-by-type`,
    `mp-parliament-attendance`, `parliament-session-attendance`,
    `population-pyramid-mongolia`, `salary-by-sector-2024`.

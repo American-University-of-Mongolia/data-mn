@@ -1,0 +1,39 @@
+---
+title: "Ulaanbaatar Apartment Asking Prices by District, MNT per m² (January to December 2026)"
+publishDate: 2027-01-02
+excerpt: "In apartment listings for December 2026, the median asking price was highest in Sukhbaatar district at 5.00 million MNT per m² and lowest in Songinokhairkhan at 3.54 million MNT per m²."
+category: "Prices & Inflation"
+tags: ["mongolia", "apartment", "housing", "real-estate", "ulaanbaatar", "prices"]
+keywords: ["ulaanbaatar apartment prices", "apartment asking prices by district", "ulaanbaatar price per square meter", "mongolia housing prices"]
+author: "Data.mn"
+dataVersion: 1
+dataDate: 2026-12-31
+dataFiles:
+- path: /datasets/apartment-asking-prices-by-district-all-en.csv
+  format: csv
+  size: 1 KB
+  description: Download as CSV
+- path: /datasets/apartment-asking-prices-by-district.xlsx
+  format: xlsx
+  size: 6 KB
+  description: Open in Excel
+methodology: |
+  Figures are asking prices from apartment listings compiled by ebair.mn, not completed sales. Each value is a median per square meter. Reposts of the same apartment within a calendar month are counted once. ebair keeps apartments of 15–400 m², sale prices of 1.5–20 million MNT per m² and monthly rents of 10,000–200,000 MNT per m².
+
+  A district's figure is published only for months with at least 30 listings, so some lines start later than January. Nalaikh, Baganuur and Bagakhangai had too few listings to show. District medians also move with the mix of buildings listed each month.
+
+  The number of listings observed varies widely by month: October 2026 alone holds almost half of all sale listings observed in 2026. Past months can be revised slightly in each monthly update. Source: ebair.mn — Ulaanbaatar Residential Asking-Price Dataset (CC BY 4.0), https://www.ebair.mn/en/price-index
+source:
+  name: "ebair.mn (CC BY 4.0)"
+  url: "https://www.ebair.mn/en/price-index"
+  tableId: "ebair-apartment-asking-prices"
+---
+
+import VegaChart from '~/components/ui/VegaChart.astro';
+
+In apartment listings for December 2026, the median asking price was highest in Sukhbaatar district at 5.00 million MNT per m² and lowest in Songinokhairkhan at 3.54 million MNT per m².
+
+<VegaChart
+  spec="/charts/apartment-asking-prices-by-district-en.json"
+  title="Ulaanbaatar Apartment Asking Prices by District, MNT per m² (January to December 2026)"
+/>

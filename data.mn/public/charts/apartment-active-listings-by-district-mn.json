@@ -1,0 +1,87 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "ebair.mn дээрх орон сууцны зарах болон түрээслэх идэвхтэй зар, дүүргээр, 2026 оны 12-р сар",
+  "data": {
+    "url": "/datasets/apartment-active-listings-by-district-mn.csv",
+    "format": {
+      "type": "csv"
+    }
+  },
+  "mark": {
+    "type": "bar"
+  },
+  "encoding": {
+    "y": {
+      "field": "дүүрэг",
+      "type": "nominal",
+      "title": null,
+      "sort": {
+        "field": "идэвхтэй_зар",
+        "op": "sum",
+        "order": "descending"
+      },
+      "axis": {
+        "labelLimit": 200
+      }
+    },
+    "x": {
+      "field": "идэвхтэй_зар",
+      "type": "quantitative",
+      "title": "Идэвхтэй зар",
+      "axis": {
+        "format": ",.0f"
+      }
+    },
+    "color": {
+      "field": "зарын_төрөл",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "Зарах",
+          "Түрээслэх"
+        ],
+        "range": [
+          "#4c78a8",
+          "#f58518"
+        ]
+      },
+      "legend": {
+        "orient": "top",
+        "title": null
+      }
+    },
+    "tooltip": [
+      {
+        "field": "дүүрэг",
+        "type": "nominal",
+        "title": "Дүүрэг"
+      },
+      {
+        "field": "зарын_төрөл",
+        "type": "nominal",
+        "title": "Зарын төрөл"
+      },
+      {
+        "field": "идэвхтэй_зар",
+        "type": "quantitative",
+        "title": "Зарын тоо",
+        "format": ",.0f"
+      }
+    ]
+  },
+  "config": {
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 16,
+      "labelColor": "#64748b",
+      "titleColor": "#334155"
+    },
+    "view": {
+      "stroke": "transparent"
+    },
+    "legend": {
+      "labelFontSize": 13,
+      "titleFontSize": 14
+    }
+  }
+}

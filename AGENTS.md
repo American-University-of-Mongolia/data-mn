@@ -273,13 +273,15 @@ Read-only agent for searching and checking sources:
 | eBarilga Geoportal (UB) | `ebarilga` | WFS geo API | `tools/sources/ebarilga/source.md` |
 | Air Quality Portal (NAMEM) | `agaar` | JSON API (undocumented) | `tools/sources/agaar/source.md` |
 | State Great Khural (Parliament) | `parliament` | Web scrape | `tools/sources/parliament/source.md` |
+| ebair.mn (UB apartment asking prices) | `ebair` | Monthly CSV files | `tools/sources/ebair/source.md` |
 
 To add a new source, use the `datamn-source-template` skill.
 
 ### Scheduled Updates: Cloud vs Local
 
 `ebarilga` and `parliament` refuse connections from outside Mongolia, so they
-can't be updated from Claude Code cloud sessions. Everything else can.
+can't be updated from Claude Code cloud sessions. `ebair` also refuses them until
+ebair allows its open-data folder (see its `source.md`). Everything else can.
 
 | Job | Runs | Covers | Definition |
 |-----|------|--------|------------|

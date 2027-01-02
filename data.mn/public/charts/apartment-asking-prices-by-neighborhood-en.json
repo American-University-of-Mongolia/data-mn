@@ -1,0 +1,104 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Median apartment asking price per m² in the 25 Ulaanbaatar neighborhoods with the most sale listings, January to December 2026",
+  "data": {
+    "url": "/datasets/apartment-asking-prices-by-neighborhood-en.csv",
+    "format": {
+      "type": "csv"
+    }
+  },
+  "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 4
+  },
+  "encoding": {
+    "y": {
+      "field": "neighborhood",
+      "type": "nominal",
+      "title": null,
+      "sort": "-x"
+    },
+    "x": {
+      "field": "price_mnt_per_m2",
+      "type": "quantitative",
+      "title": "MNT per m²",
+      "axis": {
+        "labelExpr": "format(datum.value/1000000, '.1f') + 'M'"
+      }
+    },
+    "color": {
+      "field": "district",
+      "type": "nominal",
+      "title": null,
+      "scale": {
+        "domain": [
+          "Sukhbaatar",
+          "Khan-Uul",
+          "Bayangol",
+          "Bayanzurkh"
+        ],
+        "range": [
+          "#1f77b4",
+          "#2ca02c",
+          "#d62728",
+          "#9467bd"
+        ]
+      },
+      "legend": {
+        "orient": "top",
+        "title": null
+      }
+    },
+    "tooltip": [
+      {
+        "field": "neighborhood",
+        "type": "nominal",
+        "title": "Neighborhood"
+      },
+      {
+        "field": "district",
+        "type": "nominal",
+        "title": "District"
+      },
+      {
+        "field": "price_mnt_per_m2",
+        "type": "quantitative",
+        "title": "Median asking price (MNT per m²)",
+        "format": ",.0f"
+      },
+      {
+        "field": "rent_mnt_per_m2",
+        "type": "quantitative",
+        "title": "Median asking rent (MNT per m² per month)",
+        "format": ",.0f"
+      },
+      {
+        "field": "gross_rental_yield_pct",
+        "type": "quantitative",
+        "title": "Gross rental yield (%)",
+        "format": ".1f"
+      },
+      {
+        "field": "sale_observations",
+        "type": "quantitative",
+        "title": "Listings observed",
+        "format": ",.0f"
+      }
+    ]
+  },
+  "config": {
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 16,
+      "labelColor": "#64748b",
+      "titleColor": "#334155"
+    },
+    "view": {
+      "stroke": "transparent"
+    },
+    "legend": {
+      "labelFontSize": 13,
+      "titleFontSize": 14
+    }
+  }
+}

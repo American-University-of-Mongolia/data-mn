@@ -1,0 +1,105 @@
+window_start,window_end,neighborhood_id,neighborhood_slug,name_mn,name_en,district_en,district_mn,median_price_per_m2,median_rent_per_m2,gross_rental_yield_pct,sale_observations_12m,rent_observations_12m,active_sale_listings,active_rent_listings
+2026-01,2026-12,8f91a049-58cb-4c9e-92e7-b83bcd398879,yaarmag,Яармаг,Yaarmag,Khan-Uul,Хан-Уул,4000000,30671,9.2,3047,978,379,44
+2026-01,2026-12,2f958a54-a82e-4d4c-a4e9-a4eda882dcef,khunnu-tsengeldekh,"Хүннү, Цэнгэлдэх",Hunnu & Central Stadium,Khan-Uul,Хан-Уул,7800000,43750,6.73,2931,1645,177,80
+2026-01,2026-12,3c5680aa-ac4f-4da2-a397-81fc8ec677b5,zaisan,Зайсан,Zaisan,Khan-Uul,Хан-Уул,5000000,35714,8.57,2900,985,195,54
+2026-01,2026-12,434cda75-b9fd-4f91-ae5c-19a43f59598c,dulguun-nuur,Дөлгөөн нуур,Dulguun Nuur,Sukhbaatar,Сүхбаатар,4500000,36667,9.78,1865,793,167,38
+2026-01,2026-12,92763de8-093d-41d2-a8fe-5fd11af2f313,marshall-town,Маршал таун,Marshall Town,Khan-Uul,Хан-Уул,7103351,46809,7.91,1352,547,0,0
+2026-01,2026-12,bcf62cf9-7258-4047-b4fa-6216585b446f,13-r-khoroolol,13-р хороолол,13th Microdistrict,Bayanzurkh,Баянзүрх,4513889,36530,9.71,1199,860,53,20
+2026-01,2026-12,a1c28eab-3a73-4f3a-9d66-9f87dceb3c08,viva-city,Вива сити / Яармагийн гүүр,Viva City,Khan-Uul,Хан-Уул,4098763,30718,8.99,1111,492,80,23
+2026-01,2026-12,e2e7517d-c057-4b21-a162-42070414319c,zuun-4-zam,Зүүн 4 зам,East Crossroads,Bayanzurkh,Баянзүрх,4051864,35088,10.39,1027,577,70,16
+2026-01,2026-12,b713ba1e-041f-4ae7-9088-5b425c375546,buyant-ukhaa,Буянт Ухаа,Buyant-Ukhaa,Khan-Uul,Хан-Уул,3395115,29000,10.25,1019,283,124,6
+2026-01,2026-12,55207c05-c0c7-4e55-b98f-74c249957f76,19-r-khoroolol,19-р хороолол,19th Microdistrict,Khan-Uul,Хан-Уул,5040000,37500,8.93,935,501,40,8
+2026-01,2026-12,db597518-354f-4c55-a3fe-66578ecaf71d,nisekh,Нисэх,Nisekh,Khan-Uul,Хан-Уул,3260870,27778,10.22,873,180,172,20
+2026-01,2026-12,1fee81fd-1183-4da6-b225-01f921e989dc,olympic,Олимпийн хотхон ойролцоо,Olympic,Bayanzurkh,Баянзүрх,5532648,36486,7.91,861,519,41,11
+2026-01,2026-12,34baf857-a337-4f3e-8e54-c6e640f187f9,misheel-expo,Мишээл Экспо/Residence,Misheel Expo,Khan-Uul,Хан-Уул,4500000,34000,9.07,853,498,68,17
+2026-01,2026-12,b42eddc4-58cd-45dd-9f1f-d366c3bfb529,botanik,Ботаник,Botanik,Bayanzurkh,Баянзүрх,3753596,33333,10.66,828,279,101,13
+2026-01,2026-12,cb82630a-5d32-4900-a514-7e113d4214fd,dunjingarav,Дүнжингарав,Dunjingarav,Bayanzurkh,Баянзүрх,5860714,39173,8.02,796,484,45,16
+2026-01,2026-12,79485851-9eac-4a25-9f62-469af3de77df,sansar,Сансар,Sansar,Bayanzurkh,Баянзүрх,4701426,36000,9.19,626,415,66,14
+2026-01,2026-12,7d7b74c5-8317-4a70-a2ed-9066ad8ffc3b,3-r-khoroolol,3-р хороолол,3rd Microdistrict,Bayangol,Баянгол,4000000,34127,10.24,619,336,26,3
+2026-01,2026-12,d8315414-8522-4378-9e00-eea3f4be5b58,baruun-4-zam,Баруун 4 зам,West Crossroads,Bayangol,Баянгол,4549632,37778,9.96,571,499,23,9
+2026-01,2026-12,a4678799-9027-4521-85b4-f1f15e9e1d4f,narlag-orgoo,Нарлаг өргөө,Narlag Urgoo,Bayanzurkh,Баянзүрх,5998512,36986,7.4,494,355,31,10
+2026-01,2026-12,40cf412a-5c99-46f8-82c7-89e22810feb3,tomor-zam,Төмөр зам,Railway Area,Bayangol,Баянгол,4368082,33784,9.28,492,181,0,0
+2026-01,2026-12,78163947-42ce-4cbd-8ba0-7a5f3ee11211,16-r-khoroolol,16-р хороолол,16th Microdistrict,Bayanzurkh,Баянзүрх,3750000,33333,10.67,490,176,0,0
+2026-01,2026-12,534a2510-ba75-4841-a307-ac1535d8bbd1,ulaankhuaran,Улаанхуаран,Ulaankhuaran,Bayanzurkh,Баянзүрх,3838174,34884,10.91,479,200,0,0
+2026-01,2026-12,29ba6020-b992-42c7-9cbb-93ad922c5108,4-r-khoroolol,4-р хороолол,4th Microdistrict,Bayangol,Баянгол,3969204,32980,9.97,476,228,25,2
+2026-01,2026-12,22471ac7-15e1-4512-ace4-83c5f15adc05,modny-2,Модны 2,Modny 2,Bayangol,Баянгол,4166667,34000,9.79,465,243,53,5
+2026-01,2026-12,8fdf5ba9-138d-403a-a2c2-c22a3041d033,narny-khoroolol,Нарны хороолол,Narny Khoroolol,Bayangol,Баянгол,5512831,36250,7.89,448,243,21,15
+2026-01,2026-12,e56370e7-98f7-4ee5-bda9-3f1c71c6dc3a,1-r-khoroolol,1-р хороолол,1st Microdistrict,Songinokhairkhan,Сонгинохайрхан,3393905,33333,11.79,442,178,38,7
+2026-01,2026-12,dda9a402-cbb5-457e-9aa2-38de6a60fa9b,seoul-street,Сөүл гудамж,Seoul Street,Sukhbaatar,Сүхбаатар,7200000,44468,7.41,391,404,13,9
+2026-01,2026-12,d6c6e84c-8592-46ca-acdf-3bfb6d09618b,25-r-emiin-san,25-р эмийн сан,25th Pharmacy,Bayangol,Баянгол,4071118,34300,10.11,390,202,21,6
+2026-01,2026-12,bd02effa-a458-45f9-90ca-2aa521462360,amgalan,Амгалан,Amgalan,Bayanzurkh,Баянзүрх,3899446,32123,9.89,339,128,40,6
+2026-01,2026-12,e1040000-4040-4000-8000-000000000001,khaldvart,Халдварт,Khaldvart,Bayanzurkh,Баянзүрх,3730656,32692,10.52,322,157,27,5
+2026-01,2026-12,6bddd048-3f0c-4c5b-8fac-3b52ad9f1c26,officers-palace,Офицеруудын ордон,Officers' Palace,Bayanzurkh,Баянзүрх,3900000,32727,10.07,319,155,0,0
+2026-01,2026-12,d5fae160-5ef7-4dc1-ba31-8935c441b123,natur,Натур,Natur,Bayanzurkh,Баянзүрх,4614212,32143,8.36,298,201,37,11
+2026-01,2026-12,e972d319-87e3-4bcf-b57f-844c4165aa99,tsaiz,Цайз / Цайз 16,Tsaiz 16,Bayanzurkh,Баянзүрх,3607041,32609,10.85,296,97,35,5
+2026-01,2026-12,e6324215-1e44-4488-b32f-487c7f31997f,center,Хотын төв / Сүхбаатарын талбай,City Center / Sukhbaatar Square,Sukhbaatar,Сүхбаатар,6800000,42424,7.49,275,443,0,0
+2026-01,2026-12,ee932241-981d-4e43-aabd-84fb96fb8958,ikh-toiruu,Их тойруу,Big Ring Road,Sukhbaatar,Сүхбаатар,4449657,41764,11.26,236,152,9,3
+2026-01,2026-12,86d927fc-35ae-425f-8c18-be4d90d10368,bayanmongol,Баянмонгол,Bayanmongol / Khoroo 26,Bayanzurkh,Баянзүрх,4722222,34921,8.87,215,157,0,0
+2026-01,2026-12,10401337-0894-4ba9-a1d9-84da45dded55,11-r-khoroolol,11-р хороолол,11th Microdistrict / 100 Ail,Sukhbaatar,Сүхбаатар,5000000,37838,9.08,213,243,18,4
+2026-01,2026-12,0b961d22-b9d6-4596-bc1e-a97141a871cf,baga-toiruu,Бага тойруу,Small Ring Road,Sukhbaatar,Сүхбаатар,7910523,51282,7.78,208,205,18,3
+2026-01,2026-12,9c05364a-0c33-4b24-899a-8c91c15615ed,bayanburd,Баянбүрд,Bayanburd,Chingeltei,Чингэлтэй,4800000,36470,9.12,205,144,0,0
+2026-01,2026-12,e2c6900b-a055-4db6-a5de-7c7fb1d93fb8,ktms,КТМС,KTMS,Bayanzurkh,Баянзүрх,3951171,34500,10.48,188,129,9,5
+2026-01,2026-12,fbe6ab97-f894-498b-885c-86285b923808,40-myangat,40 мянгат,40 Myangat,Sukhbaatar,Сүхбаатар,8146814,49969,7.36,184,238,0,0
+2026-01,2026-12,58bf9ab5-853c-4efa-a433-96af50df4d0a,sharkhad,Шархад,Sharkhad,Bayanzurkh,Баянзүрх,3776257,33333,10.59,179,70,0,0
+2026-01,2026-12,e1243121-fe62-4802-a5a9-2b20da4db2cf,denjiin-1000,Дэнжийн 1000,Denjiin 1000,Chingeltei,Чингэлтэй,3860745,33192,10.32,147,42,0,0
+2026-01,2026-12,f019258f-8994-4e4a-8bfa-7a9af669240c,naiman-sharga,Найман шарга,Naiman Sharga,Chingeltei,Чингэлтэй,5345681,41071,9.22,138,187,0,0
+2026-01,2026-12,ef821553-57ef-493c-af71-5598f8853c7d,unur-khoroolol,Өнөр хороолол,Unur Microdistrict,Songinokhairkhan,Сонгинохайрхан,3709677,30469,9.86,135,64,3,0
+2026-01,2026-12,63ac3949-6481-490c-9ff2-7c1b534af167,120-myangat,120 Мянгат,120 Myangat,Khan-Uul,Хан-Уул,9700349,57895,7.16,132,177,12,11
+2026-01,2026-12,bcb82fd8-92a0-412a-86b5-4c0ba947d70a,50-myangat,50 мянгат,50 Myangat,Sukhbaatar,Сүхбаатар,12051666,77236,7.69,130,283,0,0
+2026-01,2026-12,396457e3-cf7e-4594-a166-c9aade246611,shine-yaarmag,Шинэ Яармаг,New Yaarmag,Khan-Uul,Хан-Уул,4800000,34307,8.58,127,11,14,0
+2026-01,2026-12,92e4a475-de81-4425-93df-1c273dd50c7c,bumbugur,Бөмбөгөр худалдааны төв,Bumbugur Trade District,Chingeltei,Чингэлтэй,5800000,40000,8.28,119,173,0,0
+2026-01,2026-12,ce2330ad-06f5-40f3-9da6-33661b5a3b8a,21-r-khoroolol,21-р хороолол,21st Microdistrict,Songinokhairkhan,Сонгинохайрхан,3265000,27245,10.01,116,52,22,1
+2026-01,2026-12,1a9c4ed6-952a-4de7-af46-f827a05663e2,sapporo,Саппоро,Sapporo,Bayangol,Баянгол,3992274,33333,10.02,116,59,9,1
+2026-01,2026-12,9189802e-6f8c-49f2-a3af-8b5df3977369,zaluuchuud,Залуучууд,Zaluuchuud,Bayangol,Баянгол,4032928,32051,9.54,116,69,13,0
+2026-01,2026-12,266d7002-4dc7-4a38-9134-ad581c0ae3fe,home-plaza,Home Plaza / Оддын хотхон орчим,Home Plaza,Khan-Uul,Хан-Уул,4650000,34247,8.84,113,67,2,3
+2026-01,2026-12,f388b079-2e93-4349-b808-6be3e3493101,3-4-r-khoroolol,"3,4-р хороолол",3rd & 4th Microdistrict,Bayangol,Баянгол,3860577,31416,9.77,102,52,49,6
+2026-01,2026-12,85c91d09-229d-41e1-a420-8d55c95a861c,tsagaan-khaalga,Цагаан хаалга,Tsagaan Khaalga,Khan-Uul,Хан-Уул,4100227,32500,9.51,98,45,0,0
+2026-01,2026-12,6fa17f84-9388-4bb1-b72c-dd97e8976857,khutul,Хөтөл,Khutul,Songinokhairkhan,Сонгинохайрхан,2866972,31642,13.24,89,38,0,0
+2026-01,2026-12,c542d811-8e67-457c-b8f4-0409d678d326,artsat,Арцатын ам,Artsat Valley,Khan-Uul,Хан-Уул,3800000,33333,10.53,82,17,0,0
+2026-01,2026-12,054447ec-6455-44f8-8d16-79f0a32bfa27,asem-villa,Асем вилла / Их тэнгэр,ASEM Villa / Ikh Tenger,Bayanzurkh,Баянзүрх,8296460,38462,5.56,70,12,3,1
+2026-01,2026-12,58052b59-b15f-4afc-be67-25a5f411c9d9,urgakh-naran,Ургах наран,Urgakh Naran,Bayanzurkh,Баянзүрх,7500000,32624,5.22,66,12,8,1
+2026-01,2026-12,24e37165-96b4-4029-9c7d-537038b54c87,ar-zaisan,Ар Зайсан,Ar Zaisan / West Zaisan,Khan-Uul,Хан-Уул,3502336,31132,10.67,60,21,0,0
+2026-01,2026-12,71c7106b-ac76-413b-9047-93a6eb3c5c84,british-school-area,Бритиш сургууль орчим,British School Area,Khan-Uul,Хан-Уул,4500000,34000,9.07,57,21,10,1
+2026-01,2026-12,3951c9de-05c1-45b9-af67-a71b0b1ccc46,orbit,Орбит,Orbit,Songinokhairkhan,Сонгинохайрхан,3094340,33333,12.93,57,20,0,0
+2026-01,2026-12,9da4e1a6-c035-4866-a3c3-50c70458575d,urt-tsagaan,Урт цагаан,Urt Tsagaan,Chingeltei,Чингэлтэй,6300000,42222,8.04,57,93,5,1
+2026-01,2026-12,75ada137-ac2d-4878-b901-c3f5ea1c1277,chuluun-ovoo,Чулуун овоо,Chuluun Ovoo,Bayanzurkh,Баянзүрх,3868364,38215,11.85,54,32,0,0
+2026-01,2026-12,2b3e1ab2-b9f0-47d9-a8ba-b3450214449c,gachuurt,Гачуурт,Gachuurt,Bayanzurkh,Баянзүрх,3532924,23611,,54,6,0,0
+2026-01,2026-12,3fe866b0-d797-55b0-a1ec-c797460386e9,circus,Цирк,Circus,Sukhbaatar,Сүхбаатар,6020455,41176,8.21,51,87,10,3
+2026-01,2026-12,a8e90bce-bcaf-5c6d-b237-fe410d143b16,shangri-la,Шангри-Ла,Shangri-La,Sukhbaatar,Сүхбаатар,6246306,42965,8.25,36,92,9,3
+2026-01,2026-12,f48efb0e-92f8-55a5-97c0-e74298a8c511,ulsyn-ikh-delguur,Улсын Их Дэлгүүр,State Department Store,Chingeltei,Чингэлтэй,7475000,42110,6.76,36,62,11,7
+2026-01,2026-12,ea1e2b76-791d-499a-ae2f-b6afa286210f,100-ail,100 айл,100 Ail,Sukhbaatar,Сүхбаатар,4192825,33333,9.54,35,23,13,5
+2026-01,2026-12,d92df361-a5d5-41d0-ac5e-6a94de1e51e3,belkh,Бэлх,Belkh,Sukhbaatar,Сүхбаатар,2578947,21516,,23,6,9,0
+2026-01,2026-12,a8c88a35-3e63-4588-80cc-759cd6a23125,teevriin-tovchoo,Тээврийн товчоо,Teevriin Tovchoo / Bayangol Center,Bayangol,Баянгол,4792837,32411,8.11,21,13,0,0
+2026-01,2026-12,cef3fee3-49ca-4d04-8457-0a8f8b9d806f,nairamdal,Найрамдал зуслан,Nairamdal / Bayangol Valley,Songinokhairkhan,Сонгинохайрхан,2826354,25723,,20,4,0,0
+2026-01,2026-12,28185596-b2f8-4916-ab46-174b108c6b26,moringiin-davaa,Морингийн даваа,Moringiin Davaa,Khan-Uul,Хан-Уул,4651814,11429,,18,1,0,0
+2026-01,2026-12,f9d4d4f6-22b0-4e44-848b-0326eb4e79ca,5-shar,5 шар,Tavan Shar,Songinokhairkhan,Сонгинохайрхан,3000000,30000,12.0,16,11,31,0
+2026-01,2026-12,17e3ef1e-5fe3-4da3-9405-047b54c9853d,sanzai,Санзай,Sanzai,Sukhbaatar,Сүхбаатар,3895617,31977,,16,5,2,1
+2026-01,2026-12,39abc96b-0c0b-48c1-ad48-d4d0bef16d4e,sharga-morit,Шарга морьт,Sharga Morit,Sukhbaatar,Сүхбаатар,5118332,32822,7.7,16,10,0,0
+2026-01,2026-12,c6b9e8e3-40c3-47e2-9c40-ffaa7ea61269,dari-ekh,Дарь Эх,Dari-Ekh,Bayanzurkh,Баянзүрх,3488746,23269,8.0,15,14,8,1
+2026-01,2026-12,780de46b-a06a-47c5-b1cf-ea22b1398a98,10-r-khoroolol,10-р хороолол,10th Microdistrict,Bayangol,Баянгол,3586773,33785,11.3,14,10,0,0
+2026-01,2026-12,4fd59c1a-bc07-4b38-94fc-8dd6940de707,takhilt,Тахилт,Takhilt,Songinokhairkhan,Сонгинохайрхан,2600000,28485,,13,1,0,0
+2026-01,2026-12,196d22c4-7508-49ad-b68a-bc8abed813e9,jigjid,Жигжид,Jigjid,Sukhbaatar,Сүхбаатар,3496933,,,11,0,5,0
+2026-01,2026-12,d6a12c2a-a721-4100-acd6-09d1571e6d63,khandgait,Хандгайт,Khandgait,Sukhbaatar,Сүхбаатар,3333333,33333,,11,1,0,0
+2026-01,2026-12,4312ea48-5e30-455e-85c0-991fee844743,tolgoit,Толгойт,Tolgoit,Songinokhairkhan,Сонгинохайрхан,3223310,24757,,10,2,5,0
+2026-01,2026-12,30148a78-ff52-494e-bef0-3f243b05f2d0,gandan,Гандан,Gandan,Bayangol,Баянгол,4406525,48000,,9,3,0,0
+2026-01,2026-12,66e9b3b3-2ace-42ba-b44d-08e9f68a978c,32-yn-toirog,32-ын тойрог,32 Circle,Sukhbaatar,Сүхбаатар,5000000,33333,,8,3,8,0
+2026-01,2026-12,d9ec0e4e-62eb-4ebd-9aff-24b494acdbce,zuragt,Зурагт,Zuragt,Bayangol,Баянгол,4504902,32236,,8,10,0,0
+2026-01,2026-12,172dbdaf-66a0-43c3-92ef-a7f32d2bd75c,ar-gunt,Ар Гүнт,Ar Gunt,Songinokhairkhan,Сонгинохайрхан,2547009,23551,,7,2,9,0
+2026-01,2026-12,1c1d9962-4ad5-4107-b03f-550ba00c91e5,zalaat,Залаатын ам,Zalaat Valley,Bayanzurkh,Баянзүрх,7142857,,,7,0,0,0
+2026-01,2026-12,be2a40ee-2be5-415e-b4dd-3811229b5316,selkh,Сэлх,Selkh,Sukhbaatar,Сүхбаатар,4276316,25375,,6,2,0,0
+2026-01,2026-12,d26c9993-02b1-4832-89dd-0a3fe7ce5bca,sonsgolon,Сонсголон,Sonsgolon,Songinokhairkhan,Сонгинохайрхан,3115502,25000,,6,1,0,0
+2026-01,2026-12,ar_khustai,ar-khustai,Ар хустай,Ar Khustai,Sukhbaatar,Сүхбаатар,2872000,24000,,5,2,0,0
+2026-01,2026-12,335f2b0a-1a84-4948-a6aa-1dad4fca3a1d,gunt,Гүнт,Gunt,Songinokhairkhan,Сонгинохайрхан,3033898,31250,,5,1,2,0
+2026-01,2026-12,6b0d85c9-cfb4-458b-b35b-5c8f2fc58ba8,bayankhoshuu,Баянхошуу,Bayankhoshuu,Songinokhairkhan,Сонгинохайрхан,2850667,28716,,4,4,8,0
+2026-01,2026-12,58200b73-1ce5-418d-8f80-70a34fa964aa,monel,Монел,Monel,Bayanzurkh,Баянзүрх,3592347,,,4,0,3,0
+2026-01,2026-12,dd1a96e7-9bf4-410a-9d39-b9bfd8024d8c,ulziit,Өлзийт хороолол,Ulziit Khoroolol,Khan-Uul,Хан-Уул,3106118,35928,,4,3,0,0
+2026-01,2026-12,5e76f1ee-cbcc-49ff-a772-eda098bf739b,nukht,Нүхтийн ам,Nukht Valley,Khan-Uul,Хан-Уул,2972028,,,3,0,10,0
+2026-01,2026-12,aefa4d3d-fbbc-4649-acc7-62c67801bf72,5-buudal,5 буудал,5 Buudal,Chingeltei,Чингэлтэй,3675000,,,2,0,0,0
+2026-01,2026-12,fbeb9cb0-0f05-4752-80f0-5069ed5401c0,baruun-salaa,Баруун салаа,Baruun Salaa,Songinokhairkhan,Сонгинохайрхан,1636074,,,2,0,7,1
+2026-01,2026-12,68b4de5c-eec9-46fe-a0de-bdb1d8ede9ba,dambadarjaa,Дамбадаржаа,Dambadarjaa,Sukhbaatar,Сүхбаатар,2113636,27500,,2,2,1,1
+2026-01,2026-12,df9c3087-ab7a-48a6-bf98-9420c2e7370b,gurvaljin,Гурвалжингийн гүүр / Үйлдвэрийн бүс,Gurvaljin Bridge,Bayangol,Баянгол,4186037,37037,,2,1,1,0
+2026-01,2026-12,5b48c2b7-c6df-4eb8-bbb9-9a3d98bf6828,shadivlan,Шадивлан,Shadivlan,Chingeltei,Чингэлтэй,2934111,,,2,0,7,0
+2026-01,2026-12,e0232aaa-4eb5-46b0-affc-82b19ce3bd44,shuvuun-fabrik,Шувуун фабрик,Shuvuun Fabrik,Khan-Uul,Хан-Уул,9983333,,,2,0,5,0
+2026-01,2026-12,4e5f322e-6bd8-4447-8c03-830501c37ef4,yargait,Яргайт,Yargait,Chingeltei,Чингэлтэй,1626016,37976,,2,2,4,0
+2026-01,2026-12,97a2c97b-6f90-4220-b3f5-b364ac345c5c,uliastai,Улиастай,Uliastai,Bayanzurkh,Баянзүрх,4384517,25000,,1,3,0,0
+2026-01,2026-12,d1410a4a-93ca-470b-92f1-6f557c8ed45b,zuun-salaa,Зүүн салаа,Zuun Salaa,Songinokhairkhan,Сонгинохайрхан,,30864,,0,1,11,0

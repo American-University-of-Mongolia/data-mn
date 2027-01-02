@@ -1,0 +1,666 @@
+complex_id,complex,district,khoroo,neighborhood,year_built,price_mnt_per_m2,rent_mnt_per_m2,gross_rental_yield_pct,sale_observations,rent_observations
+c2895646-441e-4930-bceb-44c0619e68e1,9 Erdene Khotkhon,Bayangol,26,Narny Khoroolol,2020,5272727,34848,7.93,45,29
+e8c30c6c-f007-441f-9e06-fd51ad260c62,Altai Khotkhon,Bayangol,24,Railway Area,2020,4154176,33114,9.57,271,102
+570fbffd-eae7-4028-86cb-6578bda441c5,Bayalag Khotkhon,Bayangol,6,3rd & 4th Microdistrict,2009,3965517,35065,10.61,19,19
+efa98bcd-9c99-4e22-9506-a68427013422,Bogd Ar Khotkhon,Bayangol,1,25th Pharmacy,2010,4082848,34021,10.0,76,44
+580acf14-9a34-470b-9abc-755b1c9039b6,Crystal Od 9 Khotkhon,Bayangol,2,25th Pharmacy,2026,6316915,,,10,4
+ebb7cca8-a4a8-4df0-86f0-67c00ff7316c,Dorvon Uliral Khotkhon,Bayangol,4,25th Pharmacy,2016,4897059,,,15,3
+376424a8-6efa-4333-bf7c-a76a3ae3c65f,Dream 999 Khotkhon,Bayangol,21,Zaluuchuud,2026,4500000,,,30,4
+0229c018-ba4c-4d40-b588-a5d9f6437acd,Duureg UB Palace,Bayangol,27,25th Pharmacy,2012,4115139,33667,9.82,93,52
+5c38e85f-5987-4b6b-800e-5741e080e4d9,Egleliin Bairshil Hill Side Khotkhon,Bayangol,2,West Crossroads,2014,4210526,36000,10.26,23,13
+d5780067-292b-4429-95c8-db329201b915,Erin Khoroolol,Bayangol,29,Sapporo,2018,3854906,,,12,5
+f6777088-83d9-4621-8529-b8c40fb87581,Four Season Village,Bayangol,24,Narny Khoroolol,2023,5509182,,,23,6
+069331ee-cfa3-40dc-a7f9-7810c7760c6b,Gandirs Apartment,Bayangol,17,West Crossroads,2008,5727273,46154,9.67,35,71
+b316137d-a107-48c7-9991-b581af3d4f57,Gant Khotkhon,Bayangol,17,West Crossroads,2010,4072938,35425,10.44,128,90
+24fd08d7-6712-4bc7-a719-33962af86f29,Golden Park,Bayangol,25,25th Pharmacy,2013,3566667,34899,11.74,69,34
+41c31d80-75e9-42d8-ad6f-3c0ff18ea0c6,Golden Park 1 Khotkhon,Bayangol,25,3rd Microdistrict,2012,3548387,,,17,8
+263d7c5c-1bc5-4fcb-94c5-fe075a6609ef,Gov Kashmer Sutai Town,Bayangol,24,Railway Area,2026,4269663,,,13,7
+abf28f37-a942-4ccd-a320-4fd513fa3847,Grand Vista,Bayangol,3,West Crossroads,2012,5488127,,,17,9
+e7962854-ab0f-403f-8839-3ea700b686ad,Grande Villa,Bayangol,26,Narny Khoroolol,2018,5730451,34504,7.23,52,30
+20a8de13-4101-4b75-9f23-f8e16cac1823,Hillside Khotkhon,Bayangol,2,West Crossroads,2015,5040067,39474,9.4,44,39
+d6368cdf-2b3b-4d84-ba4d-c130ded15916,Khar Khorin Khotkhon,Bayangol,29,Sapporo,2018,3800000,32197,10.17,23,12
+e0bf3886-2be8-46bc-9b44-0b54f853707a,Khar Khorin Palas,Bayangol,29,Sapporo,2019,3922414,,,11,7
+18b84038-fbd7-45be-9d2e-14cfa3c6dfc1,Kharkhorin Plas Khotkhon,Bayangol,29,Sapporo,2026,4772296,,,10,3
+35202446-42fa-4c8a-87db-69c7cd21d992,Khokh Suvd Khotkhon,Bayangol,10,4th Microdistrict,2026,3959304,32759,9.93,114,39
+0c384a71-a09e-4809-84fb-cc0ff1b416b9,Khos Bilig Khotkhon,Bayangol,17,Modny 2,2017,4277345,36000,10.1,22,11
+027d6f67-cc15-4642-b7a2-4ce18a73f877,Khugjil Khotkhon,Bayangol,8,4th Microdistrict,2009,3793939,32051,10.14,36,27
+5900bfaf-3dce-4a22-8bcd-cf123e57530d,Koyo Town,Bayangol,24,Modny 2,2023,4900000,33955,8.32,65,24
+52786028-b123-4902-96c1-f5c4ee514c2e,Kyokushyu Tower,Bayangol,6,3rd Microdistrict,2008,4000000,32710,9.81,87,46
+05992eb1-998d-4cc0-a0ab-427577d3ffcf,Margad Smart Khotkhon,Bayangol,7,4th Microdistrict,2015,4018377,,,20,6
+b8545480-d21c-4b3e-b151-444b5af5c43a,Mega City,Bayangol,22,3rd Microdistrict,2026,3700000,33333,10.81,73,25
+2c6badfc-2ed2-41d3-a29a-1f6caf013003,Middle River Khotkhon,Bayangol,24,Railway Area,2025,3503254,,,16,3
+27601913-5b54-45ca-be49-df6df368e777,Minj Plaza,Bayangol,17,Modny 2,2014,4084191,,,16,9
+52524eee-e727-48e4-a3a9-3a24d7b50dbe,Modny 2 Elegance Town,Bayangol,17,West Crossroads,2012,4399730,40663,11.09,16,12
+089028bf-d813-4067-8c55-dea55f6b8ca4,Modny 2 Grand,Bayangol,33,Modny 2,2014,4120905,34524,10.05,46,23
+b33521b6-9a8f-4b1d-95b5-5d1ad3f24927,Modny 2 Odod Khotkhon,Bayangol,17,Modny 2,2019,4988718,40000,9.62,14,14
+92f07dab-e465-4d85-aead-8926166030bc,My Town Khotkhon,Bayangol,25,3rd Microdistrict,2020,5383637,34615,7.72,39,23
+52c2f85b-ae2b-4c6e-b3f4-6ecbe18712fc,Namuun Denj Khotkhon,Bayangol,32,4th Microdistrict,2013,4000000,33333,10.0,25,29
+634b3163-680c-4db9-9db5-e5173d34b98c,Naranbulag Khotkhon,Bayangol,27,25th Pharmacy,2010,4077636,,,15,5
+16c4dac9-7e9f-4cfa-9435-16ae8b3896af,Narlag Khotkhon,Bayangol,31,3rd & 4th Microdistrict,2011,3604651,32123,10.69,39,18
+93dd5957-67e8-4c78-b10c-0e5f2169b403,Narlag Town Khotkhon,Bayangol,8,3rd & 4th Microdistrict,2015,3954901,,,16,2
+d872866e-89df-4d04-bfc6-40d2352eb266,Narny Khoroolol,Bayangol,26,Narny Khoroolol,2017,5671129,36364,7.69,226,131
+3eeab177-fbe4-45c0-9a4f-6309b071c492,Neverland Town,Bayangol,27,25th Pharmacy,2025,5500000,,,26,7
+2fb17d93-2490-43b5-9e54-07f940ba9e7c,Od Khotkhon,Bayangol,11,Modny 2,2013,4000000,,,25,8
+9623e8de-894a-405a-95e1-70a257bc9caa,Orchlon Tower,Bayangol,3,West Crossroads,2026,7800000,,,13,0
+a1bcc80c-e5b6-4d4f-89f8-6734cdf54672,Orgoo 71 Khotkhon,Bayangol,1,West Crossroads,2026,4900000,46919,11.49,11,10
+d0e53827-c0ec-491a-b316-87c65425443c,Parko Riviera Khotkhon,Bayangol,26,Narny Khoroolol,2025,6260000,48207,9.24,28,14
+b8836a11-fa5a-496a-a2f2-d59d57f7ecb4,Pearl Apartment,Bayangol,8,4th Microdistrict,2020,4592818,,,22,4
+2bf72511-d4cb-49c7-8717-0ffb05cb4c89,Premium Apartment,Bayangol,1,Railway Area,2022,5200000,36833,8.5,45,14
+24ef071d-5a82-4936-9dca-80970dafa492,Premium Ulaanbaatar Khotkhon,Bayangol,1,West Crossroads,2020,4758491,,,24,6
+5184f47f-7b3b-44db-a495-7a26b852b72b,Sb Tower,Bayangol,1,West Crossroads,2025,4517658,36066,9.58,48,25
+f8b0e3d6-807d-496a-b954-53228ee8ee66,Shine Khoroolol Khotkhon,Bayangol,9,3rd Microdistrict,2025,4000000,34481,10.34,145,78
+6d4d8432-6f6a-4c77-8d74-842a55fae6ce,Shuut Khotkhon,Bayangol,31,3rd Microdistrict,2022,4007246,,,10,8
+dfe215d2-9907-4ac9-b081-365d3b2f339c,Sky Apartment,Bayangol,19,Modny 2,2020,3800000,30246,9.55,11,18
+7c63bbfb-83c9-49a7-b15b-b5e1e6676781,Standard Residence,Bayangol,29,Zaluuchuud,2026,4073895,,,18,6
+c0d4b481-83c1-4caf-b816-752ef4fb67af,Standart Residence Khotkhon,Bayangol,29,Sapporo,2026,4195205,,,20,0
+e43e6c61-47b5-4f2a-a259-6d0c7c007dec,Temuulel Khotkhon,Bayangol,5,3rd Microdistrict,2012,3725000,33333,10.74,35,17
+af1c1b3d-1349-4e7c-ad99-b3f0f087581a,Tomor Zamd Orgoo 142 Khotkhon,Bayangol,1,Railway Area,2023,4495509,35714,9.53,98,32
+0b62f9ec-4394-4eac-b0a2-24be4519b573,Tsagdaa 2 Khotkhon,Bayangol,26,Narny Khoroolol,2016,4633603,34063,8.82,18,10
+32631c93-9afe-4621-9617-72ef432fc68b,Tsoglog Khotkhon,Bayangol,28,Zaluuchuud,2014,3891205,31057,9.58,35,24
+e0bfebcb-0c12-4328-a358-6b1a34a66cef,Twin Apartment,Bayangol,19,Modny 2,2024,4306864,,,13,3
+00ea647d-9e9a-4420-8f09-93cd38f0e131,Twin Diamond Khotkhon,Bayangol,26,Narny Khoroolol,2026,4500000,,,16,3
+072cdce3-9150-4c47-b097-ada53d1641be,UB Palas,Bayangol,6,4th Microdistrict,2010,4017375,,,30,9
+549199eb-3ef4-47aa-a9fa-2b5e1e4b1b05,Uliral Khotkhon,Bayangol,1,West Crossroads,2026,4108108,,,17,4
+302919a2-7f9e-4772-891b-07b5e33bc033,Un 4 Zam Maxwell Residence Khotkhon,Bayangol,31,3rd Microdistrict,2008,3783784,32998,10.47,17,13
+32dd973f-6810-4b20-a09f-0a40fbb8c1d6,Vokzal Naranbulag Khotkhon,Bayangol,27,25th Pharmacy,2018,4272727,30385,8.53,23,16
+fba99f67-d45e-4a0d-9c68-28aa2ce0cf36,World Mongolia Tower,Bayangol,17,Modny 2,2022,4000000,,,16,2
+a1591bc0-4d1b-40b6-a50d-4743d98f9b4e,72 Khotkhon,Bayanzurkh,19,16th Microdistrict,2017,3099292,,,11,2
+c9c8c27b-6e3d-45f8-90a7-fd850bfc59a7,Admiral Apartment Khotkhon,Bayanzurkh,8,Botanik,2025,3805175,30169,9.51,30,13
+5a586e3d-587a-4aa7-b6e7-1f3115993db3,Aldar Apartment Khotkhon,Bayanzurkh,40,Sharkhad,2013,3695000,,,14,1
+11796a95-e5eb-44a7-9acc-6c08114fdc4c,Altan Orgoo Khotkhon,Bayanzurkh,18,Natur,2012,4333333,30000,8.31,33,12
+f3367f3d-68b1-46b7-b1d5-6b639cca8780,Aman Khur 2 Khotkhon,Bayanzurkh,42,East Crossroads,2019,4152326,,,16,7
+891d7c67-ddb5-4d30-9870-9a5b9987b81a,Aman Khuur 1 Khotkhon,Bayanzurkh,42,13th Microdistrict,2015,4330082,,,20,3
+4c3300ff-1245-44e5-b525-7873bd34e9fc,Aman Khuur Khotkhon,Bayanzurkh,42,East Crossroads,2012,4555556,,,29,6
+90c55681-2e1f-452a-ae15-2dde930d84e0,Amartuvshin Khotkhon,Bayanzurkh,43,Olympic,2016,4099201,32743,9.59,111,88
+8962d6ec-f9c6-41da-a9dd-90817a648edf,American Denj Khotkhon,Bayanzurkh,4,East Crossroads,2009,4000000,26594,7.98,25,16
+47d956ff-e902-4fbd-88f9-27e4e4fbea2c,Amerikan Denj 2 Khotkhon,Bayanzurkh,7,East Crossroads,2010,3700589,33333,10.81,11,17
+10bb9753-4de3-4317-956b-ba1b08d9d5a0,Amgalag Tsagdaa Khotkhon,Bayanzurkh,10,Botanik,2021,3500000,,,14,4
+459d3019-fb79-4756-a6e2-446299a1098e,Arvijikh Apartment Khotkhon,Bayanzurkh,22,Ulaankhuaran,2026,3497006,,,21,1
+adc87161-24cf-441b-a515-6f07761f00bd,Asahi Residence,Bayanzurkh,10,Botanik,2026,3797628,,,25,8
+9534dc90-b147-4772-89ec-fb23c2ff6218,Astra Khotkhon,Bayanzurkh,1,Sansar,2012,4901961,31327,7.67,17,12
+0ee4995f-c2e0-4970-b738-11927e77c414,Avtai Sain Khotkhon,Bayanzurkh,1,Sansar,2021,6358209,,,11,7
+4373fdbc-5c30-42bd-a36c-5714b2e79a90,Baga Tenger City,Bayanzurkh,11,ASEM Villa / Ikh Tenger,2023,8296460,,,51,7
+5e257881-72ef-480f-b6ca-571cd46fbeb4,Baga Tenger Siti Lakshiri Residence,Bayanzurkh,11,ASEM Villa / Ikh Tenger,2023,8333333,,,15,1
+f6bdb4c4-c2ec-4a05-911c-f7b1f53eeaf5,Baganat Khotkhon,Bayanzurkh,38,Botanik,2025,3800000,33333,10.53,75,31
+0c4fb651-6d68-4bf6-9782-c50265478342,Baganat Urgoo Khotkhon,Bayanzurkh,38,Botanik,2020,3949580,34211,10.39,57,31
+b4edbb3a-b3e4-4fe1-bf23-8d339733ceae,Batbekh Apartment,Bayanzurkh,31,Tsaiz 16,2026,3898733,,,14,1
+5798c0ca-5c4f-48df-ba70-73d19e5cbce6,Bayan Khuree Khotkhon,Bayanzurkh,14,Natur,2018,4542228,31761,8.39,26,16
+087f7b54-3114-4b00-95cf-969abbc83b3b,Bayanmongol Khoroolol,Bayanzurkh,26,Bayanmongol / Khoroo 26,2012,4611111,32895,8.56,179,117
+49b02641-bd99-400f-9386-ee75cafa3abc,Bayanzurkh Khotkhon,Bayanzurkh,39,Officers' Palace,2022,4000000,33810,10.14,31,12
+8194d0e6-74ad-4cf5-bb0d-20ac614b6de1,Bloom Apartment,Bayanzurkh,38,Botanik,2026,4004621,,,15,5
+c1e359e1-2e8a-48b4-a2dd-7ff1b0142667,Botanik Garden,Bayanzurkh,8,Botanik,2026,4200000,,,15,1
+431ae2b8-6238-4b3b-bf50-da99d386b025,Botanik Seven Wonders Khotkhon,Bayanzurkh,10,Botanik,2026,3424533,,,10,0
+8f65f0c7-b247-4e53-a5e7-29548701f6a5,Botanik Tsent Khotkhon,Bayanzurkh,8,Botanik,2022,3694127,33333,10.83,21,15
+7107de41-7d08-43f9-83fa-fab9f639d0b0,Buyant Od Khotkhon,Bayanzurkh,14,East Crossroads,2024,4473221,35714,9.58,24,19
+cfffa157-254e-4f6e-9a60-604558fe4f14,Central Garden,Bayanzurkh,3,Sansar,2026,7300000,45098,7.41,37,45
+8ff5a244-089d-4a5e-b94e-d486d72ce0f8,Chuhag 2 Khotkhon,Bayanzurkh,26,Narlag Urgoo,2020,5479936,37544,8.22,29,32
+e00ffcdc-e9ef-47a6-a4e3-fd18006026b9,Chuluun Ovoo Garden,Bayanzurkh,37,Chuluun Ovoo,2021,3597253,,,20,9
+08ea421f-edb6-478d-ac0a-9709aa268a6a,Chuluut Sky Villa,Bayanzurkh,11,Urgakh Naran,2025,7918919,,,34,5
+b6fd690a-e6cd-4f57-821e-97bba16bfaea,Consul Residence,Bayanzurkh,4,Sansar,2026,5900000,,,19,5
+94e09e39-2da3-4953-8c73-9ba3c338f7e9,Cozy Residence Khotkhon,Bayanzurkh,38,Botanik,2026,3535454,,,16,3
+9e7ee614-9c52-4fa5-a57a-cdd36d201639,Creative Apartment,Bayanzurkh,16,16th Microdistrict,2026,3792744,,,18,0
+aea66fb9-f2de-42b3-baad-41c53f58c177,Crystal Town,Bayanzurkh,36,Natur,2014,5000000,29148,7.0,78,37
+ee9ae324-045a-45fb-a6d8-7eaeb9e1910d,Delgerekh Apartment,Bayanzurkh,22,Ulaankhuaran,2025,4199187,32653,9.33,93,13
+f7920daf-6db1-4fe0-b34d-03f80cd11ffc,Devjikh Urgoo Khotkhon,Bayanzurkh,19,16th Microdistrict,2026,3733765,,,14,8
+39a96c76-7576-44fd-bdc3-1bb342d3e4ef,Dunjingarav Khotkhon,Bayanzurkh,36,Dunjingarav,2012,4782609,36182,9.08,75,58
+780a70c5-9925-48b1-8b9f-7d79a6bd6cac,Elizabeth Ivy Khotkhon,Bayanzurkh,26,Narlag Urgoo,2026,6801087,,,12,3
+ccfdf02b-5a45-4fcc-a01d-b09df4d0e2c5,Elizabeth Khotkhon,Bayanzurkh,26,Dunjingarav,2020,5525063,36667,7.96,90,47
+2fd6fb7f-ec12-4ab1-987d-7ede984db14a,Emerald Residence,Bayanzurkh,36,Olympic,2024,6360738,33333,6.29,110,25
+2f289c70-6d9d-487e-8ca3-9abbc82977f8,Encanto 1 Khotkhon,Bayanzurkh,26,Olympic,2015,6000000,37039,7.41,39,36
+91328739-f1e4-47f7-986c-9a5473bba2f9,Encanto 2 Khotkhon,Bayanzurkh,26,Dunjingarav,2019,6596943,37736,6.86,72,38
+e4917568-da40-4726-993d-067b63fd9886,Encanto Town,Bayanzurkh,26,Narlag Urgoo,2019,8000000,38806,5.82,53,45
+ad17f09b-cf91-405e-b899-3897bfadfe69,Encanto Town 3,Bayanzurkh,26,Dunjingarav,2023,8000000,,,27,5
+4f6387a5-f4d8-434f-8aa6-39e9a57707da,Enerel Khotkhon,Bayanzurkh,3,13th Microdistrict,2016,5010577,40345,9.66,23,20
+603295b7-b819-4cff-9d0a-40115c5f1914,Enkh Orgoo Khotkhon,Bayanzurkh,19,Sharkhad,2025,3836530,,,14,8
+003f5160-e5a4-444a-a75b-5d3e8b0d2563,Enkhiin Orgoo Khotkhon,Bayanzurkh,40,16th Microdistrict,2026,3940916,,,12,9
+c0f31463-80f0-4f3d-a81e-00ce7256a71d,Erdem Khotkhon,Bayanzurkh,2,Sansar,2016,3886842,32601,10.07,49,21
+0ab08ae9-36ca-4b30-9316-473153e91ca1,Erdeniin 108 Khotkhon,Bayanzurkh,3,Sansar,2017,4549104,33333,8.79,47,42
+58feef12-e4db-4c04-b021-ce8eda3311d1,Erkh Choloo Khotkhon,Bayanzurkh,42,Natur,2010,3760684,,,11,9
+59b90bf0-9920-4a2e-8f78-6f848607cec3,Evergreen Apartment,Bayanzurkh,37,Botanik,2026,3700000,,,35,2
+6e0101a6-b0e4-4641-b42b-6d2156273b62,Garden 16 Khotkhon,Bayanzurkh,16,16th Microdistrict,2023,3821913,29437,9.24,50,18
+341ee855-f5a0-49bf-a1bf-440eb0830e0e,Garden Residence,Bayanzurkh,38,Botanik,2022,3709677,,,35,8
+ed090141-ab2f-4382-9b9f-f01032e7fb8d,Garden Resident Khotkhon,Bayanzurkh,38,Botanik,2020,3763636,,,13,2
+48def086-03c7-4b83-b4eb-ee5fc9b9d71d,Gegeen Urgoo Khotkhon,Bayanzurkh,29,Sansar,2026,4210906,32720,9.32,33,16
+c3964d08-29d5-4eee-b820-7fa76daa87b4,Global Park,Bayanzurkh,26,Narlag Urgoo,2025,7516234,50000,7.98,32,29
+53d0bff0-a8f5-41db-8938-3951934f7a56,Golden Vill Khotkhon,Bayanzurkh,1,Sansar,2013,4507525,30000,7.99,40,17
+6c81809a-d111-48c3-9a11-10e27e94caa0,Golden Villas Khotkhon,Bayanzurkh,1,Sansar,2016,4705628,36508,9.31,20,15
+f1f028db-d649-40b8-b2e1-a3e7362099a9,Grand Residence Khotkhon,Bayanzurkh,13,Officers' Palace,2026,4376923,37311,10.23,22,12
+8fa46a6c-e5cd-459e-874d-f4206f7b6497,Green Apartment,Bayanzurkh,19,Sharkhad,2018,3776257,33333,10.59,62,40
+5f789547-d723-4e16-91d3-626a72520e84,Green Resort Khotkhon,Bayanzurkh,42,Officers' Palace,2015,4030702,,,12,8
+6f1c75e2-b798-4b8a-8e17-a91e663f9fda,Gumuda Plaza,Bayanzurkh,18,13th Microdistrict,2013,5500000,46127,10.06,35,30
+74420285-8936-46bd-ae10-0901953e9fbc,Happy Town,Bayanzurkh,5,Khaldvart,2016,3697884,29167,9.46,83,47
+5738ebf0-116c-4e2a-866d-a44dc5aa3fa5,Ikh Mandal Complex,Bayanzurkh,42,Officers' Palace,2024,4454545,,,24,7
+8bd505e9-8182-4cc6-a178-3d9c51bca4ad,Ikh Mongol Residence,Bayanzurkh,36,Bayanmongol / Khoroo 26,2013,5398413,39185,8.71,34,38
+f75216f6-62dd-4335-9761-844676f36b96,Ineemseglel Khotkhon,Bayanzurkh,5,Khaldvart,2020,3968919,,,10,5
+af6ed6b3-3a8c-46d4-ad36-ac748a434ff3,Jast Khotkhon,Bayanzurkh,14,Ulaankhuaran,2013,4195804,35370,10.12,17,20
+65ea22da-55e8-4683-99bc-4f6dc34edc5e,Javkhlant Urgoo Khotkhon,Bayanzurkh,37,Botanik,2027,4031905,,,10,0
+f51aceb7-5653-42cf-a1c6-6c7cff9bf509,Jukov Khotkhon,Bayanzurkh,41,East Crossroads,2015,3965517,35265,10.67,117,76
+53c7974d-fc72-4174-9363-48519f080a65,Jukov Tarvalin Khotkhon,Bayanzurkh,41,East Crossroads,2018,3809106,35294,11.12,32,17
+9ee356fe-9f28-4870-be00-db179f148dea,Jukov Tarvilan Khotkhon,Bayanzurkh,7,East Crossroads,2016,3927707,,,14,4
+00ac4e87-93f0-401f-8899-edf769002cfa,Juliet Khotkhon,Bayanzurkh,41,East Crossroads,2015,3670481,35199,11.51,34,24
+435717a9-c800-4301-b614-7b83796fa0e9,Kaidu City Khotkhon,Bayanzurkh,38,Botanik,2026,4198251,,,36,9
+8e166082-cafb-46dd-a83b-485d3190781d,Khaldvart Nart Khotkhon,Bayanzurkh,42,13th Microdistrict,2022,3731678,,,12,2
+ec51d0b3-1c63-4481-98b8-85a4bcda71fc,Khaldvart Residence,Bayanzurkh,14,13th Microdistrict,2024,4228679,34551,9.8,47,22
+1dd2590c-fe54-4668-9f30-3fbfa71d8715,Khaldvartad Mandakh Naran Khotkhon,Bayanzurkh,14,Khaldvart,2025,3573030,34233,11.5,30,10
+32c14f05-69d9-4da7-a1db-d9d4fa91a515,Khar Khorum Plaza,Bayanzurkh,15,13th Microdistrict,2026,6096774,44248,8.71,15,17
+3f3334dd-94b5-42e3-80b4-c2e6253ba2ae,Kharuul Altai Khotkhon,Bayanzurkh,8,Botanik,2015,3200000,32292,12.11,71,34
+3a4d3f43-6bbb-42e4-aeae-da3559174aab,Kherlen Apartment,Bayanzurkh,8,Botanik,2022,4447842,,,14,5
+3a1d97ad-4e39-4ddb-bdc4-5c3b3fb92c37,Khiimor 13 Khotkhon,Bayanzurkh,43,13th Microdistrict,2016,4553763,40541,10.68,16,15
+ae2b83d4-88be-40f3-b48d-f4fc1993ad9c,Khiliin Tenger Khotkhon,Bayanzurkh,38,Botanik,2026,3508501,29150,9.97,39,12
+8c599018-f0a9-404f-acb6-cff178aa5e93,Khoimor Orgoo Khotkhon,Bayanzurkh,10,Botanik,2026,3710303,,,14,3
+fa51ee28-e8b0-4f50-9af0-d0f2f6004466,Khorgo Khotkhon,Bayanzurkh,16,16th Microdistrict,2018,3784355,33333,10.57,23,20
+8163c48b-d7bc-4403-8014-e54b2a371b65,Khos Orgoo Khotkhon,Bayanzurkh,15,13th Microdistrict,2013,4574763,,,14,6
+8dcad44f-ca37-4788-b972-620643e09324,Khos Suvd Khotkhon,Bayanzurkh,40,Sharkhad,2024,3939394,,,11,3
+d15d59df-be44-4ea0-9a40-687286eff241,Khos Tsais Khotkhon,Bayanzurkh,22,Tsaiz 16,2017,3600950,31811,10.6,32,16
+c0bc2303-7aea-41b7-9567-d9290a3eec2b,Khurai Khotkhon,Bayanzurkh,13,Khaldvart,2025,5299946,,,24,3
+47b83765-a37a-4b04-8885-94c8a485fa8d,Khusliin Orgoo Khotkhon,Bayanzurkh,43,Natur,2013,3800000,,,25,9
+d944bf7a-1674-4ced-9893-9ab364900b9e,Khuul Sakhiulakh Khotkhon,Bayanzurkh,12,Botanik,2024,3600085,,,14,4
+03dab0dd-34c3-4317-b95d-bf4c4b2d62d2,Kingdom Khotkhon,Bayanzurkh,43,Natur,2013,4571151,,,10,8
+83adca4d-cab4-4390-aaca-d1b663a4ff21,Komfort Khotkhon,Bayanzurkh,39,Ulaankhuaran,2017,3650000,35480,11.66,63,32
+7a996be4-4879-478a-a72a-8ff7f56802dc,Konsul Residens Khotkhon,Bayanzurkh,7,KTMS,2015,3801370,40000,12.63,20,14
+ef49be79-ada3-4b19-bd3f-d1bd467a13dc,Lux16 Apartment,Bayanzurkh,19,Sharkhad,2024,3315815,,,20,6
+0a7344ec-18e6-4e22-9b83-394b49ec42e4,Mandakh Naran Khotkhon,Bayanzurkh,14,East Crossroads,2025,3950729,31169,9.47,50,25
+f7f7be48-ccbe-466c-ab5c-c66b63e83263,Mandala 360 Tower,Bayanzurkh,26,Dunjingarav,2024,9700000,56701,7.01,87,43
+416dc7c4-b651-453d-b816-fc6eb4c0de6e,Mandala 365,Bayanzurkh,26,Dunjingarav,2026,11605865,82831,8.56,64,36
+a02b6498-22d1-460c-86ab-1df83c8e174c,Mandala Town Khotkhon,Bayanzurkh,26,Olympic,2019,7030372,42857,7.32,65,53
+100bd331-5340-419e-b04a-f777dd33290e,Mellenum Plaza,Bayanzurkh,3,13th Microdistrict,2010,4737646,35556,9.01,53,43
+d30f1dee-9bf1-404f-b780-021f251a5b1b,Michid Altai Khotkhon,Bayanzurkh,25,13th Microdistrict,2015,4557292,33333,8.78,41,27
+d958a81c-b063-49f7-896e-fd9596308f75,Millennium Town,Bayanzurkh,19,Sharkhad,2026,4196860,,,17,0
+172ae4a4-9120-4ddf-a21c-4937ec108fc5,Mon L Standart Apartment Khotkhon,Bayanzurkh,31,Tsaiz 16,2026,3950420,,,14,2
+387a34e9-ce5e-4420-9cf6-de43a292e97a,Mongol Khotkhon,Bayanzurkh,40,16th Microdistrict,2014,3786827,32500,10.3,49,17
+eef30bde-9cb4-4bee-ae18-0d54d73cfa56,Morning Star Singapore Residence,Bayanzurkh,42,East Crossroads,2018,5322917,,,10,3
+291a9f05-ba38-4a1b-b04c-fceab472a69c,Nairamdal Tsogtsolbor Khotkhon,Bayanzurkh,13,Khaldvart,2026,3819036,32968,10.36,51,28
+ab5fd66c-998c-4103-b39c-964782256ce2,Naran Palas,Bayanzurkh,6,13th Microdistrict,2016,4323725,36585,10.15,67,49
+17a85f2a-6140-43af-bced-9c734112a42d,Narlag Apartment,Bayanzurkh,5,Khaldvart,2025,3792987,,,17,3
+d2dacbbe-facb-4d68-bcbf-99ab487b699c,Narlag Urgoo Khotkhon,Bayanzurkh,26,Narlag Urgoo,2016,5104656,34091,8.01,32,49
+74e3b6f2-e7d8-48fe-aad8-f76b035731c3,Nart 3 Khotkhon,Bayanzurkh,42,Officers' Palace,2021,3649635,,,23,8
+2f6a2a57-4fb0-4d04-b17a-3e1656aed3ef,Nart Khotkhon,Bayanzurkh,42,East Crossroads,2019,3735849,33032,10.61,41,23
+025b923a-0fd3-42ac-ac4e-adac3ced3332,Nart2 Khotkhon,Bayanzurkh,13,Officers' Palace,2020,3583062,,,13,8
+82a6ffc8-438a-4b02-b033-3665d33b342c,National Park Khotkhon,Bayanzurkh,26,Narlag Urgoo,2021,6096154,,,31,9
+c46d8d36-80ed-430b-b1a5-3e4e4e927a3d,Natur UB Tower,Bayanzurkh,43,13th Microdistrict,2017,4493945,42500,11.35,15,13
+ec5d4cf0-66e4-4882-b428-f0df72d16cfe,Natur Urban Tower,Bayanzurkh,43,13th Microdistrict,2025,7395833,51282,8.32,22,29
+a9fbdc7a-bad8-4152-95b3-bc4e0138b3d4,Naturt Plus Residence Khotkhon,Bayanzurkh,43,13th Microdistrict,2026,5799282,,,14,6
+47e22bb8-7fa0-4f60-9feb-104cc38b572e,Naturt UB Tower,Bayanzurkh,43,13th Microdistrict,2019,4875283,,,13,9
+a301ef70-8dfe-41f0-a01f-3e1d85cbe4cc,Ndp Apartment,Bayanzurkh,38,Botanik,2026,4037133,,,16,2
+0484ce48-2654-47c6-b981-87ead2fb7c49,New Life Garden Khotkhon,Bayanzurkh,37,16th Microdistrict,2026,4342070,31034,8.58,34,13
+84707215-aa02-469b-9d80-6aa857e2202e,New Life Khotkhon,Bayanzurkh,37,Amgalan,2025,4492630,32035,8.56,27,14
+e3976baa-c58e-4412-9ac5-70c0c048c31a,New Residence 2,Bayanzurkh,38,Botanik,2026,3863450,,,44,4
+c97ec917-7fe0-4d11-8caf-557674313239,New Town Khotkhon,Bayanzurkh,19,Sharkhad,2024,3633333,,,24,4
+c7c8d713-823b-4695-aa13-e758a1e1807a,Nisora Tower,Bayanzurkh,1,Sansar,2014,4452830,31022,8.36,18,18
+e25f8eb5-fdf7-41a9-8f5a-e640c40f9cad,Nogoon Togol Khotkhon,Bayanzurkh,25,13th Microdistrict,2014,4861457,33929,8.37,18,33
+a47bab37-b133-48c9-a762-437d44b264a6,Nomnoo Khotkhon,Bayanzurkh,25,13th Microdistrict,2016,4285555,34921,9.78,42,15
+e8137f49-f0f7-4dfb-a014-e28f2af65b1d,Officer Khoroolol,Bayanzurkh,16,Officers' Palace,2019,3804348,32500,10.25,93,27
+f9c11f51-234a-44a1-ab2f-3f6d64729eed,Ofitser Amgalan Khotkhon,Bayanzurkh,16,Officers' Palace,2014,3838280,,,11,6
+010eacf0-21cc-4de0-a5b4-03c865e610b5,Ogoomor Khotkhon,Bayanzurkh,42,Khaldvart,2019,3382353,29445,10.45,39,24
+ca031126-4e83-4334-8d24-acdc2e615392,Olymp Khotkhon,Bayanzurkh,26,Olympic,2017,5400000,34399,7.64,152,92
+78ceba48-ca35-44db-bd63-5e14a0696ab7,Olympic Village Khotkhon,Bayanzurkh,26,Dunjingarav,2014,5366075,36364,8.13,41,45
+a1c21693-99b2-42ed-95d9-7ded5e86978d,One Family Khotkhon,Bayanzurkh,41,East Crossroads,2022,4095479,37736,11.06,40,27
+09589f4f-5af1-4a99-af12-2313b9eed980,Orgoo 88 Khotkhon,Bayanzurkh,41,East Crossroads,2026,3907688,25927,7.96,24,10
+a8ade67f-2797-43b5-a2b2-ff122a2cf42b,Orgoo Khotkhon,Bayanzurkh,19,Tsaiz 16,2013,3968254,31169,9.43,21,11
+4df7b7a0-aa0b-46ae-9629-bdb419c0c60f,Ornokh Khotkhon,Bayanzurkh,37,Ulaankhuaran,2026,4029861,39922,11.89,78,42
+45693325-70b7-42ce-8c59-751c5cf8a4f2,Orshil Khotkhon,Bayanzurkh,7,East Crossroads,2018,5142857,39076,9.12,25,15
+39f18923-be9a-4353-9bf1-e0815e806ff7,Paradise Apartment Khotkhon,Bayanzurkh,13,Khaldvart,2018,3666667,,,11,2
+5fa37169-8a98-423f-b5a5-06e4f2596d42,Paradise Plaza,Bayanzurkh,26,Dunjingarav,2024,6000000,70000,14.0,22,13
+cd7925ac-6462-491d-b6aa-f079405309a4,Pares Central Park,Bayanzurkh,26,Olympic,2024,6980198,,,15,0
+9ad95893-4892-4321-aaa2-c3862a80dd99,Pares Central Residence,Bayanzurkh,26,Narlag Urgoo,2023,7140000,36327,6.11,24,14
+0117a0cf-50fa-4fe3-8a2c-e7da8e3a04ca,Park East Khotkhon,Bayanzurkh,26,Narlag Urgoo,2019,5737705,34273,7.17,30,10
+0a536ffe-e293-46c0-81df-be8c252fd2c3,Park View Khotkhon,Bayanzurkh,26,Olympic,2020,6407895,42857,8.03,77,48
+03a40bda-94be-4338-8e41-d59ce7c8c19f,Park Villa Khotkhon,Bayanzurkh,26,Dunjingarav,2020,6634146,38356,6.94,50,30
+1ea4e602-eec9-4c89-9de0-202a7f671489,Parkside Khotkhon,Bayanzurkh,26,Narlag Urgoo,2017,5596039,37594,8.06,60,39
+7ad6a2ce-1021-4aa7-884d-d88c7be23a11,Plus Residence,Bayanzurkh,43,Narlag Urgoo,2026,7411452,,,10,3
+1184de4b-479c-4029-8c75-8a51a9b19f84,River Castle,Bayanzurkh,3,East Crossroads,2025,6211031,49296,9.52,27,17
+1917b9c6-20de-4fe5-b645-6d293dcb15d1,Riverhill Town,Bayanzurkh,20,Gachuurt,2025,3117647,,,15,2
+15342de5-4ce5-4953-b950-c9a7b9116b72,Romeo Juletta Khotkhon,Bayanzurkh,41,East Crossroads,2017,3900801,,,20,5
+9a0b606d-309a-4f6c-ae18-c3c766b963a6,Royal Castle Khotkhon,Bayanzurkh,1,Sansar,2010,5416667,,,12,0
+713e8ff7-0ed1-4b0d-8570-bddaa1e49d6c,Sansar Garden,Bayanzurkh,3,Sansar,2024,8213642,50233,7.34,40,37
+e760ecd8-37ed-4831-8dc7-3d4bdf36a687,Santo Apartment,Bayanzurkh,26,Olympic,2020,5302840,41250,9.33,16,13
+301f7ce8-1543-49b9-9c71-d7b7d9e9bcd4,Santo Life Khotkhon,Bayanzurkh,26,Narlag Urgoo,2024,6995732,43889,7.53,45,39
+7c3ef426-7371-4e4d-8398-355a255b848d,Santo Smart Apartment Khotkhon,Bayanzurkh,26,Dunjingarav,2020,5378973,38261,8.54,23,20
+28b957e0-447c-4938-b219-143cb0f5c767,Santo Smart Khotkhon,Bayanzurkh,26,Dunjingarav,2020,5867971,37500,7.67,25,17
+3167fbbc-491c-4e8f-bdff-c025cc44e8df,Saruul Khoroolol,Bayanzurkh,36,Dunjingarav,2016,4883083,38095,9.36,128,49
+0ae80790-5292-45a2-92b9-e107f88da3d9,Saruul Tenger 1 Khotkhon,Bayanzurkh,16,16th Microdistrict,2011,3385619,,,17,3
+a73620bf-1428-43e6-9320-d739dc331fa3,Saruul Tenger Khotkhon,Bayanzurkh,16,16th Microdistrict,2012,3382353,30965,10.99,31,11
+bcc5c529-8571-457c-9b4f-7b980af66533,Selbe Apartment,Bayanzurkh,1,Sansar,2023,5349448,31579,7.08,48,25
+7e19833b-dc40-40ac-9091-f0e670523937,Selbe Khotkhon,Bayanzurkh,43,13th Microdistrict,2015,4197080,35921,10.27,42,42
+d2185f1b-dd1a-420c-9cc2-bd39ed41aa83,Sengur Gorkhi Khotkhon,Bayanzurkh,4,East Crossroads,2015,4202773,39874,11.39,25,12
+d5103873-df80-4db1-991c-5a5918ca0411,Serena Town,Bayanzurkh,37,Botanik,2023,3962598,,,12,6
+e4f8c9ef-b05e-48c7-9acb-715cd907d5c3,Serene Town,Bayanzurkh,37,Botanik,2023,3960436,38873,11.78,36,23
+4672c2b5-f6e2-4b96-bbab-d147f16bdf31,Shine Ail Khotkhon,Bayanzurkh,29,Sansar,2019,4121057,,,16,1
+5ff06a43-9171-457a-8ff3-b011641d9732,Shine Amgalan 3 Khotkhon,Bayanzurkh,38,Botanik,2021,3692412,33437,10.87,24,13
+cdc61c16-062b-4ed1-98b6-949a11cdb8cb,Shine Amgalan Khotkhon,Bayanzurkh,22,Amgalan,2024,3811765,30435,9.58,143,43
+dc179c22-8672-4758-a31a-2c1c10e69dce,Shine Dul,Bayanzurkh,43,Olympic,2019,4094545,,,11,3
+ee489d60-d69b-420b-bb18-a9b0ce776277,Shine Ger Khotkhon,Bayanzurkh,40,16th Microdistrict,2020,3878788,,,29,8
+50319bb9-871f-4b9e-8eab-fed29570fb74,Shine Mongol A Uils Khotkhon,Bayanzurkh,25,13th Microdistrict,2020,4833512,33871,8.41,27,15
+64a18808-cab3-4e21-82e4-59592b3256fc,Shine Sansar Khotkhon,Bayanzurkh,4,KTMS,2025,4200000,,,11,4
+61f17de3-4dca-4190-abb3-c7de7e304d9f,Shine Songolt Khotkhon,Bayanzurkh,38,Botanik,2025,4065226,,,18,8
+632eefa8-14ea-4a1b-9f04-a5479cae89f0,Shine Ue Khotkhon,Bayanzurkh,42,East Crossroads,2012,4137632,36627,10.62,45,23
+ea0a52d5-2f2f-4d55-832a-a4697d2e96f2,Shine Zuun Khotkhon,Bayanzurkh,18,13th Microdistrict,2014,4563433,30667,8.06,10,15
+953a4697-43e0-4344-81fb-c6bc4a8fb4b8,Shiro Tower,Bayanzurkh,3,Sansar,2027,5750000,39069,8.15,20,21
+284f2782-708e-47c2-9819-359335ba2a99,Singapur Residence,Bayanzurkh,42,East Crossroads,2017,5400790,,,10,3
+e13b98b6-b306-4fc8-a530-3a8e411cf47e,Skai Town Khotkhon,Bayanzurkh,13,Ulaankhuaran,2016,3516820,,,13,3
+5c535eb1-6901-4a02-b32c-71dbf0eabfae,Sky Residence,Bayanzurkh,22,Tsaiz 16,2023,3691727,32971,10.72,51,18
+d56c8315-1bf1-4aee-82c0-b9915e8ddd3f,Sky Residence 2 Khotkhon,Bayanzurkh,32,Sharkhad,2023,3571429,,,17,6
+67242d25-6fae-4a29-b081-a4341296cfc9,Sky Residence 3 Khotkhon,Bayanzurkh,16,16th Microdistrict,2023,3827322,,,20,7
+518aaa80-fa4f-4e8f-bb97-4d5a1c6f7692,Sky Town 2 Khotkhon,Bayanzurkh,13,Ulaankhuaran,2018,3698077,,,12,3
+632bd591-bfd7-4272-b2b7-650974c383e3,Skytown,Bayanzurkh,13,Ulaankhuaran,2017,3492424,,,24,9
+690cd32a-2309-4fad-af9c-93701f9611ee,Sumber Ord Khotkhon,Bayanzurkh,36,Olympic,2013,4394904,28971,7.91,43,10
+3a6e6ab2-a84e-413f-bf40-e950e39ce116,Sunday,Bayanzurkh,42,13th Microdistrict,2013,4899038,34678,8.49,35,24
+39fef0f4-095e-4a21-8931-e871b0d2afec,Sunjin Grand,Bayanzurkh,13,Ulaankhuaran,2010,3230769,32353,12.02,13,15
+1227a82e-ec82-4b2d-a2cf-39645264649c,Sunny Town,Bayanzurkh,26,Narlag Urgoo,2016,4908935,34620,8.46,34,30
+b51a786d-a49a-4c9d-bf73-81a6f8f8b41f,Sunrise Khotkhon,Bayanzurkh,26,Narlag Urgoo,2015,4815510,34722,8.65,35,17
+185a2eda-4c1c-4309-aa62-2a887f410202,Sunshine Village,Bayanzurkh,26,Narlag Urgoo,2018,5986033,36364,7.29,53,19
+b36c8782-2d28-47b8-9d6f-dc89ff9a1f14,Suvdan Sondor Khotkhon,Bayanzurkh,14,East Crossroads,2017,4571836,34783,9.13,48,31
+89776a75-5890-4547-beed-ba5eb3de6b47,Tenger Plaza,Bayanzurkh,39,Ulaankhuaran,2020,3604651,,,31,9
+66df671c-9775-4527-b145-1005d8b71dee,The Pares Khotkhon,Bayanzurkh,36,Olympic,2024,7300000,,,31,3
+281f9253-8ddb-49d8-a7a5-d30316ae67b2,Time Tower,Bayanzurkh,26,Olympic,2017,4961832,32836,7.94,77,43
+781adc26-8cf9-4e81-8fe2-6a06961a8ca0,Togol Khus Khotkhon,Bayanzurkh,22,Tsaiz 16,2010,3380952,,,18,3
+6b0ad4a0-7c7e-4d0d-baac-0a0b2e2a8c3a,Togs Apartment,Bayanzurkh,16,16th Microdistrict,2021,3841678,,,18,5
+d425057b-829d-4d60-b451-dabb002eecd1,Tokio Residence,Bayanzurkh,3,13th Microdistrict,2020,6458312,51107,9.5,24,16
+d80cfab3-317a-4154-a032-942d91796013,True L Khotkhon,Bayanzurkh,26,Dunjingarav,2015,5462370,36481,8.01,22,32
+2322358a-de67-4242-8562-d5b05e445b65,Tsagaan Khuaran Khotkhon,Bayanzurkh,14,13th Microdistrict,2021,4168870,36074,10.38,162,74
+d5d7c056-3e90-4905-b64b-770aba7095d0,Tsagaan Khuaran Khotkhon,Bayanzurkh,42,Officers' Palace,2021,4181081,,,12,7
+d14cfabc-0d0e-4b1b-887f-cead2443e739,Tsagdaa Amgalan Khotkhon,Bayanzurkh,10,Botanik,2022,3222100,,,36,8
+1389c1a5-defe-41f3-b625-ceb621b5f744,Tsagdaagiin Khotkhon,Bayanzurkh,30,Sansar,2018,3500000,31141,10.68,37,14
+4aa0c244-cb29-450f-8bca-e80ef3b46ff0,Tsaiz 16 Saruul Tenger 2 Khotkhon,Bayanzurkh,19,Tsaiz 16,2013,3416680,31315,11.0,47,20
+63c40965-32ac-4c43-b228-d830c6a5b56d,Tsaiz 72R Khotkhon,Bayanzurkh,40,Tsaiz 16,2008,3500000,32609,11.18,28,11
+3adc5c7c-3d82-48a9-b3ae-b2fb610073aa,Tulga Khotkhon,Bayanzurkh,30,Sansar,2020,2632956,,,12,4
+d50d2bda-0888-452a-aeef-cd1d279cf150,Tumen Amgalan Khotkhon,Bayanzurkh,12,Botanik,2026,3683168,,,20,7
+b98a5eec-1713-4066-98cc-5ba78329da62,Tumen Nast Khotkhon,Bayanzurkh,42,East Crossroads,2014,3799020,35427,11.19,33,10
+d57e1b33-0f4b-4426-94c1-c65910eb3f0d,Ulaan Khuaran Creative Apartment,Bayanzurkh,16,Amgalan,2026,3789246,,,11,1
+71adccc4-f69f-4be6-9879-e7f027e52e1f,Ulaankhuaran GR Khotkhon,Bayanzurkh,39,Ulaankhuaran,2018,3813109,,,10,5
+b4c96a35-9122-4dfc-9c08-f27d8af0d487,Urankhan Apartment,Bayanzurkh,37,16th Microdistrict,2026,3547767,,,39,5
+70b9e3fe-c62e-4394-a25f-f42495df927d,Urgakh Naran Khotkhon,Bayanzurkh,11,Urgakh Naran,2016,2455357,,,18,5
+1e4520f0-cfcd-4430-b38a-b4fad4a4e656,Wells Residence,Bayanzurkh,26,Dunjingarav,2025,7833333,,,20,7
+332d47b7-3099-4655-a9a6-388be26a8df8,White Hill Apartment,Bayanzurkh,30,KTMS,2024,4479283,,,19,8
+94a19da7-b8e9-4b14-8268-3eba58f52b46,X Apartment,Bayanzurkh,39,Ulaankhuaran,2018,3699789,36111,11.71,39,13
+af81acda-f16c-4d26-b158-7e4af7f41efe,Zuun Khuree Khotkhon,Bayanzurkh,14,Natur,2015,4643810,37879,9.79,33,25
+d056b780-c5d7-42c4-b097-f05765ed8842,Avenue Residence,Chingeltei,2,Bumbugur Trade District,2024,7017544,42906,7.34,31,52
+2aa9f8a5-d784-484f-bef1-a8958e83e97e,Bayanburdiin Burd Khotkhon,Chingeltei,9,Bayanburd,2026,4718417,33632,8.55,27,11
+a8d182aa-f499-4374-b024-d0319b58f02b,Burd Khotkhon,Chingeltei,9,Bayanburd,2026,4533545,,,16,7
+e422386a-9125-4c79-87ab-ffd36cdcec04,Capital Center,Chingeltei,3,Naiman Sharga,2016,5997474,,,10,3
+84e857e0-e987-4233-9c52-b61861c32c9e,City View Khotkhon,Chingeltei,10,Denjiin 1000,2026,3936842,34091,10.39,73,27
+6099ec1d-0174-486e-b008-8cbb81d0ba18,Dolgoon Gerel Apartment,Chingeltei,6,Bayanburd,2020,5084919,37879,8.94,38,31
+aef2c824-20a0-4e06-9619-63c0722b5639,Gandirs Khotkhon,Chingeltei,1,State Department Store,2010,7767784,,,11,9
+af378268-139c-42fc-92a4-6efc99b22ed3,Khuree Khotkhon,Chingeltei,3,Naiman Sharga,2008,5202020,40244,9.28,31,15
+5ec7f11e-b911-4074-846e-86fd5ea25058,Max Tower,Chingeltei,4,Urt Tsagaan,2010,6406250,38333,7.18,39,53
+290aed44-7d92-4781-8065-491aa3feaaba,Osokh Denj Khotkhon,Chingeltei,9,Denjiin 1000,2026,4078954,,,28,7
+7dc6633a-eec9-45bd-92c9-82dd479d98fc,Peace Tower,Chingeltei,3,Naiman Sharga,2004,6371681,41584,7.83,47,59
+12741217-788a-47c5-ace4-88632ba9a249,San Apartment,Chingeltei,6,Bayanburd,2022,6000000,36622,7.32,27,14
+78eaca70-d13b-473f-82ed-94e58cfad853,Shinechlel Khotkhon,Chingeltei,10,Denjiin 1000,2023,3657901,,,42,6
+32c8b498-b7e3-4597-949a-11baa256b444,Yalalt Plaza,Chingeltei,5,Bumbugur Trade District,2002,5059223,37500,8.89,10,22
+900859ae-91dd-40cd-acc4-f97a92b5c043,Academy 1 Khotkhon,Khan-Uul,18,Hunnu & Central Stadium,2019,7732143,40973,6.36,44,28
+729c8d5a-0755-4731-814d-4fe345217a3f,Academy 2 Khotkhon,Khan-Uul,18,Hunnu & Central Stadium,2021,8404204,43636,6.23,42,29
+ecffec1d-df7c-4834-8474-7e73b5927b62,Academy Khotkhon,Khan-Uul,18,Hunnu & Central Stadium,2021,7483430,40271,6.46,51,21
+2f2646a8-a5ba-414b-84aa-095fa66cbad1,Active Garden,Khan-Uul,8,Buyant-Ukhaa,2025,4699070,32187,8.22,91,36
+599cdeb2-e170-413b-bbe1-9d0a40e9d2c9,Aero Town,Khan-Uul,25,Buyant-Ukhaa,2021,3076903,,,14,0
+f89d1a10-6949-4e4b-9712-c2a84a19ecb0,Aero Town,Khan-Uul,16,Nisekh,2020,3089179,,,18,1
+d21374f0-2d01-4678-9dbf-cc2374ca2a65,Agarta Khotkhon,Khan-Uul,23,Yaarmag,2026,3897680,28709,8.84,82,30
+ea2cd16e-b66c-41b3-aaef-4821c693fa23,Agnista Khotkhon,Khan-Uul,17,Hunnu & Central Stadium,2017,4502683,,,15,9
+4402406e-bfb3-4ff1-b959-d182cf0ccfe2,Akadem Khotkhon,Khan-Uul,17,Hunnu & Central Stadium,2016,6970588,,,11,3
+16e49ad0-c353-4f6f-887a-bffaf33e0b88,Akoya Residence,Khan-Uul,18,Hunnu & Central Stadium,2025,8000000,51971,7.8,97,21
+b94ae1f1-88dc-4f9c-b72f-dcd00ce410ad,Alpha Zone Khotkhon,Khan-Uul,15,120 Myangat,2025,10000000,61003,7.32,43,55
+1d070dce-f78d-46ec-b0f3-e0c8721d03f8,Altanbogd Khotkhon,Khan-Uul,22,Zaisan,2023,4442211,,,17,3
+52960409-8741-42b4-b59f-0878f3126f67,Altargana Khotkhon,Khan-Uul,3,Misheel Expo,2022,5336246,28462,6.4,14,17
+7638c667-c9e0-41b7-8916-cd03e20c5356,Anar Khotkhon,Khan-Uul,25,Nisekh,2015,2908558,,,25,4
+9b176cee-45fb-4f75-a6d0-0d8ecfca2ef3,Aqua Garden Khotkhon,Khan-Uul,15,Hunnu & Central Stadium,2026,6799637,,,30,1
+413cc3fa-374e-49ca-acef-9578a865845d,Arigun Tower,Khan-Uul,3,Misheel Expo,2026,5800000,,,22,0
+10a9efef-4508-47c6-8855-e4857ccbe585,Artsat 1 Apartment,Khan-Uul,24,Yaarmag,2021,4300000,,,14,0
+061bb8ec-43ae-41b0-a56b-23bd9553b354,Artsat 2 Apartment Khotkhon,Khan-Uul,23,Yaarmag,2023,3500000,26667,9.14,56,27
+4a1f6ddc-0fa1-439a-bfa1-b656e7be2a9e,Artsat Luxury Khotkhon,Khan-Uul,23,Yaarmag,2023,3634615,,,23,5
+453b0544-9c2a-4fc3-a3fa-7126ab8d33eb,Artsat Town Khotkhon,Khan-Uul,23,Yaarmag,2022,3483333,27120,9.34,22,10
+9df96303-f772-4d76-8881-7f0305649bd7,Artsat Urgoo Khotkhon,Khan-Uul,23,Yaarmag,2024,3412008,27027,9.51,36,15
+40e7c86e-da2b-4b1a-9359-d8a1dddcd1db,Arvai Villa,Khan-Uul,23,Yaarmag,2025,3333333,25413,9.15,180,57
+78fd5112-3187-4336-bfdd-1547f4841477,Astra Villa,Khan-Uul,11,Zaisan,2020,3811235,31751,10.0,26,12
+41b9c2d1-d261-46ee-996b-7abd0f090b0d,Aurug Garden,Khan-Uul,8,Yaarmag,2026,3801399,,,72,6
+bf1c75bb-4ea8-4f7d-b4bd-6ab84835ef25,Aurug View Khotkhon,Khan-Uul,23,Yaarmag,2026,3800000,,,17,2
+cf855a75-85a3-4368-9b56-a3a5d3c494ae,Badrakh Khotkhon,Khan-Uul,2,19th Microdistrict,2025,5520930,37926,8.24,58,20
+04b55733-11d1-489c-945a-735a82cc3fcf,Bella Vista,Khan-Uul,11,Zaisan,2015,12224355,54140,5.31,50,25
+c247d2c0-cd83-4a39-9c4f-f8c16a707e6b,Bella Vista Town,Khan-Uul,11,Zaisan,2017,7930302,,,14,0
+d9e3837d-5088-4f54-ab8d-664ceb47c7aa,Belmonte Khotkhon,Khan-Uul,24,Yaarmag,2026,5500000,37391,8.16,116,19
+ada6ffe5-a9d8-4cdb-9c57-d3c96a953726,Belmonte Residence 4 Khotkhon,Khan-Uul,24,Viva City,2024,5200000,,,15,3
+bb4cf1dd-3c5e-4c6a-adc7-19169a02943e,Blue Sky Khotkhon,Khan-Uul,11,Zaisan,2015,3658974,,,14,9
+8939b084-b6d1-4f33-a467-b04dd0575d0c,Bogd Khan Residence,Khan-Uul,23,Yaarmag,2026,3750000,,,61,0
+8bfd7b81-cb3e-41c4-a0af-a21b6a90e421,Bogd Villa,Khan-Uul,24,Viva City,2021,4075865,30357,8.94,88,45
+70123e1a-dcae-4a3b-b02a-9e81409abaec,Bogd Vista,Khan-Uul,24,Viva City,2026,4603298,33333,8.69,34,17
+90489afe-4618-4846-9d00-de9ee0707743,Buddha Vista,Khan-Uul,11,Zaisan,2015,7000000,49385,8.47,31,32
+bf1edc4a-7adb-48b6-8724-f30513ec6f67,Buti Town,Khan-Uul,15,Hunnu & Central Stadium,2022,6300000,43820,8.35,66,44
+77cbd187-9118-4c68-8682-bcd23fefe37d,Buyant Garden,Khan-Uul,23,Yaarmag,2024,4503078,,,55,4
+7de01410-e617-42e6-bb1d-54aee87155de,Buyant Khotkhon,Khan-Uul,11,Zaisan,2026,4400000,31579,8.61,153,27
+dff56a8d-75cd-4371-a624-813d108b2bf6,Buyant Ukhaa 1 Khotkhon,Khan-Uul,25,Nisekh,2014,2983627,28000,11.26,98,42
+91591b80-865d-4cd5-b288-673fe3d8a078,Buyant Ukhaa 2 Khotkhon,Khan-Uul,21,Buyant-Ukhaa,2018,3126954,26407,10.13,67,25
+b56be04c-52e1-49dd-a09e-8f1fc6ff1df8,Buyant Ukhaa Apartment,Khan-Uul,21,Buyant-Ukhaa,2024,3333333,27143,9.77,95,27
+d56757e8-f929-45d7-9872-243c8df3a202,Buyant Urgoo Khotkhon,Khan-Uul,25,Nisekh,2026,3433149,,,77,2
+c93b5f29-28f3-46b2-a567-6a8867efc716,Casa Da Vinci House,Khan-Uul,23,Yaarmag,2025,9800000,,,11,5
+8b2babc1-c650-4b40-ad44-712c95b46a27,Cedar City,Khan-Uul,23,Yaarmag,2025,4299986,29976,8.37,96,12
+a4e335ae-8c1f-401d-a8b1-869d5dd1f6e7,City Palace,Khan-Uul,4,Viva City,2024,4002091,33130,9.93,60,24
+aa85dbcc-223d-4303-89f0-bdde9f27e2a2,Cozy Apartment,Khan-Uul,3,Misheel Expo,2023,5773585,37910,7.88,25,20
+936b2fc6-2517-41ad-8c41-6c6518d70c0e,Deedsyn Urgoo Khotkhon,Khan-Uul,4,Viva City,2023,3849754,30495,9.51,34,18
+43bea871-fda9-4ccb-b33e-a8c205ccbff4,Delger Khotkhon,Khan-Uul,3,Misheel Expo,2018,3947368,,,11,6
+30bb501a-984e-46cf-8d57-c697ad243b1e,Delgerekh Khotkhon,Khan-Uul,3,Viva City,2020,3358613,27300,9.75,30,12
+5ccd279f-ed10-4b90-9d14-378fc7b770a0,Dol Khotkhon,Khan-Uul,19,Misheel Expo,2017,4252671,33333,9.41,36,13
+1f01210a-17af-4830-8139-36afdd9dcf9c,Dorvon Berkh Khotkhon,Khan-Uul,25,Buyant-Ukhaa,2019,3071080,29268,11.44,16,11
+be8a6a9e-185e-4eb8-95d3-9d0fc1e6178e,Dream Plaza,Khan-Uul,24,Viva City,2022,5000000,,,11,4
+959c4a8d-aa7e-43e7-bc67-cfa752722ed5,Elegance Khotkhon,Khan-Uul,16,Nisekh,2025,2819444,,,20,8
+b15bc9f3-cc8e-4bf7-b125-51906acddc0a,Energy Luxury Khotkhon,Khan-Uul,24,Yaarmag,2026,4500000,,,15,1
+f8170fd7-83c5-4ed5-8270-423dd5376574,Energy Luxury Residence,Khan-Uul,23,Yaarmag,2026,4499567,,,33,6
+82bf37b7-a953-49df-8dba-3e4a084b3f44,Enkh Togol Khotkhon,Khan-Uul,23,Yaarmag,2025,3500000,26087,8.94,35,12
+f2d6bfb1-84bf-4352-bfe0-597f8205af2f,Enkhjin Khotkhon,Khan-Uul,11,Zaisan,2018,3603153,30005,9.99,109,64
+acd67633-9406-4f76-b8fa-6adfd504c1c4,Enkhtaiwan Khotkhon,Khan-Uul,1,Hunnu & Central Stadium,2017,7251813,39737,6.58,24,20
+7116ee38-a728-4a1d-851d-85ea53bc162c,Erchim Khotkhon,Khan-Uul,3,British School Area,2016,3400000,,,13,7
+a2f63ee2-14a1-481e-b90d-61909792b531,Erel Khotkhon,Khan-Uul,1,Hunnu & Central Stadium,2005,5172414,,,22,7
+b827cf6f-7fa1-4e97-ab0d-92ada4a0283d,Euro Town Khotkhon,Khan-Uul,21,Buyant-Ukhaa,2025,3309505,,,33,0
+34e071f7-7071-45d6-bee2-f46c88a7ecdc,Evel Apartment,Khan-Uul,21,Buyant-Ukhaa,2025,3290418,30000,10.94,56,11
+de486885-9bfe-4226-b900-8af35a6da236,F.I.One Khotkhon,Khan-Uul,11,Zaisan,2026,5400000,41118,9.14,65,26
+24e8b6a4-326a-48d0-9f17-bfa8562e4731,Family Garden,Khan-Uul,4,Yaarmag,2027,4400000,,,17,3
+fd6801fe-e471-404f-a7c5-d182a409271b,Family Residence,Khan-Uul,25,Nisekh,2026,3205404,,,46,2
+75e22130-8e94-4990-ba2f-4fce6b5c22f9,Femida Town,Khan-Uul,21,Buyant-Ukhaa,2025,3500000,,,11,4
+d580eb8d-5a2c-4e38-a7ea-a0be484f101f,Fi One Residence,Khan-Uul,11,Zaisan,2026,5400000,37849,8.41,39,16
+dc3df2df-faf0-4b8e-b28e-b4d605a12bdc,French Town,Khan-Uul,23,Yaarmag,2026,5500000,,,10,3
+5b41ab5d-9377-4730-9b0b-3538a944cd59,Galaxy Tower,Khan-Uul,15,Hunnu & Central Stadium,2015,11770335,59240,6.04,10,10
+338220c9-d730-4a11-9d91-f8b85072a611,Garden City 2 Khotkhon,Khan-Uul,23,Yaarmag,2023,4816901,36337,9.05,17,10
+cf624552-e5a2-465d-80dc-e5573f76af4f,Garden City Khotkhon,Khan-Uul,23,Yaarmag,2020,5297289,35344,8.01,50,42
+d9ec532d-f03c-4c59-90ec-eb7a38dc3771,Garden Hill Khotkhon,Khan-Uul,21,Buyant-Ukhaa,2025,3193188,,,26,4
+e5856e72-8172-4d83-bb94-af5adc8579a3,Garden Villa Khotkhon,Khan-Uul,6,Yaarmag,2021,3581088,29174,9.78,40,22
+93e842dc-56cc-4d52-8b06-12802b32f541,Gegee Villa Khotkhon,Khan-Uul,14,,2025,4269811,,,12,4
+669ce537-071b-4164-bb70-154ab9ca349e,Gegeenten,Khan-Uul,18,Hunnu & Central Stadium,2015,6394245,43231,8.11,39,28
+1d0c3979-8b01-418d-a67c-849231469483,Gerege Villa Khotkhon,Khan-Uul,11,Zaisan,2020,5000000,,,27,5
+d0fb3af2-1a18-466c-8c2c-dbe75b912e4d,Gerelt Khotkhon,Khan-Uul,11,Zaisan,2013,5529305,,,13,2
+c39e9cc2-4bd9-4b92-929a-459510a63ee4,Gerelt Urgoo Khotkhon,Khan-Uul,3,Misheel Expo,2019,3852901,35000,10.9,34,13
+093de9b1-ad8c-41e3-a1e6-27c747fd6b9c,Gerlug Vista Khotkhon,Khan-Uul,18,120 Myangat,2023,11927103,58411,5.88,46,81
+3f72a7b2-9e00-4477-8665-c5a7fa8353d7,Global Garden,Khan-Uul,24,Viva City,2025,4049954,30588,9.06,30,10
+9bcac611-004e-4adc-8502-7fc3b9d6e198,Global Garden 3 Khotkhon,Khan-Uul,24,Viva City,2026,4136727,,,34,7
+9a043f2b-1a9b-4c11-af8d-bdd92952265a,Global Town,Khan-Uul,15,Hunnu & Central Stadium,2024,8514635,53846,7.59,87,61
+fc73c3fe-26d0-44ed-9ebe-2d9e15bfa722,Global Vista,Khan-Uul,8,Yaarmag,2027,3600000,,,27,0
+6931974e-16ba-42a9-ba75-527ae1e5c773,Gobi Avenue Residence,Khan-Uul,3,Misheel Expo,2026,4390000,,,13,1
+a87b4bf4-881a-4457-835e-7859a6bb5e3d,Golden Buddha,Khan-Uul,11,Zaisan,2021,5600000,40506,8.68,115,31
+a0c51793-b8b8-4402-a700-359337c9e384,Golden Buddha Khotkhon,Khan-Uul,11,Zaisan,2019,5700000,40000,8.42,56,17
+b1300000-0000-4000-8000-000000000002,Golden Villa,Khan-Uul,11,Zaisan,2015,3909313,31226,9.59,26,12
+ff09a544-ba5e-4be2-95f3-745dafec20bd,Green Art Khotkhon,Khan-Uul,23,Yaarmag,2022,3450855,35366,12.3,44,23
+ee7a3a96-1c3c-41fd-a88b-49d62d4b7bc8,Green Garden Khotkhon,Khan-Uul,23,Yaarmag,2025,4422000,33164,9.0,35,16
+59b5a482-6c3d-47d2-b7ba-a8287ccaa703,Green House Khotkhon,Khan-Uul,19,120 Myangat,2014,4224468,35714,10.14,24,14
+24665cf3-9585-46d9-a252-88022864e408,Gumuda Garden,Khan-Uul,23,Yaarmag,2025,3737601,27451,8.81,108,29
+809aa4aa-f4df-4738-9252-08d29e25ce30,Gurvan Orgil Khotkhon,Khan-Uul,17,Hunnu & Central Stadium,2014,4845447,33784,8.37,39,37
+666a1cbc-e331-494c-ab89-323f19a2d3f0,Happy Residence,Khan-Uul,23,Viva City,2024,4974290,30769,7.42,58,31
+2a8ecbd2-592e-4bbe-807b-9039d103c702,Happy Village Khotkhon,Khan-Uul,5,Yaarmag,2025,3770504,,,24,8
+aed816f7-cebf-479a-9123-080b4034fc82,Huleg Residence,Khan-Uul,23,Yaarmag,2026,3478953,29915,10.32,70,15
+e39b6cf4-a515-4641-852a-6e43b73e2102,Hunnu 2222,Khan-Uul,18,Hunnu & Central Stadium,2021,8300000,44330,6.41,393,149
+ae7f1711-8b5b-4adf-a682-5d314be77aee,Hunnu Khotkhon,Khan-Uul,11,Zaisan,2026,5970755,42857,8.61,46,17
+e5e6dc16-fc75-429b-8f20-5d67c2905c1d,Hunnu Plus,Khan-Uul,18,Hunnu & Central Stadium,2023,9650000,,,49,7
+8266126b-29a4-4fc2-bcfb-24a241572ed9,Hunnu Villa Khotkhon,Khan-Uul,24,Viva City,2020,4000000,32346,9.7,77,46
+6464769c-ee32-439d-bcdf-30e7a0b7cf93,IC Town,Khan-Uul,8,Yaarmag,2026,3487941,29478,10.14,113,11
+1e83a7ff-cc0b-4438-af14-9d7b69500657,Ireedui Khotkhon,Khan-Uul,3,Viva City,2016,2818991,,,23,4
+d658e328-b9af-4f9b-87d4-f2d8cfd14398,Ireeduin Bileg Khotkhon,Khan-Uul,23,Yaarmag,2024,3500000,27415,9.4,20,10
+db1f3a36-e01e-47a1-8a5a-4e78ac1e53e1,Iris Residence,Khan-Uul,23,Yaarmag,2023,4165296,,,19,4
+b51c5fcd-ad69-4de8-b88e-4d1606a8f2c2,Isan Luxury Residence Khaus Khotkhon,Khan-Uul,11,Zaisan,2026,6170578,,,10,0
+016008ad-8883-462b-bbcf-048a63d16b6d,Isangiin Royal Green Villa Khotkhon,Khan-Uul,22,Zaisan,2011,4112554,,,31,6
+6c14b086-a558-40ec-b320-fae3ee6eb9ea,Iveel Khotkhon,Khan-Uul,20,19th Microdistrict,2015,4661963,33710,8.68,16,16
+815cbe1b-3d90-4dba-b597-60e8ba991315,Ivy Residence,Khan-Uul,23,Yaarmag,2026,4500000,,,30,1
+feaca3f7-9829-4fca-a11f-e69337cf880e,Ivy Residence,Khan-Uul,23,Yaarmag,2026,4603950,,,12,0
+9de410ec-e320-4440-8032-52bebb7a401a,Japan Town,Khan-Uul,18,Hunnu & Central Stadium,2015,8964286,42306,5.66,87,57
+d758012e-2327-4a30-a83a-83958a6c84d2,Japan Town C2 Khotkhon,Khan-Uul,18,Hunnu & Central Stadium,2012,8635133,42857,5.96,19,17
+3d1bde0d-0539-4cee-8b18-f6c0311dd6e3,Jardin Residence,Khan-Uul,11,Zaisan,2018,5972359,33898,6.81,111,45
+426b35f1-6611-45d5-97fb-257ee7762655,Jargalan Khotkhon,Khan-Uul,15,Hunnu & Central Stadium,2007,4179894,,,10,4
+152d8760-b5ce-4b2f-b608-8c0655725066,Jargalant Khotkhon,Khan-Uul,15,Hunnu & Central Stadium,2004,4641122,37879,9.79,18,16
+51ddfe9e-d5af-4399-87ac-0185100fb106,Jargalant Villa Khotkhon,Khan-Uul,8,New Yaarmag,2026,4668282,,,14,0
+395de6e1-9d8b-4b8d-91cc-588cd920ef52,KH Apartment,Khan-Uul,15,Hunnu & Central Stadium,2016,6285451,41000,7.83,59,45
+d796ca5c-9753-493b-a237-3eb6a6f910d1,Khan Hills 2 Khotkhon,Khan-Uul,17,Zaisan,2026,7558621,,,39,0
+c5edc837-2d22-4fab-ade7-18b8b9100c9a,Khan Hills Khotkhon,Khan-Uul,17,Hunnu & Central Stadium,2018,6586826,35714,6.51,76,13
+40fc2b12-b4cf-44b0-8ca3-743427aeb86d,Khan Togol Khotkhon,Khan-Uul,23,Yaarmag,2024,8489536,,,10,6
+cd8b638d-f772-41f4-8dde-e3b9fca9135c,Khanbogd Residence,Khan-Uul,24,Viva City,2019,3353056,26449,9.47,118,81
+73569f5e-6dd7-4f4e-8306-1255f1b7ebda,Khangard City,Khan-Uul,23,Yaarmag,2022,3457572,27070,9.4,17,20
+e575b899-86d1-425a-8f75-c0fbfdcb3c0b,Khangard City 1,Khan-Uul,23,Yaarmag,2022,3508499,27273,9.33,16,17
+ae689109-0a92-41cd-9d84-eb7b5d256080,Khangard City 2,Khan-Uul,23,Yaarmag,2022,3366454,27273,9.72,52,25
+01413498-d120-48b5-9213-92e0eb0ccee9,Khansville Khotkhon,Khan-Uul,15,Hunnu & Central Stadium,2014,5215124,36000,8.28,79,39
+5e4f67d0-ebf0-43c2-a5c6-63663613abab,Khanuul Tower,Khan-Uul,2,19th Microdistrict,2014,4957367,37500,9.08,653,317
+b2107786-d188-4117-8d61-8740400064be,Khongor Apartment,Khan-Uul,3,Misheel Expo,2022,4809160,,,17,9
+90ce2751-bd50-4d49-8497-f31c37e009eb,Khos Dal Khotkhon,Khan-Uul,3,Misheel Expo,2023,5485412,38083,8.33,24,12
+df9c106a-43ad-4bd5-848f-3ee1f04659ea,Khos Urgoo 2 Khotkhon,Khan-Uul,3,19th Microdistrict,2016,4046763,,,15,6
+8f4f5481-2628-400d-8c5e-dac037c16ac2,Khulegt Korea Town,Khan-Uul,23,Yaarmag,2026,4705127,,,13,0
+c1745086-1ab9-494a-915d-cde211e6a55a,Khulegt Korean Town,Khan-Uul,8,New Yaarmag,2026,4750000,,,48,4
+af05e607-114a-42b3-a42f-0a1fc6fe9573,Khulegt Villa Khotkhon,Khan-Uul,8,New Yaarmag,2026,4600000,,,25,0
+c18ad5c2-7834-4149-b0ee-547566321af4,Khungiin Khotkhon,Khan-Uul,11,Zaisan,2014,4431245,,,14,6
+07ece911-fafd-46da-a850-a1c35c63336b,Khunnu 2 Khotkhon,Khan-Uul,18,Hunnu & Central Stadium,2023,8526063,47273,6.65,14,13
+da3ce1c9-90d8-4532-bc35-23d472a4e209,Khunnu 22,Khan-Uul,18,Hunnu & Central Stadium,2017,8036458,,,10,7
+900dee75-cfa9-4f62-9bcd-1a183735cd3c,Khunnu Plus Khotkhon,Khan-Uul,18,Hunnu & Central Stadium,2022,9549856,,,16,5
+2b2c8b57-0244-4b68-8d3d-f4a82faf4078,Khunnu2222 3 Eelj Khotkhon,Khan-Uul,18,Hunnu & Central Stadium,2022,8408408,43352,6.19,25,14
+60e98278-468a-4ec5-84d3-9ddac925eebc,Khurd Rapid Khotkhon,Khan-Uul,15,Hunnu & Central Stadium,2013,5587202,38702,8.31,50,50
+91c420d9-5d7e-4c3d-994e-01a5bac55000,Khursh Zaan Khotkhon,Khan-Uul,20,Misheel Expo,2016,3833049,35462,11.1,51,14
+aa4e565d-ac7b-437e-8e40-0afd958f2c8f,Khusliin Togol Khotkhon,Khan-Uul,24,Viva City,2026,5585840,,,69,1
+1c47ddd2-4e32-4452-b508-42d0aa5aca18,Khuushiin Am Khusliin Togol Khotkhon,Khan-Uul,24,Viva City,2026,5600000,,,16,0
+1f86dc71-d414-493a-889e-0dc976e8dbf4,Khuushiin Amand Fuji Garden Khotkhon,Khan-Uul,24,Viva City,2025,4297619,,,17,8
+7bf7a7f9-55fe-4390-8986-78844b3151d3,King Tower,Khan-Uul,17,Marshall Town,2022,5800073,39477,8.17,588,147
+b907754a-d304-49d8-93dc-3625900d8a77,Mandal Luxury Residence,Khan-Uul,11,Zaisan,2026,4500000,,,143,9
+a97b6945-76a4-4e81-9a94-9156c09d3efe,Mandal Residence,Khan-Uul,19,19th Microdistrict,2026,4493819,,,13,5
+7662046e-e1ee-415d-8cde-f512d0d1d1fa,Mandala Garden,Khan-Uul,23,Yaarmag,2026,4400623,33333,9.09,183,51
+0eb42273-64d9-4029-8a57-138275282012,Mandala Zoo Garden,Khan-Uul,23,Yaarmag,2025,4500000,,,25,9
+9e51d6a8-4fbb-4396-bcc8-521568c3ff7d,Maral Ayalal Khotkhon,Khan-Uul,23,Yaarmag,2025,3838710,30752,9.61,27,10
+9d793b51-02e8-4cc2-875e-45151a69a85a,Marshall Town,Khan-Uul,17,Marshall Town,2013,4775281,34741,8.73,28,14
+624b795c-5d3b-46ea-8f45-a21d7583f061,Maxwell Residence,Khan-Uul,23,Yaarmag,2026,4324324,33667,9.34,121,22
+8b797489-408d-4a2c-8af5-8151e8604c4a,Minii Ger Khotkhon,Khan-Uul,19,Misheel Expo,2016,3085266,33060,12.86,14,10
+8aab7215-66b4-4811-86d9-15df922359d4,Misheel City,Khan-Uul,20,Misheel Expo,2024,5003706,34483,8.27,109,44
+16674388-39df-4b51-853a-4576da59c15a,Modun Town,Khan-Uul,17,Marshall Town,2020,6532510,41489,7.62,22,20
+57fcd508-84b7-4026-836b-cbba231116d3,Mogul Town,Khan-Uul,22,Zaisan,2015,3146610,22917,8.74,36,23
+7afa9922-0a33-444c-a0c6-e67c29724ac6,Morton Residence Khotkhon,Khan-Uul,11,Zaisan,2026,5800000,47653,9.86,119,29
+4fb73bab-19c5-4429-8c19-6ae76938faf6,N Palace,Khan-Uul,25,Buyant-Ukhaa,2026,3533132,,,43,1
+c28a46fa-d26e-49dd-af3c-b0eecf4a0916,Naadam Denj Khotkhon,Khan-Uul,8,Yaarmag,2025,3600000,,,37,7
+756af757-4f9f-4f76-8cc5-44f3ea0e1648,Narkhan Khotkhon,Khan-Uul,15,Hunnu & Central Stadium,2011,4400000,28346,7.73,33,47
+124e588f-5486-4000-bb87-0031a7886522,Nekhmel Khotkhon,Khan-Uul,2,19th Microdistrict,2021,6100991,39177,7.71,34,28
+70eca7b7-59eb-450d-8aa2-96ce8f9bc133,Neocity,Khan-Uul,8,New Yaarmag,2026,5254911,,,18,2
+64e58e46-d323-453c-9014-b15552b823d8,New Family Khotkhon,Khan-Uul,25,Nisekh,2026,3335865,,,26,6
+6386302b-5b22-440c-a081-f1a2e22d5896,New Garden Khotkhon,Khan-Uul,24,Yaarmag,2021,4195528,30563,8.74,52,32
+937100ba-9b36-45f4-9aaf-4533613a65b0,New York Town,Khan-Uul,23,Yaarmag,2027,4000000,,,12,0
+0298e32d-990b-468e-9d28-fa7155067e00,Nisekh Garden,Khan-Uul,25,Buyant-Ukhaa,2025,3967503,29091,8.8,60,31
+a0fb1c90-8e89-4cf4-b4c6-6c892f975eed,Nisekh Palas Khotkhon,Khan-Uul,25,Buyant-Ukhaa,2026,3399640,29487,10.41,54,19
+57c8057d-127c-4425-8819-9d6dccaad77f,Nisekh Polaris Khotkhon,Khan-Uul,21,Buyant-Ukhaa,2023,3017963,,,12,3
+b6b437f1-25cd-4326-b240-a82f17553f7a,Nisekh Togs Orchin 2 Khotkhon,Khan-Uul,21,Buyant-Ukhaa,2025,3304412,,,18,3
+6b80a161-c4bf-4302-bb07-610206b517a3,Nisekh Ugsaatan 1 Khotkhon,Khan-Uul,21,Nisekh,2026,3126536,,,10,2
+131819ae-a4cf-455a-89d3-16bd392edf94,Nomun Village,Khan-Uul,22,Ar Zaisan / West Zaisan,2017,3425714,30986,10.85,44,15
+083fa36e-9d69-47d6-90ef-c97e56d5880c,Nova Vista,Khan-Uul,23,Yaarmag,2026,4000000,32000,9.6,52,21
+016d39de-e973-479e-9900-6957cc708d54,Nukhted Paragon Khotkhon,Khan-Uul,24,Yaarmag,2019,3717949,,,15,8
+1ce3a4d6-1782-42b7-8317-6c7ff6d672e6,Nutgiin Buyan Khotkhon,Khan-Uul,2,19th Microdistrict,2018,6268282,45000,8.61,17,11
+00b9d4c3-c9d5-4dcc-b90d-5b53e0ba6b3f,Oddyn Khotkhon,Khan-Uul,15,Home Plaza,2006,4563510,40643,10.69,10,10
+4ea67f35-7958-447b-9105-0b554d6a169a,Orchid Park,Khan-Uul,18,Hunnu & Central Stadium,2026,9000000,,,20,0
+aca626ab-8ca7-435b-9808-ef8237710719,Orgil Khotkhon,Khan-Uul,17,Zaisan,2014,4506760,32266,8.59,13,14
+67a0d674-0564-4c05-9ff3-7ba9b0644018,Orgil Shiltgeen Khotkhon,Khan-Uul,19,Hunnu & Central Stadium,2010,5027322,31614,7.55,14,18
+2256aa0a-6496-4baa-8ebe-732d4c5872dc,Orgil Star Khotkhon,Khan-Uul,17,Hunnu & Central Stadium,2014,5200000,35897,8.28,35,19
+3b7fe60a-d684-4b32-949e-26b009253dd6,Paragon Centre,Khan-Uul,2,19th Microdistrict,2025,6501324,49057,9.05,16,11
+2d24258b-b556-4e0d-94dd-c39b44a90d1d,Park Garden,Khan-Uul,15,Hunnu & Central Stadium,2022,8005411,45804,6.87,22,12
+e285816c-83db-4084-af6e-ec01ecde35a5,Park Garden,Khan-Uul,18,Hunnu & Central Stadium,2021,8144330,46667,6.88,79,42
+09822b54-8c46-499b-a3cc-ce3e60430d27,Peace Town,Khan-Uul,3,Misheel Expo,2017,3896520,29034,8.94,14,22
+82a86e2c-ef01-40f0-8cb1-e388249cd773,Peace Town 2,Khan-Uul,3,Tsagaan Khaalga,2019,4387785,,,21,5
+c223b92f-ef84-4143-92a3-b8ea0a443336,Peace Village,Khan-Uul,11,Zaisan,2018,3596775,29091,9.71,48,33
+f69a106e-53ac-4e63-87c7-1146ba216017,Peak Residence,Khan-Uul,11,Zaisan,2020,7500000,,,15,7
+62f7ab49-c466-4222-a59d-4d30e0b3f6e9,Piramid Khotkhon,Khan-Uul,21,Buyant-Ukhaa,2021,3316447,25455,9.21,24,10
+d94dd1f0-2ac2-4931-adb6-9b835601168c,Rapid Kharsh Khotkhon,Khan-Uul,15,Hunnu & Central Stadium,2013,5735294,37487,7.84,205,119
+547a5974-85ec-4808-bd6d-084e7498f1fb,Rapid Khotkhon,Khan-Uul,15,Hunnu & Central Stadium,2013,5631580,38476,8.2,62,52
+419e72eb-5158-4d26-bb65-fe33cbe41b2d,Regis Place,Khan-Uul,15,Hunnu & Central Stadium,2022,9283333,,,56,6
+88f167f2-897c-479c-8bac-03a6fafd5020,Regis Plaza,Khan-Uul,1,Hunnu & Central Stadium,2024,9568984,,,36,9
+c917920b-beaf-4caa-86da-55ff782ec752,Rio Residence,Khan-Uul,20,British School Area,2026,4500000,35417,9.44,38,11
+a6efe9bf-188b-461c-bd33-caa157fbceae,Riva Residence,Khan-Uul,23,Yaarmag,2025,3208749,,,12,1
+650388e0-f667-4cb9-a045-2848c5c6e849,River Garden,Khan-Uul,17,Marshall Town,2018,9394261,47162,6.02,30,34
+cf2316a9-4faf-4362-9536-bfe1723bc39d,River Garden 1,Khan-Uul,17,Marshall Town,2015,8672150,47222,6.53,91,79
+95860706-8ab2-4319-a213-4d45af24935a,River Garden 2,Khan-Uul,17,Marshall Town,2020,9500000,58036,7.33,89,38
+3374d26c-331c-425e-ae37-54a3dc2a0434,River Plaza,Khan-Uul,17,Marshall Town,2024,11139744,65217,7.03,38,49
+d151b388-b27b-4a89-a27e-a6bc47c4ef7c,River Stone 1 Khotkhon,Khan-Uul,3,19th Microdistrict,2015,4271476,34273,9.63,11,14
+773a286f-ff42-44ca-b483-73e0a5948d04,River View Khotkhon,Khan-Uul,20,Misheel Expo,2023,4800000,,,13,7
+45b30041-be58-4e9c-a7d4-e4210fc562ec,River Villa Khotkhon,Khan-Uul,15,Home Plaza,2022,4695038,34104,8.72,83,40
+33c79934-a54b-412f-9ed5-a4c11c3bc499,Roma Town,Khan-Uul,11,Zaisan,2020,4046186,36893,10.94,37,10
+5b871ece-0628-436a-a01b-dffe9becb7d0,Romana Residence,Khan-Uul,15,Hunnu & Central Stadium,2016,8505447,51823,7.31,24,24
+8a6908c7-fe50-4459-93c2-22f2c72a964c,Royal Crown Villa Khotkhon,Khan-Uul,11,Zaisan,2018,5016181,,,15,3
+ab063446-3267-4b8a-82c2-259654c8c7e8,Royal Green Villa,Khan-Uul,22,Zaisan,2014,3883333,,,44,8
+c23ad89b-b540-4fda-9eb4-573c999a498b,SS Garden,Khan-Uul,18,Hunnu & Central Stadium,2023,16498188,,,31,4
+99dfe17e-fe72-4358-b1b0-d67fcec670cb,Sakura Town,Khan-Uul,25,Nisekh,2026,3583479,,,48,9
+e4ad1e4d-4778-4b17-9257-be7f9b47eeeb,Saruul Shiltgeen Khotkhon,Khan-Uul,19,Misheel Expo,2025,5706194,,,46,9
+c11e36c2-b08d-45b5-820d-b392116cec6b,Seoul Garden,Khan-Uul,25,Buyant-Ukhaa,2026,3600000,28070,9.36,40,11
+91c8376d-ac2d-4ca9-b2c4-3735350ebd89,Seoul Royal County,Khan-Uul,11,Zaisan,2015,5365854,27500,6.15,57,14
+237b1579-4297-487f-afc4-e5dbc22b1cfa,Seven Star Residence,Khan-Uul,11,Zaisan,2025,5092821,38842,9.15,247,92
+3e9a6418-84fe-4500-ad8f-91eb272df6e5,Shine Dur Torkh Khotkhon,Khan-Uul,19,Tsagaan Khaalga,2016,3876590,,,18,3
+90ba8b37-2437-45a8-8f51-cb23fe9bdf2e,Shine Moroodol Khotkhon,Khan-Uul,19,Misheel Expo,2014,4095463,,,25,9
+129665ae-164d-4065-9633-4b7069c6d317,Shine Oglou Khotkhon,Khan-Uul,1,Hunnu & Central Stadium,2009,5384615,34459,7.68,13,13
+8c2e7c83-ae41-4af4-a7b6-ec1c77da4fcc,Shine Urgoo Khotkhon,Khan-Uul,24,Viva City,2016,3397277,31250,11.04,34,25
+41cf2fc8-64f5-49ff-a5d8-c86c515c86af,Shine Yaarmag,Khan-Uul,8,Yaarmag,2022,4058869,28571,8.45,61,40
+9fc30418-42dd-4136-8f28-1b2a10bfa616,Shunshig Villa,Khan-Uul,23,Yaarmag,2024,4820508,32857,8.18,19,13
+9ef2ae54-ec16-4fc8-8f7a-5616ad9590fd,Shunshig Villa 2 Khotkhon,Khan-Uul,23,Yaarmag,2022,4671521,32258,8.29,32,31
+abbeb426-1363-4200-b26a-e4ba6a7ce737,Shunshig Villa 3,Khan-Uul,8,Yaarmag,2025,4705634,31652,8.07,52,23
+55ba87e3-69ca-49dc-9706-2c4e8d5f9657,Shurt Khotkhon,Khan-Uul,21,Buyant-Ukhaa,2024,3350153,33263,11.91,60,10
+99ab5cd8-c19c-427e-896a-38585cd6725f,Shurt Khotkhon,Khan-Uul,16,Nisekh,2024,3136074,28125,10.76,140,29
+c14ab9c0-a965-4a6c-9fd7-12dfe09b3065,Sila Centre,Khan-Uul,19,Misheel Expo,2008,3991770,,,11,0
+c0254930-eec3-4a7e-8613-cba712f37f2b,Silk Road Residence,Khan-Uul,18,Hunnu & Central Stadium,2026,11000000,,,23,1
+97d4de31-97db-4261-8151-9016cbb357cf,Singa Town,Khan-Uul,11,Zaisan,2026,5590062,,,91,6
+eae5e7a2-eff5-4e92-8bd9-d18beee40cd2,Sky Garden,Khan-Uul,17,Marshall Town,2024,12967500,67757,6.27,135,23
+5df0a089-f04c-46c4-aca5-8e68a94d11ed,Soeul Royal County,Khan-Uul,22,Zaisan,2024,5411255,,,16,3
+efaa3604-6194-4bad-86ba-b06dfa2a3233,Solaris Residence,Khan-Uul,15,Hunnu & Central Stadium,2025,8071445,43560,6.48,144,28
+5687d5d7-1347-4205-b524-618decbaee57,Soul Garden,Khan-Uul,16,Nisekh,2026,3500000,26332,9.03,35,14
+e0a3abf8-2427-4868-a7fe-790010921854,Southside Residence Khotkhon,Khan-Uul,22,Zaisan,2025,4475738,,,16,5
+0cba3e54-d154-4ae4-b111-192a825ea23f,Soyombo Eel Khotkhon,Khan-Uul,22,Zaisan,2026,4800000,,,34,7
+c645a1f7-3692-4a7c-96f4-b66e8d09ae16,Soyombo Khotkhon,Khan-Uul,22,Zaisan,2018,4650350,30909,7.98,31,19
+4b6567af-e7ac-4860-9445-3b18cd1f119a,Springs Garden Khotkhon,Khan-Uul,17,Hunnu & Central Stadium,2026,4911300,,,24,0
+e509717e-bca2-4a58-b82c-db266ac4fa57,Suld Khotkhon,Khan-Uul,11,Zaisan,2022,4097222,30328,8.88,45,21
+02af7313-6fcd-4b5e-9192-433ec1269423,Sumber Tower,Khan-Uul,19,Misheel Expo,2021,4021164,38889,11.61,39,39
+15c8fbba-3acc-4237-a8f4-f365b9523b58,Sunny Vista,Khan-Uul,11,Zaisan,2026,4800000,36159,9.04,46,32
+e7a8d797-34ee-47d8-92b7-9d408b8db1e4,Sunset Khotkhon,Khan-Uul,23,Yaarmag,2022,3950617,29925,9.09,49,28
+752207e9-dc34-44b5-a7d9-5b41500d5b52,Sutai Town,Khan-Uul,3,Tsagaan Khaalga,2019,3653850,,,24,6
+8d342029-2963-4048-80d9-211b7ff229ae,Tara Center,Khan-Uul,15,Hunnu & Central Stadium,2017,16666667,80000,5.76,14,12
+4561325b-ede9-4f38-8832-e6f4e56b7950,Telmuun Khotkhon,Khan-Uul,3,Misheel Expo,2015,4281469,33587,9.41,27,26
+decd4fff-5206-472a-909f-d88ef76ade4d,Tenger Villa Khotkhon,Khan-Uul,17,Zaisan,2025,8632889,,,10,2
+9f93a685-9741-4177-bac1-2133a4d313f1,Times Square Khotkhon,Khan-Uul,17,Marshall Town,2018,7712305,42635,6.63,52,40
+f83c8127-40f9-45d0-b603-f9a25b63a8f7,Togs Orchin 1,Khan-Uul,21,Buyant-Ukhaa,2022,2909530,,,22,4
+0843aef4-fb4a-484c-8358-8caca49b504c,Toirog Victoria Town Khotkhon,Khan-Uul,21,Nisekh,2017,3366059,,,17,1
+1c35dce5-b643-44a3-bab0-ff9ba0ecfa46,Tokyo Town,Khan-Uul,18,Hunnu & Central Stadium,2023,8622210,49000,6.82,22,12
+ba404472-cb11-424d-841b-7af72d60e95c,Tokyo Town 1,Khan-Uul,18,Hunnu & Central Stadium,2022,8798661,46028,6.28,56,36
+0c3d35fa-278e-4653-94e5-aba10ad3bc4e,Tokyo Town 2,Khan-Uul,15,Hunnu & Central Stadium,2023,9174757,51333,6.71,60,18
+7c3b3492-5674-48c0-9d16-e8665ced3210,Toonot Eco Khotkhon,Khan-Uul,25,Nisekh,2026,3586119,,,40,2
+36a1647d-1420-41be-a8f7-c342f4f9061c,Tselmeg Tenger Khotkhon,Khan-Uul,20,Misheel Expo,2016,3752759,30380,9.71,24,15
+1fcaa5b2-55e0-4dd7-b8c1-8b1b00ef54e3,Tsengeg Apartment,Khan-Uul,16,Nisekh,2024,3239171,,,11,1
+d51fa6f2-f199-4fd6-a754-a0e5257a4310,Tsengeldekh 1 Khotkhon,Khan-Uul,15,Hunnu & Central Stadium,2021,9210526,47933,6.25,23,26
+34d1c4f9-ad43-4e62-b76e-8c9f62e4e037,Tsengeldekh Khotkhon,Khan-Uul,15,Hunnu & Central Stadium,2020,8714286,47009,6.47,63,74
+42eb82e8-08da-4b6d-854f-8f3f8ab8793b,Tsetseg Khotkhon,Khan-Uul,17,Hunnu & Central Stadium,2011,4705357,,,10,8
+f6741c84-46cc-4cf2-a875-eec2ca65771d,Tsetsen Apartment,Khan-Uul,21,Buyant-Ukhaa,2026,3499530,28302,9.7,105,23
+88d3dcf6-d4e7-4758-83df-ba6d4ec173cf,Tuguldur Plus,Khan-Uul,4,Viva City,2022,4199975,29887,8.54,43,12
+bcebc0a2-e884-4ac6-8fea-fe2dde4ca735,Tushee Gun Khotkhon,Khan-Uul,11,Zaisan,2018,4615385,,,20,2
+86e9019d-8a02-4887-8318-f6c964f7fbb3,Tuul Garden Khotkhon,Khan-Uul,20,Misheel Expo,2019,3908948,,,11,3
+c27ef879-eece-4706-b5fe-fa9e33b9af73,Tuul One Apartment,Khan-Uul,19,Zaisan,2017,4201051,,,22,4
+02701127-cb7f-499d-aa73-2c96ec1d5b68,Tuul River Khotkhon,Khan-Uul,24,Viva City,2017,3638918,29060,9.58,18,16
+246bb7dc-19ec-4505-933d-2d639a3dbae9,Ulziit Garden,Khan-Uul,23,Yaarmag,2026,3796467,,,53,3
+a2b33897-c864-415f-9f4f-8140da37e2b5,VIP Residence,Khan-Uul,24,Viva City,2024,5337079,37500,8.43,97,33
+5044949e-f0ef-437f-ba78-7ede80294913,VIP Residence 3,Khan-Uul,24,Viva City,2026,6151519,44003,8.58,37,10
+3a78333a-56fc-477f-826a-d6129aa1494a,VIP Residence Khotkhon,Khan-Uul,23,Yaarmag,2023,5318360,,,18,4
+a99de7fa-5140-4e49-9d95-4e826e9da0c6,Vega City,Khan-Uul,15,Hunnu & Central Stadium,2025,9500000,55556,7.02,149,77
+e356fd5d-7e75-4bc0-a4bc-a9615815ad77,Versal Garden,Khan-Uul,23,Yaarmag,2026,4300000,,,65,3
+f63746b3-2b17-4778-9ec7-5ebb2416ff27,Versale Garden Khotkhon,Khan-Uul,23,Yaarmag,2026,4196032,,,18,1
+ad1da7ab-2f19-486d-a5b9-0ba55a47242c,Victoria Town,Khan-Uul,25,Nisekh,2021,2831493,,,12,1
+47a8f8d6-51c3-4cca-ab0a-96374db61a0e,Villa Seoul Royal County Khotkhon,Khan-Uul,11,Zaisan,2014,5175628,,,10,5
+f702e466-d09f-4a7e-9012-d2d284b843a1,Virtue Villa,Khan-Uul,10,Nisekh,2026,3250000,,,55,3
+8b88d94c-c642-4e50-a3ef-04ac5f0f4322,Vista Residence,Khan-Uul,11,Zaisan,2024,6499115,38835,7.17,11,11
+e214d19e-afbf-43df-a8e5-6df28a05f825,Viva City,Khan-Uul,24,Viva City,2013,3004808,30811,12.3,99,50
+abe57184-dc45-436f-b3e1-95f0e4325453,White Hill Residence,Khan-Uul,22,Zaisan,2022,4922617,35556,8.67,158,57
+045c9337-e7ff-4579-8a8f-f665afe61c4e,Winner Castle,Khan-Uul,21,Nisekh,2026,3300000,,,19,9
+466bc4fd-ec59-44aa-ab82-22c5fb305d71,Yaarmagiin Maxwell Khotkhon,Khan-Uul,24,Yaarmag,2026,4347347,,,14,2
+2b464c8f-1ee8-4272-bb5c-9c7e6e36467e,Yaarmagiin Togoldor Apartment,Khan-Uul,4,Yaarmag,2022,3872349,31074,9.63,13,12
+7307323c-8d92-4166-9c38-d1db3f2e7ef2,Yaarmagkhangard Siti,Khan-Uul,23,Yaarmag,2022,4231771,34709,9.84,26,12
+456fad42-c1be-4232-aa1f-00a06718cacb,Z Business Center,Khan-Uul,17,Hunnu & Central Stadium,2019,10000000,77000,9.24,13,18
+c818055f-6b39-4707-a1ce-f9d8395897ce,Zaisan Anoma Khotkhon,Khan-Uul,22,Zaisan,2012,3900000,,,21,1
+78c0acdd-1437-4db6-9e4e-7d0a050e5e4b,Zaisan Apartment,Khan-Uul,20,Misheel Expo,2021,4583333,,,23,8
+2b46b96b-447b-4295-ba81-515553ffafd0,Zaisan Chariot Residence,Khan-Uul,11,Zaisan,2018,6097561,,,15,2
+5af1d444-21dd-44ed-aeaa-53e4c6f39c45,Zaisan Luxury Residence,Khan-Uul,11,Zaisan,2026,5927097,,,83,6
+9674e980-497e-4a8c-8191-44a77aef3873,Zaisan Villa Khotkhon,Khan-Uul,11,Zaisan,2022,3876230,32629,10.1,22,14
+d5474888-3030-4d20-b7fb-c24ddcb46f32,Zaisan Village,Khan-Uul,22,Zaisan,2014,4500000,34852,9.29,65,12
+3d7e942a-55d9-4509-87f2-b2963a5b3adb,Zaisand Zaisan Tsogtsolbor Khotkhon,Khan-Uul,22,Zaisan,2015,6200510,39583,7.66,26,15
+b4b59768-1dd6-4e2e-9127-f8fe3fcb50d3,Zaisangyn Altanbogd Khotkhon,Khan-Uul,22,Zaisan,2022,4374497,,,15,0
+a85d2546-2de9-41b9-a465-6c43a17c260c,Zaisanvilla Verde Khotkhon,Khan-Uul,11,Zaisan,2024,6600000,,,23,0
+46999f92-8189-4b94-9038-baf84749dc44,Amita Apartment,Songinokhairkhan,38,1st Microdistrict,2026,3207679,36905,13.81,18,10
+63048d55-7ebe-496d-905f-a40038dba76c,Buman Olzii Khotkhon,Songinokhairkhan,34,Takhilt,2019,2600000,,,13,1
+60eaf649-72c4-4abe-a318-d390698f6cf1,Khilchin Khotkhon,Songinokhairkhan,40,Khutul,2011,2545512,32812,15.47,39,11
+55ef40e5-d86d-45c4-9e22-1b25e6dbd0f6,Moskva Apartment,Songinokhairkhan,29,1st Microdistrict,2013,3393665,31311,11.07,107,34
+7287ea23-892a-434d-99af-05aa847d0801,Naran Orgoo Khotkhon,Songinokhairkhan,4,1st Microdistrict,2024,3490123,,,14,4
+53624e25-0fb2-4da0-a81e-fdd59bb7fb08,Ochir 2 Khotkhon,Songinokhairkhan,37,1st Microdistrict,2017,3308271,,,17,7
+cf34b6e7-18d2-43bd-8867-49b196d8178a,Orbit Roman Park Khotkhon,Songinokhairkhan,34,Orbit,2024,3021739,,,11,0
+00aee160-dd8a-4abf-bf12-03071a273007,Orchlon 2 Khotkhon,Songinokhairkhan,4,Khutul,2015,3011392,,,12,4
+2385cd12-3036-40c2-9a47-82bf25c0441e,Orchlon Khoroolol,Songinokhairkhan,27,Khutul,2012,2960000,30741,12.46,27,16
+f400ac55-9632-4aba-b75e-de1e38adf67b,Orgil 21 Khotkhon,Songinokhairkhan,29,1st Microdistrict,2025,4200000,,,14,6
+3b5ebab4-744d-43d8-8856-1f7e6b90c3f5,Oroo Tsambagarav Onor Plaza Khotkhon,Songinokhairkhan,15,Unur Microdistrict,2016,3754839,,,10,4
+a11d3426-ac7f-4d79-82eb-6288c619a3cc,Sodon Khoroolol,Songinokhairkhan,23,1st Microdistrict,2020,3500000,31268,10.72,56,28
+218bed2d-7921-4db0-a078-220fab822083,Standart Residence,Songinokhairkhan,15,Unur Microdistrict,2026,3748614,31481,10.08,50,21
+1d8c5f0f-e3ae-4174-99fd-2d885a1d7fdc,Sumber Apartment,Songinokhairkhan,27,1st Microdistrict,2020,2963518,,,22,9
+467c1f76-e3f2-412e-9f82-4528b5ee93ad,Titem Khotkhon,Songinokhairkhan,20,Orbit,2016,3135314,34483,13.2,21,15
+de5d1e21-7d84-44eb-8327-31c08e0acee2,Tsergiin Khotkhon,Songinokhairkhan,20,Orbit,2016,3152006,,,11,3
+8d534494-7f42-4770-aa56-e71faa1de7ff,Ulemj Appartment Khotkhon,Songinokhairkhan,19,1st Microdistrict,2023,3285714,,,11,4
+5571df6f-95e5-4523-b180-9ddf5e413158,Verde Apartment,Songinokhairkhan,18,1st Microdistrict,2022,3317336,37209,13.46,58,23
+bb8a7228-bb10-499b-8b49-11c1b7705546,Zaluus 2khotkhon,Songinokhairkhan,19,1st Microdistrict,2015,3033079,33333,13.19,41,24
+e0435b53-1116-46ca-9bd8-d80c05b6480d,220 Myangat,Sukhbaatar,1,Seoul Street,1989,6923077,45455,7.88,19,27
+96aa175d-2a2f-4a13-a297-80d4968d8b4e,220K Residence,Sukhbaatar,1,40 Myangat,2018,12656075,76371,7.24,20,54
+aa2b781b-b1c2-4603-9ffe-b154e842ad8b,Akhmad Khotkhon,Sukhbaatar,11,Dulguun Nuur,2015,3951042,,,28,7
+f4c192f5-831b-4a94-8056-bb70724a0c03,Altain Nuur Apartment,Sukhbaatar,9,Dulguun Nuur,2026,4778683,,,10,5
+1dc9100a-77f5-40a6-a53d-d285d8f2bc1d,Ambassador Residence,Sukhbaatar,1,City Center / Sukhbaatar Square,2020,11500000,81993,8.56,43,34
+ff6946aa-62e5-4110-bad1-5da8d9d7b155,Anand Tower,Sukhbaatar,11,11th Microdistrict / 100 Ail,2016,3901869,,,14,5
+2812bf2c-9ced-4aeb-ac37-d82ec7ee5df2,Arga Bilig Khotkhon,Sukhbaatar,11,Dulguun Nuur,2026,4800000,35286,8.82,99,38
+2b667fbf-62c3-489a-a26f-c193103450ea,Ariun Ochir Khotkhon,Sukhbaatar,11,11th Microdistrict / 100 Ail,2024,4203715,,,10,3
+aed3d124-0dfe-4f61-b2a4-d1f5607491c2,Asar Khotkhon,Sukhbaatar,9,Dulguun Nuur,2017,4156896,,,13,8
+31b09879-00b7-4105-b1fa-f6d9b2ecce67,Az Jargal Khotkhon,Sukhbaatar,11,Dulguun Nuur,2020,4073534,34759,10.24,26,10
+ec8b4b49-0d98-4fe6-a763-dfa409e4e931,Bayan Burd Khotkhon,Sukhbaatar,9,Dulguun Nuur,2025,4083555,32569,9.57,52,28
+28bceccf-8864-4c80-aef6-2a08ca3b7fdc,Castle Biznes Zeregleliin Khotkhon,Sukhbaatar,8,11th Microdistrict / 100 Ail,2026,5808480,38067,7.86,12,12
+06de7664-47f9-474a-912d-3654b916b8af,Castle Town,Sukhbaatar,11,Dulguun Nuur,2026,5563393,39595,8.54,46,22
+eab7e029-7265-49e7-a10c-ac02d0dca25e,Castle Town 2 Khotkhon,Sukhbaatar,9,Dulguun Nuur,2026,5500000,,,15,8
+5dab8c65-ce0b-4e3a-b262-61c9d06c3044,Central Tower,Sukhbaatar,8,Shangri-La,2015,5069444,39174,9.27,16,34
+1a313ae4-4902-4782-aea4-ed8ab1b30fde,Century Business Apartment,Sukhbaatar,4,40 Myangat,2025,8402379,47381,6.77,68,56
+12999354-de67-41c7-b034-af1e9fbfc9ad,Century Luxury Apartment,Sukhbaatar,4,Seoul Street,2025,8577586,50794,7.11,27,17
+5f8fe349-5f41-4b4d-b233-024dbd15ed1f,City Tower,Sukhbaatar,8,City Center / Sukhbaatar Square,2022,12073858,82308,8.18,12,14
+93d70ccf-b49b-4316-80f1-e7653d4f9067,City View Khotkhon,Sukhbaatar,9,Big Ring Road,2026,3802375,,,22,2
+0653a92b-97c2-486b-9ba7-ff6e3c6f6672,Darkhan Urgoo Khotkhon,Sukhbaatar,11,Dulguun Nuur,2022,4495250,33846,9.04,62,31
+351f2c00-4dad-4ccc-bae7-f0eb689a360c,Dolgoon Altai Apartment,Sukhbaatar,9,Dulguun Nuur,2026,4398827,,,15,5
+18d4f146-e866-41ec-a7e8-de12c3b61337,Elite Apartment,Sukhbaatar,1,Seoul Street,2010,5800000,36261,7.5,36,28
+f60007dd-2662-4099-a212-a749640d226b,Florence Residence,Sukhbaatar,11,Dulguun Nuur,2026,4519231,36000,9.56,52,25
+222813f3-ca9e-490b-b564-899ec53277eb,Gb Center,Sukhbaatar,8,11th Microdistrict / 100 Ail,2010,5607477,38150,8.16,13,36
+66fd569f-c02f-4f6f-985e-0278e1e16379,Gem Castle,Sukhbaatar,6,Big Ring Road,2025,9000000,54000,7.2,25,57
+8eb83fbc-6a5f-470b-b7f7-c56e525390d8,Gerelt Titem Khotkhon,Sukhbaatar,9,Dulguun Nuur,2025,4519538,,,23,1
+86258f13-aca4-42ba-ab4b-8f64677a3161,Golomt Khotkhon,Sukhbaatar,5,40 Myangat,2010,5967742,37313,7.5,25,61
+a4b2e33c-c7b1-47d9-936a-01f479bbe248,Green Lake Apartment,Sukhbaatar,9,Dulguun Nuur,2022,4419192,,,10,4
+27aa5ad5-aeac-4aaa-ad22-afa09e255919,Guuriin Century Bussiness Apartment,Sukhbaatar,4,40 Myangat,2025,9000000,66469,8.86,19,10
+f78cdf74-fd18-471c-8b0a-8c5d24310517,Home Town Khotkhon,Sukhbaatar,11,Dulguun Nuur,2026,4816071,,,15,3
+1b99b0b2-ae3b-4922-a9b6-7494c88abf60,Jargaltai Khotkhon,Sukhbaatar,9,Dulguun Nuur,2022,4168148,,,22,3
+acf4ddad-d1fe-411d-8690-7c92808f06d0,Khangai Khotkhon,Sukhbaatar,11,Dulguun Nuur,2017,4259280,39474,11.12,124,76
+0b10bc5f-8151-4e3a-a15c-90b8cdd93725,Khos Jurj Khotkhon,Sukhbaatar,1,Circus,2013,5966102,40904,8.23,33,47
+bf99bf3b-59d9-4ccd-894f-0f6cd1204ca0,Khuukhdiin 100 Soul Plaza,Sukhbaatar,3,Seoul Street,2010,7506250,55814,8.92,12,15
+f933cf63-30ed-4878-8007-e8dd5c10dfd0,Lago Verde Khotkhon,Sukhbaatar,9,Dulguun Nuur,2024,4562738,36333,9.56,67,32
+682df7b3-7705-4442-ba58-e6629044734a,Marta Green Khotkhon,Sukhbaatar,11,Dulguun Nuur,2026,4620463,,,16,4
+bc1a738f-3851-48b1-90fa-63d3a8b0a050,Marta Green Lake Khotkhon,Sukhbaatar,11,Dulguun Nuur,2026,4563136,38983,10.25,64,13
+5fd2ec92-435d-4d2c-80c3-a86b8984a931,Minister Tower,Sukhbaatar,1,50 Myangat,2025,15500000,93220,7.22,64,115
+93c4a948-696b-48e8-a54d-051303f6f58c,Mogul Tower,Sukhbaatar,6,Small Ring Road,2023,8100000,50000,7.41,16,19
+4abb28e4-040e-4870-aa7e-e7a4eb2b467a,Myangat Shine Togol Khotkhon,Sukhbaatar,2,Seoul Street,2002,8396739,44444,6.35,10,15
+e055ab47-79a6-4368-ac5e-9c2a89bf55bd,New Residence Khotkhon,Sukhbaatar,11,Dulguun Nuur,2026,4485294,40064,10.72,123,40
+ea6f2cd4-cac2-4cb8-a8a2-4d7137f16620,New Sky Residence,Sukhbaatar,11,Dulguun Nuur,2022,4230769,,,15,2
+decd522e-110e-4ed3-9234-706f85fcd334,Nogoon Nuur Khotkhon,Sukhbaatar,11,Dulguun Nuur,2024,4800000,34836,8.71,11,11
+82f9b863-79d8-4a85-afd1-d29b8f04cb8b,Nogoon Urlan Khotkhon,Sukhbaatar,6,Dulguun Nuur,2008,4975923,36667,8.84,35,45
+ebebca85-4a9c-41d0-94b4-6cca9606662f,Nomun Khotkhon,Sukhbaatar,3,Seoul Street,2010,5755429,38182,7.96,10,15
+f510b390-90a3-4b70-bf34-f57e617390e9,Nomun Village Khotkhon,Sukhbaatar,3,Seoul Street,2012,5555556,38149,8.24,29,38
+354f562e-efec-4ee6-b282-43af0d1d1bb3,North 777 Khotkhon,Sukhbaatar,11,Dulguun Nuur,2025,4500000,37500,10.0,111,43
+80eba4a7-1fc2-441f-8ecd-86f916b4b57d,Olympic Residence,Sukhbaatar,1,50 Myangat,2019,11700000,64151,6.58,21,34
+5bc186ee-6c30-4388-b554-82324f700544,One Family 2 Khotkhon,Sukhbaatar,9,Dulguun Nuur,2025,4239267,,,17,3
+d8e0aec8-673b-40b5-8012-2225d8f30700,Orgoo Apartment,Sukhbaatar,9,Dulguun Nuur,2025,4968258,43902,10.6,13,10
+bb6116d1-32c5-4ed7-84eb-e5171df3d6b7,Oroo Narny Zam Shine Tsagdaa Khotkhon,Sukhbaatar,1,Seoul Street,2014,4495006,,,11,7
+312202f9-6d8b-4328-b85c-bc0a7f49d410,Platinium Tower,Sukhbaatar,1,City Center / Sukhbaatar Square,2024,7526596,41176,6.56,13,11
+e1887b82-819e-4c3f-ab12-407b61447455,Platinum Tower,Sukhbaatar,2,Seoul Street,2024,10500000,,,22,3
+034117eb-24f0-4905-951d-2d169057ee49,Regency Residence,Sukhbaatar,1,City Center / Sukhbaatar Square,2015,6663333,43827,7.89,18,26
+b1e3b788-0890-4d0d-a3ba-81cf3b27c25b,River Castle Khotkhon,Sukhbaatar,8,11th Microdistrict / 100 Ail,2025,6400000,45230,8.48,40,48
+1a7c053f-8ffb-494f-b31c-e8d51452adb8,ST Apartment,Sukhbaatar,11,Dulguun Nuur,2024,5373862,39560,8.83,40,30
+cb5cae3a-37bf-470d-9689-33dcd583e089,Sav Plaza,Sukhbaatar,1,City Center / Sukhbaatar Square,2023,6000000,42105,8.42,63,87
+51f7cec4-1bd5-46c5-b078-d7d443a9a237,Sayan Residence,Sukhbaatar,11,Dulguun Nuur,2026,3976602,,,36,9
+a2eb401c-9d6c-4a79-83f2-bb81f53d3249,Sayan Residence 1 Khotkhon,Sukhbaatar,11,Dulguun Nuur,2026,3822903,,,18,2
+f3801db6-f35e-4b91-8bcf-67af0daa65f4,Selbe Comfort Khotkhon,Sukhbaatar,1,City Center / Sukhbaatar Square,2024,5837235,38194,7.85,13,20
+3253a816-7520-489e-8f34-d66a3e7a89b7,Shine 100 Rezident Khotkhon,Sukhbaatar,11,Dulguun Nuur,2026,3980100,33333,10.05,65,33
+b60f7d26-0655-4b3e-b33d-82c297131968,Shine Ikh Toiruu Khotkhon,Sukhbaatar,9,Big Ring Road,2026,4639873,40053,10.36,20,16
+a9eaf729-808d-4b03-a3c2-1a91d69bb3b8,Soyombo Tower,Sukhbaatar,1,Seoul Street,2022,7583333,61475,9.73,48,55
+c9685086-8a8a-46a7-8bcd-625762970df5,Suld Apartment,Sukhbaatar,9,Dulguun Nuur,2026,5000000,37736,9.06,39,11
+202ae86a-9949-424e-aa29-6d271ecb38fc,Telmuun Tower,Sukhbaatar,9,11th Microdistrict / 100 Ail,2023,4629630,33854,8.77,20,20
+0a00cf29-a12f-4a86-bcc1-f6fd316d3528,The One Residence,Sukhbaatar,1,City Center / Sukhbaatar Square,2013,6470588,40625,7.53,16,69
+a305af06-944f-4869-81be-2fae1411541a,Time Classic Tower,Sukhbaatar,3,Seoul Street,2020,7936508,54487,8.24,29,28
+a1e5400c-2ba0-4be6-8981-31e93a036787,Tsengeltei Khotkhon,Sukhbaatar,9,Dulguun Nuur,2024,4757089,,,16,5
+b4a2fb81-55d0-47d2-bb1d-8a82f73dcee9,Tushig Bagana Khotkhon,Sukhbaatar,9,Dulguun Nuur,2022,4592517,31093,8.12,38,12
+f2385423-81ad-4cd8-b9cc-76b749563fdd,UB Central Residence,Sukhbaatar,3,Seoul Street,2020,7391231,44238,7.18,51,34
+0e8172a2-b130-4044-8471-7faec3262eec,United Apartment,Sukhbaatar,1,City Center / Sukhbaatar Square,2016,5810136,34484,7.12,28,31
+0398475c-6455-4f18-a0f8-ba84e1787ad6,Urguu 2,Sukhbaatar,9,Dulguun Nuur,2023,4900855,,,10,6
+1e790f34-5d5d-418f-ad27-26808ae3573e,Urlan Buteekh Khotkhon,Sukhbaatar,6,Big Ring Road,2008,5056180,31034,7.37,13,19
+83d886ac-0fa5-4b48-9d52-59be604e9b20,Z64 Business Apartment,Sukhbaatar,6,Small Ring Road,2026,8001942,64028,9.6,40,16
+756566fd-e22e-4fa3-886c-4e12c517d558,Z64 Khotkhon,Sukhbaatar,8,Small Ring Road,2026,8007534,63143,9.46,64,40
+5c81c593-942d-4931-b870-30c6362b4277,Zuu Residence,Sukhbaatar,10,Dulguun Nuur,2026,4299388,35248,9.84,84,24
+41d98ae9-785b-4283-a15a-6e420761ae78,Zuu Residence Khotkhon,Sukhbaatar,10,Dulguun Nuur,2026,4225861,34091,9.68,72,17

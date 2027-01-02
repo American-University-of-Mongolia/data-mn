@@ -1,0 +1,39 @@
+---
+title: "Ulaanbaatar Gross Rental Yield on Apartments by District, % (March to December 2026)"
+publishDate: 2027-01-02
+excerpt: "Based on asking prices and asking rents in apartment listings, before costs, the gross rental yield in December 2026 was highest in Songinokhairkhan district at 11.91% a year and lowest in Chingeltei district at 9.25%."
+category: "Prices & Inflation"
+tags: ["mongolia", "apartment", "housing", "real-estate", "ulaanbaatar", "prices"]
+keywords: ["ulaanbaatar rental yield", "gross rental yield", "apartment yield by district", "mongolia property investment"]
+author: "Data.mn"
+dataVersion: 1
+dataDate: 2026-12-31
+dataFiles:
+- path: /datasets/apartment-rental-yield-by-district-all-en.csv
+  format: csv
+  size: 1 KB
+  description: Download as CSV
+- path: /datasets/apartment-rental-yield-by-district.xlsx
+  format: xlsx
+  size: 6 KB
+  description: Open in Excel
+methodology: |
+  Figures are asking prices from apartment listings compiled by ebair.mn, not completed sales. Reposts of the same apartment within a calendar month are counted once. ebair keeps apartments of 15–400 m², sale prices of 1.5–20 million MNT per m² and monthly rents of 10,000–200,000 MNT per m².
+
+  Gross rental yield is the median monthly asking rent per m² times 12, divided by the median asking price per m². Data.mn calculates it from ebair's district medians using ebair's own formula. It is before vacancy, taxes, maintenance and any discount negotiated from the asking price. The apartments offered for rent are not the same ones offered for sale, so this is a rough district-level comparison, not the return on a particular apartment. A figure is published only for months when a district has at least 30 sale listings and 30 rental listings, so the lines start between March and June 2026 and Songinokhairkhan has no value for September. Nalaikh, Baganuur and Bagakhangai had too few listings to show.
+
+  The number of listings observed varies widely by month: October 2026 alone holds almost half of all listings observed in 2026. Past months can be revised slightly in each monthly update. Source: ebair.mn — Ulaanbaatar Residential Asking-Price Dataset (CC BY 4.0), https://www.ebair.mn/en/price-index
+source:
+  name: "ebair.mn (CC BY 4.0)"
+  url: "https://www.ebair.mn/en/price-index"
+  tableId: "ebair-apartment-asking-prices"
+---
+
+import VegaChart from '~/components/ui/VegaChart.astro';
+
+Based on asking prices and asking rents in apartment listings, before costs, the gross rental yield in December 2026 was highest in Songinokhairkhan district at 11.91% a year and lowest in Chingeltei district at 9.25%.
+
+<VegaChart
+  spec="/charts/apartment-rental-yield-by-district-en.json"
+  title="Ulaanbaatar Gross Rental Yield on Apartments by District, % (March to December 2026)"
+/>

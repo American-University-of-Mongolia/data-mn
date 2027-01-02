@@ -1,0 +1,39 @@
+---
+title: "Ulaanbaatar Apartment Asking Rents by District, MNT per m² per Month (March to December 2026)"
+publishDate: 2027-01-02
+excerpt: "In December 2026, the median asking rent in apartment listings was highest in Sukhbaatar district at 41,026 MNT per m² per month and lowest in Bayangol district at 34,615 MNT per m² per month."
+category: "Prices & Inflation"
+tags: ["mongolia", "apartment", "housing", "real-estate", "ulaanbaatar", "prices"]
+keywords: ["ulaanbaatar apartment rent", "asking rent by district", "mongolia rental prices", "rent per square meter"]
+author: "Data.mn"
+dataVersion: 1
+dataDate: 2026-12-31
+dataFiles:
+- path: /datasets/apartment-asking-rents-by-district-all-en.csv
+  format: csv
+  size: 1 KB
+  description: Download as CSV
+- path: /datasets/apartment-asking-rents-by-district.xlsx
+  format: xlsx
+  size: 6 KB
+  description: Open in Excel
+methodology: |
+  Figures are asking prices from apartment listings compiled by ebair.mn, not completed sales. Each value is a median per square meter. Reposts of the same apartment within a calendar month are counted once. ebair keeps apartments of 15–400 m², sale prices of 1.5–20 million MNT per m² and monthly rents of 10,000–200,000 MNT per m².
+
+  A district's figure is published only for months with at least 30 rental listings, so the lines start between March and June 2026. Nalaikh, Baganuur and Bagakhangai had too few listings to show. Songinokhairkhan had too few in September, so its line runs straight from August to October. District medians also move with the mix of buildings listed each month.
+
+  The number of listings observed varies widely by month: October 2026 alone holds almost half of all listings observed in 2026. Past months can be revised slightly in each monthly update. Source: ebair.mn — Ulaanbaatar Residential Asking-Price Dataset (CC BY 4.0), https://www.ebair.mn/en/price-index
+source:
+  name: "ebair.mn (CC BY 4.0)"
+  url: "https://www.ebair.mn/en/price-index"
+  tableId: "ebair-apartment-asking-prices"
+---
+
+import VegaChart from '~/components/ui/VegaChart.astro';
+
+In December 2026, the median asking rent in apartment listings was highest in Sukhbaatar district at 41,026 MNT per m² per month and lowest in Bayangol district at 34,615 MNT per m² per month.
+
+<VegaChart
+  spec="/charts/apartment-asking-rents-by-district-en.json"
+  title="Ulaanbaatar Apartment Asking Rents by District, MNT per m² per Month (March to December 2026)"
+/>

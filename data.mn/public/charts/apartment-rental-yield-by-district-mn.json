@@ -1,0 +1,145 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Улаанбаатарын орон сууцны түрээсийн нийт өгөөж дүүргээр, % (2026 оны 3-р сараас 12-р сар)",
+  "data": {
+    "url": "/datasets/apartment-rental-yield-by-district-mn.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "сар": "date:'%Y-%m-%d'"
+      }
+    }
+  },
+  "encoding": {
+    "x": {
+      "field": "сар",
+      "type": "temporal",
+      "title": "Сар",
+      "axis": {
+        "format": "%Y-%m",
+        "labelAngle": -45,
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "түрээсийн_өгөөж_хувь",
+      "type": "quantitative",
+      "title": "Түрээсийн нийт өгөөж, жилд %",
+      "scale": {
+        "zero": false
+      },
+      "axis": {
+        "format": ".1f"
+      }
+    },
+    "color": {
+      "field": "дүүрэг",
+      "type": "nominal",
+      "title": "Дүүрэг",
+      "scale": {
+        "domain": [
+          "Сонгинохайрхан",
+          "Баянзүрх",
+          "Сүхбаатар",
+          "Хан-Уул",
+          "Баянгол",
+          "Чингэлтэй"
+        ],
+        "range": [
+          "#8c564b",
+          "#9467bd",
+          "#1f77b4",
+          "#2ca02c",
+          "#d62728",
+          "#ff7f0e"
+        ]
+      },
+      "legend": {
+        "orient": "top",
+        "title": null
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2.5
+      }
+    },
+    {
+      "params": [
+        {
+          "name": "hover",
+          "select": {
+            "type": "point",
+            "nearest": true,
+            "on": "pointerover",
+            "clear": "pointerout"
+          }
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 80
+      },
+      "encoding": {
+        "opacity": {
+          "condition": {
+            "param": "hover",
+            "empty": false,
+            "value": 1
+          },
+          "value": 0
+        },
+        "tooltip": [
+          {
+            "field": "сар",
+            "type": "temporal",
+            "title": "Сар",
+            "format": "%Y-%m"
+          },
+          {
+            "field": "дүүрэг",
+            "type": "nominal",
+            "title": "Дүүрэг"
+          },
+          {
+            "field": "түрээсийн_өгөөж_хувь",
+            "type": "quantitative",
+            "title": "Түрээсийн нийт өгөөж, жилд %",
+            "format": ".1f"
+          },
+          {
+            "field": "зарах_ажиглалтын_тоо",
+            "type": "quantitative",
+            "title": "Ажигласан зарах зар",
+            "format": ",.0f"
+          },
+          {
+            "field": "түрээсийн_ажиглалтын_тоо",
+            "type": "quantitative",
+            "title": "Ажигласан түрээсийн зар",
+            "format": ",.0f"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 16,
+      "labelColor": "#64748b",
+      "titleColor": "#334155"
+    },
+    "view": {
+      "stroke": "transparent"
+    },
+    "legend": {
+      "labelFontSize": 13,
+      "titleFontSize": 14
+    }
+  }
+}

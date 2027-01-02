@@ -1,0 +1,139 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Ulaanbaatar Apartment Asking Rents by District, MNT per m² per Month (March to December 2026)",
+  "data": {
+    "url": "/datasets/apartment-asking-rents-by-district-en.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "month": "date:'%Y-%m-%d'"
+      }
+    }
+  },
+  "encoding": {
+    "x": {
+      "field": "month",
+      "type": "temporal",
+      "title": "Month",
+      "axis": {
+        "format": "%b %Y",
+        "labelAngle": -45,
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "rent_mnt_per_m2",
+      "type": "quantitative",
+      "title": "MNT per m² per month",
+      "scale": {
+        "zero": false
+      },
+      "axis": {
+        "format": ",.0f"
+      }
+    },
+    "color": {
+      "field": "district",
+      "type": "nominal",
+      "title": "District",
+      "scale": {
+        "domain": [
+          "Sukhbaatar",
+          "Chingeltei",
+          "Bayanzurkh",
+          "Khan-Uul",
+          "Songinokhairkhan",
+          "Bayangol"
+        ],
+        "range": [
+          "#1f77b4",
+          "#ff7f0e",
+          "#9467bd",
+          "#2ca02c",
+          "#8c564b",
+          "#d62728"
+        ]
+      },
+      "legend": {
+        "orient": "top",
+        "title": null
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2.5
+      }
+    },
+    {
+      "params": [
+        {
+          "name": "hover",
+          "select": {
+            "type": "point",
+            "nearest": true,
+            "on": "pointerover",
+            "clear": "pointerout"
+          }
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 80
+      },
+      "encoding": {
+        "opacity": {
+          "condition": {
+            "param": "hover",
+            "empty": false,
+            "value": 1
+          },
+          "value": 0
+        },
+        "tooltip": [
+          {
+            "field": "month",
+            "type": "temporal",
+            "title": "Month",
+            "format": "%b %Y"
+          },
+          {
+            "field": "district",
+            "type": "nominal",
+            "title": "District"
+          },
+          {
+            "field": "rent_mnt_per_m2",
+            "type": "quantitative",
+            "title": "MNT per m² per month",
+            "format": ",.0f"
+          },
+          {
+            "field": "observations",
+            "type": "quantitative",
+            "title": "Listings observed",
+            "format": ",.0f"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 16,
+      "labelColor": "#64748b",
+      "titleColor": "#334155"
+    },
+    "view": {
+      "stroke": "transparent"
+    },
+    "legend": {
+      "labelFontSize": 13,
+      "titleFontSize": 14
+    }
+  }
+}

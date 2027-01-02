@@ -1,0 +1,39 @@
+---
+title: "Ulaanbaatar Apartment Asking Prices by Residential Complex, MNT per m² (January to December 2026)"
+publishDate: 2027-01-02
+excerpt: "Median apartment asking prices per m² from listings in 671 Ulaanbaatar residential complexes with at least 10 sale listings each, January to December 2026; the middle value of the complex medians is 4.42 million MNT. The chart plots asking prices against the year each complex was built or is due for completion, where known."
+category: "Prices & Inflation"
+tags: ["mongolia", "apartment", "housing", "real-estate", "ulaanbaatar", "prices"]
+keywords: ["ulaanbaatar apartment prices", "residential complex prices", "apartment asking price per m2", "ulaanbaatar rental yield"]
+author: "Data.mn"
+dataVersion: 1
+dataDate: 2026-12-31
+dataFiles:
+- path: /datasets/apartment-asking-prices-by-complex-all-en.csv
+  format: csv
+  size: 70 KB
+  description: Download as CSV
+- path: /datasets/apartment-asking-prices-by-complex.xlsx
+  format: xlsx
+  size: 125 KB
+  description: Open in Excel
+methodology: |
+  Figures are asking prices from apartment listings compiled by ebair.mn, not completed sales. Each value is a median per square meter. Reposts of the same apartment within a calendar month are counted once. ebair keeps apartments of 15–400 m², sale prices of 1.5–20 million MNT per m² and monthly rents of 10,000–200,000 MNT per m².
+
+  Each figure pools a complex's listings from January to December 2026. October holds almost half of them, so the medians lean towards that month. Only complexes with at least 10 sale listings are included; rent and gross rental yield (annual asking rent divided by asking price) are left blank below 10 rental listings. Year built comes from ebair and can be a planned completion date for buildings still under construction. Six complexes without a year are in the download but not in the chart. Some complexes share a name, so use complex_id to tell them apart. A listing that runs for several months is counted once in each month.
+
+  Past months can be revised slightly in each monthly update. Source: ebair.mn — Ulaanbaatar Residential Asking-Price Dataset (CC BY 4.0), https://www.ebair.mn/en/price-index
+source:
+  name: "ebair.mn (CC BY 4.0)"
+  url: "https://www.ebair.mn/en/price-index"
+  tableId: "ebair-apartment-asking-prices"
+---
+
+import VegaChart from '~/components/ui/VegaChart.astro';
+
+Median apartment asking prices per m² from listings in 671 Ulaanbaatar residential complexes with at least 10 sale listings each, January to December 2026; the middle value of the complex medians is 4.42 million MNT. The chart plots asking prices against the year each complex was built or is due for completion, where known.
+
+<VegaChart
+  spec="/charts/apartment-asking-prices-by-complex-en.json"
+  title="Ulaanbaatar Apartment Asking Prices by Residential Complex, MNT per m² (January to December 2026)"
+/>

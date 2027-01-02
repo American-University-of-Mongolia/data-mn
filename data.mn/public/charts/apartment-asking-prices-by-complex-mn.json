@@ -1,0 +1,148 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Улаанбаатарын хотхонуудын орон сууцны метр квадратын зарын үнийн медиан, ашиглалтад орсон оноор, 2026",
+  "data": {
+    "url": "/datasets/apartment-asking-prices-by-complex-mn.csv",
+    "format": {
+      "type": "csv"
+    }
+  },
+  "transform": [
+    {
+      "calculate": "isValid(datum['байршил']) && datum['байршил'] !== '' ? datum['байршил'] : '—'",
+      "as": "hood"
+    },
+    {
+      "calculate": "isValid(datum['түрээс_төг_м2']) && datum['түрээс_төг_м2'] !== '' ? format(datum['түрээс_төг_м2'], ',.0f') : '—'",
+      "as": "rent"
+    },
+    {
+      "calculate": "isValid(datum['түрээсийн_өгөөж_хувь']) && datum['түрээсийн_өгөөж_хувь'] !== '' ? format(datum['түрээсийн_өгөөж_хувь'], '.2f') : '—'",
+      "as": "yield"
+    }
+  ],
+  "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 45,
+    "opacity": 0.6
+  },
+  "encoding": {
+    "x": {
+      "field": "ашиглалтад_орсон_он",
+      "type": "quantitative",
+      "title": "Ашиглалтад орсон он",
+      "scale": {
+        "zero": false
+      },
+      "axis": {
+        "format": "d",
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "үнэ_төг_м2",
+      "type": "quantitative",
+      "title": "төг/м²",
+      "scale": {
+        "zero": false
+      },
+      "axis": {
+        "labelExpr": "format(datum.value/1000000, '.1f') + ' сая'"
+      }
+    },
+    "color": {
+      "field": "дүүрэг",
+      "type": "nominal",
+      "title": "Дүүрэг",
+      "scale": {
+        "domain": [
+          "Сүхбаатар",
+          "Чингэлтэй",
+          "Хан-Уул",
+          "Баянгол",
+          "Баянзүрх",
+          "Сонгинохайрхан"
+        ],
+        "range": [
+          "#1f77b4",
+          "#ff7f0e",
+          "#2ca02c",
+          "#d62728",
+          "#9467bd",
+          "#8c564b"
+        ]
+      },
+      "legend": {
+        "orient": "top",
+        "title": null,
+        "columns": 3
+      }
+    },
+    "tooltip": [
+      {
+        "field": "хотхон",
+        "type": "nominal",
+        "title": "Хотхон"
+      },
+      {
+        "field": "дүүрэг",
+        "type": "nominal",
+        "title": "Дүүрэг"
+      },
+      {
+        "field": "хороо",
+        "type": "nominal",
+        "title": "Хороо"
+      },
+      {
+        "field": "hood",
+        "type": "nominal",
+        "title": "Байршил"
+      },
+      {
+        "field": "ашиглалтад_орсон_он",
+        "type": "quantitative",
+        "title": "Ашиглалтад орсон он",
+        "format": "d"
+      },
+      {
+        "field": "үнэ_төг_м2",
+        "type": "quantitative",
+        "title": "Зарын үнэ (төг/м²)",
+        "format": ",.0f"
+      },
+      {
+        "field": "rent",
+        "type": "nominal",
+        "title": "Сарын түрээсийн зарын үнэ (төг/м²)"
+      },
+      {
+        "field": "yield",
+        "type": "nominal",
+        "title": "Түрээсийн нийт өгөөж (%)"
+      },
+      {
+        "field": "зарах_ажиглалтын_тоо",
+        "type": "quantitative",
+        "title": "Ажигласан зар",
+        "format": ",.0f"
+      }
+    ]
+  },
+  "config": {
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 16,
+      "labelColor": "#64748b",
+      "titleColor": "#334155"
+    },
+    "view": {
+      "stroke": "transparent"
+    },
+    "legend": {
+      "labelFontSize": 13,
+      "titleFontSize": 14
+    }
+  }
+}

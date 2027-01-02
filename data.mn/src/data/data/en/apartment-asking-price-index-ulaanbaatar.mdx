@@ -1,0 +1,39 @@
+---
+title: "Ulaanbaatar Apartment Asking Price Index, January 2026 = 100 (January to December 2026)"
+publishDate: 2027-01-02
+excerpt: "The index of asking prices in Ulaanbaatar apartment sale listings was 102.7 in December 2026, 2.7% above January 2026 (100). During 2026 it was lowest in March 2026 at 98.3 and highest in December 2026 at 102.7."
+category: "Prices & Inflation"
+tags: ["mongolia", "apartment", "housing", "real-estate", "ulaanbaatar", "prices"]
+keywords: ["ulaanbaatar apartment price index", "ulaanbaatar housing asking prices", "mongolia apartment prices", "ulaanbaatar real estate index"]
+author: "Data.mn"
+dataVersion: 1
+dataDate: 2026-12-31
+dataFiles:
+- path: /datasets/apartment-asking-price-index-ulaanbaatar-all-en.csv
+  format: csv
+  size: 1 KB
+  description: Download as CSV
+- path: /datasets/apartment-asking-price-index-ulaanbaatar.xlsx
+  format: xlsx
+  size: 5 KB
+  description: Open in Excel
+methodology: |
+  Figures are asking prices from apartment listings compiled by ebair.mn, not completed sales. Reposts of the same apartment within a calendar month are counted once. ebair keeps apartments of 15–400 m², sale prices of 1.5–20 million MNT per m² and monthly rents of 10,000–200,000 MNT per m².
+
+  ebair calculates the index by comparing apartments in the same complex with the same number of rooms across months (or in the same neighborhood or district, for complexes seen in only one month), so a change in which areas or buildings are listed affects it less than it affects the median. ebair's own base is April 2025 = 100. This page uses January 2026 = 100 and starts there, because early 2025 months hold only 26–47 sale listings and the index rose 8% in May 2025 alone on that small sample.
+
+  The number of listings observed varies widely by month: October 2026 alone holds almost half of all sale listings observed in 2026. Past months can be revised slightly in each monthly update. Source: ebair.mn — Ulaanbaatar Residential Asking-Price Dataset (CC BY 4.0), https://www.ebair.mn/en/price-index
+source:
+  name: "ebair.mn (CC BY 4.0)"
+  url: "https://www.ebair.mn/en/price-index"
+  tableId: "ebair-apartment-asking-prices"
+---
+
+import VegaChart from '~/components/ui/VegaChart.astro';
+
+The index of asking prices in Ulaanbaatar apartment sale listings was 102.7 in December 2026, 2.7% above January 2026 (100). During 2026 it was lowest in March 2026 at 98.3 and highest in December 2026 at 102.7.
+
+<VegaChart
+  spec="/charts/apartment-asking-price-index-ulaanbaatar-en.json"
+  title="Ulaanbaatar Apartment Asking Price Index, January 2026 = 100 (January to December 2026)"
+/>

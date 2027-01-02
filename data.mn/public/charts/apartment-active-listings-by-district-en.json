@@ -1,0 +1,91 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Active apartment listings on ebair.mn by district, for sale and for rent, December 2026",
+  "data": {
+    "url": "/datasets/apartment-active-listings-by-district-en.csv",
+    "format": {
+      "type": "csv"
+    }
+  },
+  "mark": {
+    "type": "bar"
+  },
+  "encoding": {
+    "y": {
+      "field": "district",
+      "type": "nominal",
+      "title": null,
+      "sort": {
+        "field": "active_listings",
+        "op": "sum",
+        "order": "descending"
+      },
+      "axis": {
+        "labelLimit": 200
+      }
+    },
+    "x": {
+      "field": "active_listings",
+      "type": "quantitative",
+      "title": "Active listings",
+      "axis": {
+        "format": ",.0f"
+      }
+    },
+    "color": {
+      "field": "listing_type",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "For sale",
+          "For rent"
+        ],
+        "range": [
+          "#4c78a8",
+          "#f58518"
+        ]
+      },
+      "legend": {
+        "orient": "top",
+        "title": null
+      }
+    },
+    "tooltip": [
+      {
+        "field": "district",
+        "type": "nominal",
+        "title": "District"
+      },
+      {
+        "field": "listing_type",
+        "type": "nominal",
+        "title": "Listing type"
+      },
+      {
+        "field": "active_listings",
+        "type": "quantitative",
+        "title": "Listings",
+        "format": ",.0f"
+      }
+    ],
+    "order": {
+      "field": "listing_type",
+      "sort": "descending"
+    }
+  },
+  "config": {
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 16,
+      "labelColor": "#64748b",
+      "titleColor": "#334155"
+    },
+    "view": {
+      "stroke": "transparent"
+    },
+    "legend": {
+      "labelFontSize": 13,
+      "titleFontSize": 14
+    }
+  }
+}

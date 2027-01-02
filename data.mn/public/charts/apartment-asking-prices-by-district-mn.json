@@ -1,0 +1,140 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Улаанбаатарын орон сууцны метр квадратын зарын үнийн медиан, дүүргээр, 2026",
+  "data": {
+    "url": "/datasets/apartment-asking-prices-by-district-mn.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "сар": "date:'%Y-%m-%d'"
+      }
+    }
+  },
+  "encoding": {
+    "x": {
+      "field": "сар",
+      "type": "temporal",
+      "title": "Сар",
+      "axis": {
+        "format": "%Y-%m",
+        "labelAngle": -45,
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "үнэ_төг_м2",
+      "type": "quantitative",
+      "title": "төг/м²",
+      "scale": {
+        "zero": false
+      },
+      "axis": {
+        "labelExpr": "format(datum.value/1000000, '.1f') + ' сая'"
+      }
+    },
+    "color": {
+      "field": "дүүрэг",
+      "type": "nominal",
+      "title": "Дүүрэг",
+      "scale": {
+        "domain": [
+          "Сүхбаатар",
+          "Чингэлтэй",
+          "Хан-Уул",
+          "Баянгол",
+          "Баянзүрх",
+          "Сонгинохайрхан"
+        ],
+        "range": [
+          "#1f77b4",
+          "#ff7f0e",
+          "#2ca02c",
+          "#d62728",
+          "#9467bd",
+          "#8c564b"
+        ]
+      },
+      "legend": {
+        "orient": "top",
+        "title": null,
+        "columns": 3
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2.5
+      }
+    },
+    {
+      "params": [
+        {
+          "name": "hover",
+          "select": {
+            "type": "point",
+            "nearest": true,
+            "on": "pointerover",
+            "clear": "pointerout"
+          }
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 80
+      },
+      "encoding": {
+        "opacity": {
+          "condition": {
+            "param": "hover",
+            "empty": false,
+            "value": 1
+          },
+          "value": 0
+        },
+        "tooltip": [
+          {
+            "field": "сар",
+            "type": "temporal",
+            "title": "Сар",
+            "format": "%Y-%m"
+          },
+          {
+            "field": "дүүрэг",
+            "type": "nominal",
+            "title": "Дүүрэг"
+          },
+          {
+            "field": "үнэ_төг_м2",
+            "type": "quantitative",
+            "title": "Зарын үнэ (төг/м²)",
+            "format": ",.0f"
+          },
+          {
+            "field": "ажиглалтын_тоо",
+            "type": "quantitative",
+            "title": "Ажигласан зар",
+            "format": ",.0f"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "axis": {
+      "labelFontSize": 14,
+      "titleFontSize": 16,
+      "labelColor": "#64748b",
+      "titleColor": "#334155"
+    },
+    "view": {
+      "stroke": "transparent"
+    },
+    "legend": {
+      "labelFontSize": 13,
+      "titleFontSize": 14
+    }
+  }
+}

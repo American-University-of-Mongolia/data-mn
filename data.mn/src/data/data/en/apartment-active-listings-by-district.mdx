@@ -1,0 +1,37 @@
+---
+title: "Active Apartment Listings on ebair.mn by District, Number of Listings (December 2026)"
+publishDate: 2027-01-02
+excerpt: "ebair.mn had 4,165 active apartment listings in Ulaanbaatar at its December 2026 snapshot: 3,419 for sale and 746 for rent. Khan-Uul district had the most sale listings, 1,474."
+category: "Infrastructure"
+tags: ["mongolia", "apartment", "housing", "real-estate", "ulaanbaatar", "prices"]
+keywords: ["ulaanbaatar apartment listings", "apartments for sale ulaanbaatar", "apartments for rent ulaanbaatar", "mongolia housing listings by district"]
+author: "Data.mn"
+dataVersion: 1
+dataDate: 2026-12-31
+dataFiles:
+- path: /datasets/apartment-active-listings-by-district-all-en.csv
+  format: csv
+  size: 1 KB
+  description: Download as CSV
+- path: /datasets/apartment-active-listings-by-district.xlsx
+  format: xlsx
+  size: 6 KB
+  description: Open in Excel
+methodology: |
+  Counts are residential listings searchable on ebair.mn at its December 2026 snapshot, by district and by whether the apartment is offered for sale or for rent. They show one website's inventory at one point in time, not all homes on the market and not completed deals.
+
+  ebair publishes this count for the latest month only. Source: ebair.mn — Ulaanbaatar Residential Asking-Price Dataset (CC BY 4.0), https://www.ebair.mn/en/price-index
+source:
+  name: "ebair.mn (CC BY 4.0)"
+  url: "https://www.ebair.mn/en/price-index"
+  tableId: "ebair-apartment-asking-prices"
+---
+
+import VegaChart from '~/components/ui/VegaChart.astro';
+
+ebair.mn had 4,165 active apartment listings in Ulaanbaatar at its December 2026 snapshot: 3,419 for sale and 746 for rent. Khan-Uul district had the most sale listings, 1,474.
+
+<VegaChart
+  spec="/charts/apartment-active-listings-by-district-en.json"
+  title="Active Apartment Listings on ebair.mn by District, Number of Listings (December 2026)"
+/>

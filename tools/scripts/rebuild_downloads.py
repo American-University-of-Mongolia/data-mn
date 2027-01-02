@@ -63,6 +63,9 @@ EXEMPT_WIDE = {
     "parliament-session-attendance",
     "pm25-winter-by-aimag-centre",
     "pm25-winter-by-station-ulaanbaatar",
+    "apartment-active-listings-by-district",
+    "apartment-asking-prices-by-neighborhood",
+    "apartment-asking-prices-by-complex",
 }
 
 EXEMPT_WIDE_REASONS = {
@@ -78,6 +81,9 @@ EXEMPT_WIDE_REASONS = {
     "mp-parliament-attendance": "cross-sectional MP metrics with party, mandate, and committee metadata",
     "pm25-winter-by-aimag-centre": "single-season cross-section by aimag centre, no time dimension",
     "pm25-winter-by-station-ulaanbaatar": "single-season cross-section by monitoring station, no time dimension",
+    "apartment-active-listings-by-district": "single-month snapshot by district and listing type, no time dimension",
+    "apartment-asking-prices-by-neighborhood": "12-month medians by neighborhood with rent, yield and observation counts, no time dimension",
+    "apartment-asking-prices-by-complex": "12-month medians by complex with location, year built, rent, yield and observation counts, no time dimension",
     "parliament-session-attendance": "event-level sitting metrics with schedule, status, and source metadata",
 }
 

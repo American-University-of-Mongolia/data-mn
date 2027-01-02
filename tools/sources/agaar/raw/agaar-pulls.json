@@ -3924,7 +3924,7 @@
   },
   "2026-08": {
    "complete": false,
-   "fetched_at": "2026-12-10T06:52:58+00:00",
+   "fetched_at": "2027-01-02T02:17:30+00:00",
    "rows": 1275,
    "rows_with_concentrations": 1275,
    "stations": {
@@ -4131,7 +4131,7 @@
   },
   "2026-09": {
    "complete": false,
-   "fetched_at": "2026-12-10T06:54:10+00:00",
+   "fetched_at": "2027-01-02T02:18:42+00:00",
    "rows": 1285,
    "rows_with_concentrations": 1285,
    "stations": {
@@ -4541,7 +4541,7 @@
   },
   "2026-11": {
    "complete": false,
-   "fetched_at": "2026-12-10T06:56:53+00:00",
+   "fetched_at": "2027-01-02T02:20:27+00:00",
    "rows": 1245,
    "rows_with_concentrations": 1245,
    "stations": {
@@ -4756,36 +4756,36 @@
   },
   "2026-12": {
    "complete": false,
-   "fetched_at": "2026-12-10T06:58:00+00:00",
-   "rows": 422,
-   "rows_with_concentrations": 422,
+   "fetched_at": "2027-01-02T02:22:05+00:00",
+   "rows": 1313,
+   "rows_with_concentrations": 1313,
    "stations": {
     "10101": {
-     "rows": 10,
+     "rows": 30,
      "validated": 0
     },
     "10201": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "10301": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "10401": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "10501": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "10602": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "10701": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "10702": {
@@ -4793,31 +4793,31 @@
      "validated": 0
     },
     "10801": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "10901": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "11001": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "11101": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "11201": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "11301": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "11403": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "11404": {
@@ -4829,39 +4829,39 @@
      "validated": 0
     },
     "11501": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "11601": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "11701": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "11801": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "11902": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12001": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12101": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12301": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12303": {
-     "rows": 6,
+     "rows": 23,
      "unavailable_days": [
       "2026-12-01",
       "2026-12-02"
@@ -4869,86 +4869,294 @@
      "validated": 0
     },
     "12304": {
-     "rows": 10,
+     "rows": 29,
+     "unavailable_days": [
+      "2026-12-22",
+      "2026-12-27"
+     ],
      "validated": 0
     },
     "12305": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12306": {
-     "rows": 10,
+     "rows": 30,
      "validated": 0
     },
     "12401": {
-     "rows": 8,
+     "rows": 29,
      "validated": 0
     },
     "12402": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12403": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12404": {
-     "rows": 9,
+     "rows": 30,
      "validated": 0
     },
     "12501": {
-     "rows": 9,
+     "rows": 30,
      "unavailable_days": [
       "2026-12-02"
      ],
      "validated": 0
     },
     "12503": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12504": {
-     "rows": 10,
+     "rows": 29,
      "validated": 0
     },
     "12601": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12602": {
-     "rows": 10,
+     "rows": 29,
+     "unavailable_days": [
+      "2026-12-14",
+      "2026-12-15"
+     ],
      "validated": 0
     },
     "12603": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12604": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12605": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12701": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12801": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12802": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12803": {
-     "rows": 10,
+     "rows": 31,
      "validated": 0
     },
     "12901": {
-     "rows": 10,
+     "rows": 31,
+     "validated": 0
+    }
+   },
+   "stations_empty": [
+    "10702",
+    "11404",
+    "11405"
+   ],
+   "stations_failed": [],
+   "stations_with_data": 43,
+   "validated_rows": 0
+  },
+  "2027-01": {
+   "complete": false,
+   "fetched_at": "2027-01-02T02:22:51+00:00",
+   "rows": 86,
+   "rows_with_concentrations": 86,
+   "stations": {
+    "10101": {
+     "rows": 2,
+     "validated": 0
+    },
+    "10201": {
+     "rows": 2,
+     "validated": 0
+    },
+    "10301": {
+     "rows": 2,
+     "validated": 0
+    },
+    "10401": {
+     "rows": 2,
+     "validated": 0
+    },
+    "10501": {
+     "rows": 2,
+     "validated": 0
+    },
+    "10602": {
+     "rows": 2,
+     "validated": 0
+    },
+    "10701": {
+     "rows": 2,
+     "validated": 0
+    },
+    "10702": {
+     "rows": 0,
+     "validated": 0
+    },
+    "10801": {
+     "rows": 2,
+     "validated": 0
+    },
+    "10901": {
+     "rows": 2,
+     "validated": 0
+    },
+    "11001": {
+     "rows": 2,
+     "validated": 0
+    },
+    "11101": {
+     "rows": 2,
+     "validated": 0
+    },
+    "11201": {
+     "rows": 2,
+     "validated": 0
+    },
+    "11301": {
+     "rows": 2,
+     "validated": 0
+    },
+    "11403": {
+     "rows": 2,
+     "validated": 0
+    },
+    "11404": {
+     "rows": 0,
+     "validated": 0
+    },
+    "11405": {
+     "rows": 0,
+     "validated": 0
+    },
+    "11501": {
+     "rows": 2,
+     "validated": 0
+    },
+    "11601": {
+     "rows": 2,
+     "validated": 0
+    },
+    "11701": {
+     "rows": 2,
+     "validated": 0
+    },
+    "11801": {
+     "rows": 2,
+     "validated": 0
+    },
+    "11902": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12001": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12101": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12301": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12303": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12304": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12305": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12306": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12401": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12402": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12403": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12404": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12501": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12503": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12504": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12601": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12602": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12603": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12604": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12605": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12701": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12801": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12802": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12803": {
+     "rows": 2,
+     "validated": 0
+    },
+    "12901": {
+     "rows": 2,
      "validated": 0
     }
    },
@@ -8844,7 +9052,7 @@
   },
   "2026-08": {
    "complete": false,
-   "fetched_at": "2026-12-10T06:48:42+00:00",
+   "fetched_at": "2027-01-02T02:13:18+00:00",
    "rows": 29944,
    "rows_with_concentrations": 29944,
    "stations": {
@@ -9045,7 +9253,7 @@
   },
   "2026-09": {
    "complete": false,
-   "fetched_at": "2026-12-10T06:49:30+00:00",
+   "fetched_at": "2027-01-02T02:14:04+00:00",
    "rows": 30396,
    "rows_with_concentrations": 30396,
    "stations": {
@@ -9443,7 +9651,7 @@
   },
   "2026-11": {
    "complete": false,
-   "fetched_at": "2026-12-10T06:51:05+00:00",
+   "fetched_at": "2027-01-02T02:14:50+00:00",
    "rows": 29693,
    "rows_with_concentrations": 29693,
    "stations": {
@@ -9643,36 +9851,36 @@
   },
   "2026-12": {
    "complete": false,
-   "fetched_at": "2026-12-10T06:51:50+00:00",
-   "rows": 9747,
-   "rows_with_concentrations": 9747,
+   "fetched_at": "2027-01-02T02:15:36+00:00",
+   "rows": 31263,
+   "rows_with_concentrations": 31263,
    "stations": {
     "10101": {
-     "rows": 226,
+     "rows": 688,
      "validated": 0
     },
     "10201": {
-     "rows": 229,
+     "rows": 739,
      "validated": 0
     },
     "10301": {
-     "rows": 225,
+     "rows": 733,
      "validated": 0
     },
     "10401": {
-     "rows": 230,
+     "rows": 744,
      "validated": 0
     },
     "10501": {
-     "rows": 227,
+     "rows": 737,
      "validated": 0
     },
     "10602": {
-     "rows": 230,
+     "rows": 737,
      "validated": 0
     },
     "10701": {
-     "rows": 229,
+     "rows": 736,
      "validated": 0
     },
     "10702": {
@@ -9680,31 +9888,31 @@
      "validated": 0
     },
     "10801": {
-     "rows": 229,
+     "rows": 741,
      "validated": 0
     },
     "10901": {
-     "rows": 225,
+     "rows": 739,
      "validated": 0
     },
     "11001": {
-     "rows": 229,
+     "rows": 669,
      "validated": 0
     },
     "11101": {
-     "rows": 230,
+     "rows": 741,
      "validated": 0
     },
     "11201": {
-     "rows": 226,
+     "rows": 704,
      "validated": 0
     },
     "11301": {
-     "rows": 227,
+     "rows": 730,
      "validated": 0
     },
     "11403": {
-     "rows": 230,
+     "rows": 744,
      "validated": 0
     },
     "11404": {
@@ -9716,119 +9924,319 @@
      "validated": 0
     },
     "11501": {
-     "rows": 223,
+     "rows": 737,
      "validated": 0
     },
     "11601": {
-     "rows": 222,
+     "rows": 729,
      "validated": 0
     },
     "11701": {
-     "rows": 230,
+     "rows": 744,
      "validated": 0
     },
     "11801": {
-     "rows": 230,
+     "rows": 744,
      "validated": 0
     },
     "11902": {
-     "rows": 229,
+     "rows": 725,
      "validated": 0
     },
     "12001": {
-     "rows": 230,
+     "rows": 743,
      "validated": 0
     },
     "12101": {
-     "rows": 230,
+     "rows": 744,
      "validated": 0
     },
     "12301": {
-     "rows": 233,
+     "rows": 744,
      "validated": 0
     },
     "12303": {
-     "rows": 187,
+     "rows": 577,
      "validated": 0
     },
     "12304": {
-     "rows": 233,
+     "rows": 739,
      "validated": 0
     },
     "12305": {
-     "rows": 233,
+     "rows": 744,
      "validated": 0
     },
     "12306": {
-     "rows": 230,
+     "rows": 708,
      "validated": 0
     },
     "12401": {
-     "rows": 181,
+     "rows": 673,
      "validated": 0
     },
     "12402": {
-     "rows": 233,
+     "rows": 743,
      "validated": 0
     },
     "12403": {
-     "rows": 219,
+     "rows": 696,
      "validated": 0
     },
     "12404": {
-     "rows": 196,
+     "rows": 710,
      "validated": 0
     },
     "12501": {
-     "rows": 231,
+     "rows": 742,
      "validated": 0
     },
     "12503": {
-     "rows": 233,
+     "rows": 744,
      "validated": 0
     },
     "12504": {
-     "rows": 228,
+     "rows": 675,
      "validated": 0
     },
     "12601": {
-     "rows": 233,
+     "rows": 743,
      "validated": 0
     },
     "12602": {
-     "rows": 231,
+     "rows": 742,
      "validated": 0
     },
     "12603": {
-     "rows": 233,
+     "rows": 744,
      "validated": 0
     },
     "12604": {
-     "rows": 233,
+     "rows": 744,
      "validated": 0
     },
     "12605": {
-     "rows": 232,
+     "rows": 743,
      "validated": 0
     },
     "12701": {
-     "rows": 233,
+     "rows": 744,
      "validated": 0
     },
     "12801": {
-     "rows": 233,
+     "rows": 744,
      "validated": 0
     },
     "12802": {
-     "rows": 233,
+     "rows": 744,
      "validated": 0
     },
     "12803": {
-     "rows": 230,
+     "rows": 733,
      "validated": 0
     },
     "12901": {
-     "rows": 233,
+     "rows": 739,
+     "validated": 0
+    }
+   },
+   "stations_empty": [
+    "10702",
+    "11404",
+    "11405"
+   ],
+   "stations_failed": [],
+   "stations_with_data": 43,
+   "validated_rows": 0
+  },
+  "2027-01": {
+   "complete": false,
+   "fetched_at": "2027-01-02T02:16:22+00:00",
+   "rows": 1500,
+   "rows_with_concentrations": 1500,
+   "stations": {
+    "10101": {
+     "rows": 34,
+     "validated": 0
+    },
+    "10201": {
+     "rows": 34,
+     "validated": 0
+    },
+    "10301": {
+     "rows": 34,
+     "validated": 0
+    },
+    "10401": {
+     "rows": 34,
+     "validated": 0
+    },
+    "10501": {
+     "rows": 34,
+     "validated": 0
+    },
+    "10602": {
+     "rows": 34,
+     "validated": 0
+    },
+    "10701": {
+     "rows": 34,
+     "validated": 0
+    },
+    "10702": {
+     "rows": 0,
+     "validated": 0
+    },
+    "10801": {
+     "rows": 34,
+     "validated": 0
+    },
+    "10901": {
+     "rows": 34,
+     "validated": 0
+    },
+    "11001": {
+     "rows": 34,
+     "validated": 0
+    },
+    "11101": {
+     "rows": 34,
+     "validated": 0
+    },
+    "11201": {
+     "rows": 34,
+     "validated": 0
+    },
+    "11301": {
+     "rows": 34,
+     "validated": 0
+    },
+    "11403": {
+     "rows": 34,
+     "validated": 0
+    },
+    "11404": {
+     "rows": 0,
+     "validated": 0
+    },
+    "11405": {
+     "rows": 0,
+     "validated": 0
+    },
+    "11501": {
+     "rows": 34,
+     "validated": 0
+    },
+    "11601": {
+     "rows": 34,
+     "validated": 0
+    },
+    "11701": {
+     "rows": 34,
+     "validated": 0
+    },
+    "11801": {
+     "rows": 34,
+     "validated": 0
+    },
+    "11902": {
+     "rows": 34,
+     "validated": 0
+    },
+    "12001": {
+     "rows": 34,
+     "validated": 0
+    },
+    "12101": {
+     "rows": 34,
+     "validated": 0
+    },
+    "12301": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12303": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12304": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12305": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12306": {
+     "rows": 34,
+     "validated": 0
+    },
+    "12401": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12402": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12403": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12404": {
+     "rows": 34,
+     "validated": 0
+    },
+    "12501": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12503": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12504": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12601": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12602": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12603": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12604": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12605": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12701": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12801": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12802": {
+     "rows": 36,
+     "validated": 0
+    },
+    "12803": {
+     "rows": 34,
+     "validated": 0
+    },
+    "12901": {
+     "rows": 36,
      "validated": 0
     }
    },

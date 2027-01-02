@@ -59,6 +59,15 @@ Everything the site served, 2025-02 → 2026-10-03, all 46 catalog stations.
   0 rows and 0 values lost. One new unavailable day: daily 12304 2026-10-30. 12305, 12503 and 12603 went silent on 10-26, 10-29 and 10-30 (no data in 2026-11, nothing live).
   Real-time quirks: O3 997.5 µg/m³ at 10801 (2026-10-23 17–18h), CO flat at 0 for 140 h at 12306, and PM10 900+ at several gobi stations on 2026-10-22 (likely dust).
 
+## 2027-01-02: scheduled run
+
+- Re-fetched 2026-08, 2026-09, 2026-11, 2026-12 and the new 2027-01 (hourly + daily), 0 failed (the 2026-12-10 run, PR #201, added no entry here: it
+  found 2026-10 validated). 2026-12 filled out (hourly 9,747 → 31,263 rows, all with concentrations; daily 422 → 1,313) and 2027-01 started
+  (1,500 hourly / 86 daily). 2026-08/09/11 were unchanged. No newly validated months: 2026-08 and 2026-09 are still unvalidated although 2026-10 is.
+  2025-12 passed the 12-month cutoff unvalidated. 0 rows and 0 values lost. New unavailable days: daily 12304 2026-12-22/27 and 12602 2026-12-14/15.
+  12305, 12503 and 12603 are reporting again. 11404, 11405 and 10702 are still silent. Real-time quirks: O3 860–998 µg/m³ for 245 h at 11201 (2026-12-07 to 12-18),
+  SO2 500–968 µg/m³ at 10101 (2026-12-31 to 2027-01-01, 17 h), CO flat at 0 for 116 h at 12601, and 344 negative hourly values.
+
 ## Next runs
 
 `fetch_data.py --update`, at least monthly (see source.md). Add a dated line
